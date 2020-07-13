@@ -104,8 +104,8 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 105 | mp12 | MP12 SIC TRANSIT | Multiplayer | Sic Transit
 106 | mp13 | MP13 ACCELERATOR | Multiplayer | Fuel Stack
 107 | mp14 | MP14 OUTER REACH | Multiplayer | Outer Reach
-108 | ctf1 | CTF1 FAULT LINE - EXPANDED | Multiplayer | Fault Line (Expanded)
-109 | unit4_rm5 | CTF1_FAULT LINE | Multiplayer | Fault Line
+108 | ctf1 | CTF1 FAULT LINE - EXPANDED | Multiplayer | Fault Line
+109 | unit4_rm5 | CTF1_FAULT LINE | Multiplayer | Subterranean
 110 | ad1 | AD1 TRANSFER LOCK BT | Multiplayer | Transfer Lock (Expanded)
 111 | unit2_rm4 | AD1 TRANSFER LOCK DM | Multiplayer | Transfer Lock
 112 | ad2 | AD2 MAGMA VENTS | Multiplayer | Alinos Perch (Expanded)
