@@ -14,15 +14,15 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 6 | unit1_morph_CZ | UNIT1_MORPH_CZ | Alinos | Generic tunnel
 8 | unit2_CX | UNIT2_CX | Celestial Archives | Generic connector
 10 | unit2_CZ | UNIT2_CZ | Celestial Archives | Generic connector
-12 | unit3_CX | UNIT3_CX | Vesper Defense Outpost | Generic connector
-14 | unit3_CZ | UNIT3_CZ | Vesper Defense Outpost | Generic connector
+12 | unit3_CX | UNIT3_CX | VDO | Generic connector
+14 | unit3_CZ | UNIT3_CZ | VDO | Generic connector
 16 | unit4_CX | UNIT4_CX | Arcterra | Generic connector
 18 | unit4_CZ | UNIT4_CZ | Arcterra | Generic connector
 20 | Cylinder_C1_CZ | CYLINDER_C1 | Shared | Cretaphid boss connector
 21 | BigEye_C1_CZ | BIGEYE_C1 | Shared | Slench boss connector
 22 | UNIT1_RM1_CX | UNIT1_RM1_CX | Alinos | Small connector
 24 | Gorea_C1_CZ | GOREA_C1 | Oubliette | Round connector
-25 | unit3_morph_CZ | UNIT3_MORPH_CZ | Vesper Defense Outpost | Generic tunnel
+25 | unit3_morph_CZ | UNIT3_MORPH_CZ | VDO | Generic tunnel
 27 | unit1_Land | UNIT1_LAND | Alinos | Alinos Gateway
 28 | unit1_C0 | UNIT1_C0 | Alinos | Early room with Morph Ball maze
 29 | unit1_RM1 | UNIT1_RM1 | Alinos | High Ground
@@ -61,18 +61,18 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 62 | unit2_RM8 | UNIT2_RM8 | Celestial Archives | Outdoors floating platforms
 63 | TeleportRoom | UNIT2_TP2 | Celestial Archives | Slench boss entry
 64 | bigeyeroom | UNIT2_B2 | Celestial Archives | Slench boss room
-65 | unit3_Land | UNIT3_LAND | Vesper Defense Outpost | VDO Gateway
-66 | unit3_C0 | UNIT3_C0 | Vesper Defense Outpost | Connector with generator
-67 | unit3_c2 | UNIT3_C2 | Vesper Defense Outpost | Morph Ball room with elevator and jump pads
-68 | unit3_rm1 | UNIT3_RM1 | Vesper Defense Outpost | Room with Sylux fight
-69 | mp5 | UNIT3_RM4 | Vesper Defense Outpost | Compression Chamber
-70 | TeleportRoom | UNIT3_TP1 | Vesper Defense Outpost | Cretaphid boss entry
-71 | cylinderroom | UNIT3_B1 | Vesper Defense Outpost | Cretaphid boss room
-72 | unit3_C1 | UNIT3_C1 | Vesper Defense Outpost | Room with electricity elevator
-73 | unit3_rm2 | UNIT3_RM2 | Vesper Defense Outpost | Fuel Stack
-74 | e3Level | UNIT3_RM3 | Vesper Defense Outpost | Stasis Bunker
-75 | TeleportRoom | UNIT3_TP2 | Vesper Defense Outpost | Slench boss entry
-76 | bigeyeroom | UNIT3_B2 | Vesper Defense Outpost | Slench boss room
+65 | unit3_Land | UNIT3_LAND | VDO | VDO Gateway
+66 | unit3_C0 | UNIT3_C0 | VDO | Connector with generator
+67 | unit3_c2 | UNIT3_C2 | VDO | Morph Ball room with elevator and jump pads
+68 | unit3_rm1 | UNIT3_RM1 | VDO | Room with Sylux fight
+69 | mp5 | UNIT3_RM4 | VDO | Compression Chamber
+70 | TeleportRoom | UNIT3_TP1 | VDO | Cretaphid boss entry
+71 | cylinderroom | UNIT3_B1 | VDO | Cretaphid boss room
+72 | unit3_C1 | UNIT3_C1 | VDO | Room with electricity elevator
+73 | unit3_rm2 | UNIT3_RM2 | VDO | Fuel Stack
+74 | e3Level | UNIT3_RM3 | VDO | Stasis Bunker
+75 | TeleportRoom | UNIT3_TP2 | VDO | Slench boss entry
+76 | bigeyeroom | UNIT3_B2 | VDO | Slench boss room
 77 | unit4_Land | UNIT4_LAND | Arcterra | Arcterra Gateway
 78 | unit4_RM1 | UNIT4_RM1 | Arcterra | Ice Hive
 79 | mp12 | UNIT4_RM3 | Arcterra | Sic Transit
