@@ -92,7 +92,7 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 93 | mp1 | MP1 SANCTORUS | Multiplayer | Data Shrine
 94 | mp2 | MP2 HARVESTER | Multiplayer | Harvester
 95 | mp3 | MP3 PROVING GROUND | Multiplayer | Combat Hall
-96 | mp4 | MP4 HIGHGROUND - EXPANDED | Multiplayer | High Ground (Expanded)
+96 | mp4 | MP4 HIGHGROUND - EXPANDED | Multiplayer | Elder Passage
 97 | unit1_rm1 | MP4 HIGHGROUND | Multiplayer | High Ground
 98 | mp5 | MP5 FUEL SLUICE | Multiplayer | Compression Chamber
 99 | mp6 | MP6 HEADSHOT | Multiplayer | Head Shot
