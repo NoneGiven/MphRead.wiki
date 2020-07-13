@@ -1,5 +1,7 @@
 ## Rooms
 
+
+
 To view or export a room, use the value of the Name column.
 
 Rows with the same Archive value load the same model, texture, and collision files, but may have different node and entity files.
@@ -24,21 +26,21 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 24 | Gorea_C1_CZ | GOREA_C1 | Oubliette | Round connector
 25 | unit3_morph_CZ | UNIT3_MORPH_CZ | Vesper Defense Outpost | Generic tunnel
 27 | unit1_Land | UNIT1_LAND | Alinos | Alinos Gateway
-28 | unit1_C0 | UNIT1_C0 | Alinos | Early room with Morph Ball maze
+28 | unit1_C0 | UNIT1_C0 | Alinos | Echo Hall
 29 | unit1_RM1 | UNIT1_RM1 | Alinos | High Ground
-30 | unit1_C4 | UNIT1_C4 | Alinos | Morph Ball lava chute
-31 | unit1_RM6 | UNIT1_RM6 | Alinos | Indoor Spire fight area
+30 | unit1_C4 | UNIT1_C4 | Alinos | Magma Drop
+31 | unit1_RM6 | UNIT1_RM6 | Alinos | Elder Passage
 32 | crystalroom | CRYSTALROOM | Alinos | Alimbic Cannon Control Room
 33 | mp3 | UNIT1_RM4 | Alinos | Combat Hall
 34 | TeleportRoom | UNIT1_TP1 | Alinos | Slench boss entrance
 35 | bigeyeroom | UNIT1_B1 | Alinos | Slench boss room
-36 | unit1_C1 | UNIT1_C1 | Alinos | Room with Sylux's ship
-37 | unit1_C2 | UNIT1_C2 | Alinos | Room with lava and jump pads
+36 | unit1_C1 | UNIT1_C1 | Alinos | Alimbic Gardens
+37 | unit1_C2 | UNIT1_C2 | Alinos | Thermal Vast
 38 | unit1_C5 | UNIT1_C5 | Alinos | Room with lava and pistons
 39 | unit1_rm2 | UNIT1_RM2 | Alinos | Alinos Perch
-40 | unit1_rm3 | UNIT1_RM3 | Alinos | Magma Spawn boss room
+40 | unit1_rm3 | UNIT1_RM3 | Alinos | Council Chamber
 41 | mp7 | UNIT1_RM5 | Alinos | Processor Core
-42 | unit1_C3 | UNIT1_C3 | Alinos | Narrow connector
+42 | unit1_C3 | UNIT1_C3 | Alinos | Crash Site
 43 | TeleportRoom | UNIT1_TP2 | Alinos | Cretaphid boss entrance
 44 | cylinderroom | UNIT1_B2 | Alinos | Cretaphid boss room
 45 | unit2_Land | UNIT2_LAND | Celestial Archives | Celestial Gateway
@@ -49,16 +51,16 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 50 | mp1 | UNIT2_RM2 | Celestial Archives | Data Shrine 02
 51 | unit2_C3 | UNIT2_C3 | Celestial Archives | Tall room with blue platforms
 52 | unit2_RM3 | UNIT2_RM3 | Celestial Archives | Data Shrine 03
-53 | unit2_C4 | UNIT2_C4 | Celestial Archives | Crisscrossing room with teleporters
+53 | unit2_C4 | UNIT2_C4 | Celestial Archives | Synergy Core
 54 | TeleportRoom | UNIT2_TP1 | Celestial Archives | Cretaphid boss entry
 55 | cylinderroom | UNIT2_B1 | Celestial Archives | Cretaphid boss room
-56 | unit2_C6 | UNIT2_C6 | Celestial Archives | Outdoors broken hallway
-57 | unit2_C7 | UNIT2_C7 | Celestial Archives | Outdoors broken cylinders
+56 | unit2_C6 | UNIT2_C6 | Celestial Archives | Tetra Vista
+57 | unit2_C7 | UNIT2_C7 | Celestial Archives | New Arrival Registration
 58 | unit2_RM4 | UNIT2_RM4 | Celestial Archives | Transfer Lock
 59 | mp10 | UNIT2_RM5 | Celestial Archives | Incubation Vault 01
 60 | mp10 | UNIT2_RM6 | Celestial Archives | Incubation Vault 02
 61 | mp10 | UNIT2_RM7 | Celestial Archives | Incubation Vault 03
-62 | unit2_RM8 | UNIT2_RM8 | Celestial Archives | Outdoors floating platforms
+62 | unit2_RM8 | UNIT2_RM8 | Celestial Archives | Docking Bay
 63 | TeleportRoom | UNIT2_TP2 | Celestial Archives | Slench boss entry
 64 | bigeyeroom | UNIT2_B2 | Celestial Archives | Slench boss room
 65 | unit3_Land | UNIT3_LAND | Vesper Defense Outpost | VDO Gateway
