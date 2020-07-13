@@ -120,3 +120,9 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 119 | e3Level | E3 FIRST HUNT | Multiplayer | Stasis Bunker
 120 | testLevel | Level TestLevel | Unused | Test level
 121 | testLevel | Level AbeTest | Unused | Test level
+--- | unit1_b2 | biodefense chamber 06 | Unused | Early Processor Core
+--- | unit2_b2 | biodefense chamber 05 | Unused | Early Stasis Bunker
+--- | unit3_b1 | biodefense chamber 03 | Unused | Early Head Shot
+--- | unit3_b2 | biodefense chamber 08 | Unused | Early Fuel Stack
+--- | unit4_b1 | biodefense chamber 04 | Unused | Early Sanctorus
+--- | unit4_b2 | biodefense chamber 07 | Unused | Early Sic Transit
