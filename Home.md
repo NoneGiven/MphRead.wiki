@@ -36,7 +36,7 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 35 | bigeyeroom | UNIT1_B1 | Alinos | Slench boss room
 36 | unit1_C1 | UNIT1_C1 | Alinos | Alimbic Gardens
 37 | unit1_C2 | UNIT1_C2 | Alinos | Thermal Vast
-38 | unit1_C5 | UNIT1_C5 | Alinos | Room with lava and pistons
+38 | unit1_C5 | UNIT1_C5 | Alinos | Piston Cave
 39 | unit1_rm2 | UNIT1_RM2 | Alinos | Alinos Perch
 40 | unit1_rm3 | UNIT1_RM3 | Alinos | Council Chamber
 41 | mp7 | UNIT1_RM5 | Alinos | Processor Core
@@ -44,12 +44,12 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 43 | TeleportRoom | UNIT1_TP2 | Alinos | Cretaphid boss entrance
 44 | cylinderroom | UNIT1_B2 | Alinos | Cretaphid boss room
 45 | unit2_Land | UNIT2_LAND | Celestial Archives | Celestial Gateway
-46 | unit2_C0 | UNIT2_C0 | Celestial Archives | Early room with Guardians
-47 | unit2_C1 | UNIT2_C1 | Celestial Archives | Early room with Petrasyl
+46 | unit2_C0 | UNIT2_C0 | Celestial Archives | Helm Room
+47 | unit2_C1 | UNIT2_C1 | Celestial Archives | Meditation Room
 48 | mp1 | UNIT2_RM1 | Celestial Archives | Data Shrine 01
-49 | unit2_C2 | UNIT2_C2 | Celestial Archives | Tall room with orange platforms
+49 | unit2_C2 | UNIT2_C2 | Celestial Archives | Fan Room Alpha
 50 | mp1 | UNIT2_RM2 | Celestial Archives | Data Shrine 02
-51 | unit2_C3 | UNIT2_C3 | Celestial Archives | Tall room with blue platforms
+51 | unit2_C3 | UNIT2_C3 | Celestial Archives | Fan Room Beta
 52 | unit2_RM3 | UNIT2_RM3 | Celestial Archives | Data Shrine 03
 53 | unit2_C4 | UNIT2_C4 | Celestial Archives | Synergy Core
 54 | TeleportRoom | UNIT2_TP1 | Celestial Archives | Cretaphid boss entry
@@ -64,13 +64,13 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 63 | TeleportRoom | UNIT2_TP2 | Celestial Archives | Slench boss entry
 64 | bigeyeroom | UNIT2_B2 | Celestial Archives | Slench boss room
 65 | unit3_Land | UNIT3_LAND | Vesper Defense Outpost | VDO Gateway
-66 | unit3_C0 | UNIT3_C0 | Vesper Defense Outpost | Connector with generator
-67 | unit3_c2 | UNIT3_C2 | Vesper Defense Outpost | Morph Ball room with elevator and jump pads
-68 | unit3_rm1 | UNIT3_RM1 | Vesper Defense Outpost | Room with Sylux fight
+66 | unit3_C0 | UNIT3_C0 | Vesper Defense Outpost | Bioweaponry Lab
+67 | unit3_c2 | UNIT3_C2 | Vesper Defense Outpost | Cortex CPU
+68 | unit3_rm1 | UNIT3_RM1 | Vesper Defense Outpost | Weapons Complex
 69 | mp5 | UNIT3_RM4 | Vesper Defense Outpost | Compression Chamber
 70 | TeleportRoom | UNIT3_TP1 | Vesper Defense Outpost | Cretaphid boss entry
 71 | cylinderroom | UNIT3_B1 | Vesper Defense Outpost | Cretaphid boss room
-72 | unit3_C1 | UNIT3_C1 | Vesper Defense Outpost | Room with electricity elevator
+72 | unit3_C1 | UNIT3_C1 | Vesper Defense Outpost | Ascension
 73 | unit3_rm2 | UNIT3_RM2 | Vesper Defense Outpost | Fuel Stack
 74 | e3Level | UNIT3_RM3 | Vesper Defense Outpost | Stasis Bunker
 75 | TeleportRoom | UNIT3_TP2 | Vesper Defense Outpost | Slench boss entry
@@ -78,11 +78,11 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 77 | unit4_Land | UNIT4_LAND | Arcterra | Arcterra Gateway
 78 | unit4_RM1 | UNIT4_RM1 | Arcterra | Ice Hive
 79 | mp12 | UNIT4_RM3 | Arcterra | Sic Transit
-80 | unit4_C0 | UNIT4_C0 | Arcterra | Morph Ball ice maze
+80 | unit4_C0 | UNIT4_C0 | Arcterra | Frost Labyrinth
 81 | TeleportRoom | UNIT4_TP1 | Arcterra | Cretaphid boss entry
 82 | bigeyeroom | UNIT4_B1 | Arcterra | Cretaphid boss room
-83 | unit4_c1 | UNIT4_C1 | Arcterra | Platform autoscroller
-84 | unit4_rm2 | UNIT4_RM2 | Arcterra | Hallways beneath round room
+83 | unit4_c1 | UNIT4_C1 | Arcterra | Drip Moat
+84 | unit4_rm2 | UNIT4_RM2 | Arcterra | Subterranean
 85 | mp11 | UNIT4_RM4 | Arcterra | Sanctorus
 86 | unit4_rm5 | UNIT4_RM5 | Arcterra | Fault Line
 87 | TeleportRoom | UNIT4_TP2 | Arcterra | Slench boss entry
