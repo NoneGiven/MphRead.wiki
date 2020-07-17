@@ -2,13 +2,19 @@ Unless otherwise specified, all models have exactly one recolor named `default` 
 
 | Name | Recolors |
 :- | :-
-AlimbicBossDoorLock | 
+Alimbic_Console |
+Alimbic_Monitor |
+Alimbic_Power |
+Alimbic_Scanner |
+Alimbic_Switch |
+Alimbic_Turret | 0 `img_00`, 1 `img_04`, 2 `img_05`
 AlimbicBossDoor | 
+AlimbicBossDoorLock | 
 AlimbicCapsule | 
 AlimbicComputerStationControl | 
 AlimbicComputerStationControl02 | 
-AlimbicDoorLock | 
 AlimbicDoor |
+AlimbicDoorLock | 
 AlimbicEnergySensor |
 AlimbicGhost_01 |
 AlimbicLightPole |
@@ -18,19 +24,13 @@ AlimbicMorphBallDoorLock |
 AlimbicStationShieldControl |
 AlimbicStatue_lod0 |
 AlimbicThinDoor |
-Alimbic_Console |
-Alimbic_Monitor |
-Alimbic_Power |
-Alimbic_Scanner |
-Alimbic_Switch |
-Alimbic_Turret | 0 `img_00`, 1 `img_04`, 2 `img_05`
 alt_ice |
+arcWelder |
 arcWelder1 |
 arcWelder2 |
 arcWelder3 |
 arcWelder4 |
 arcWelder5 |
-ArtifactBase |
 Artifact_Key |
 Artifact01 |
 Artifact02 |
@@ -40,6 +40,7 @@ Artifact05 |
 Artifact06 |
 Artifact07 |
 Artifact08 |
+ArtifactBase |
 balljump |
 balljump_ray |
 BarbedWarWasp | 0 `img_00`, 1 `img_02`, 2 `img_03`
@@ -55,19 +56,21 @@ blastcap |
 brain_unit3_c2 |
 Chomtroid |
 Crate01 |
+cylBossLaser |
 cylBossLaserBurn |
 cylBossLaserColl |
 cylBossLaserG |
 cylBossLaserY |
-cylBossLaser |
 cylinderbase |
-CylinderBossEye |
 CylinderBoss |
+CylinderBossEye |
 deathParticle |
 deepspace |
 Door_Unit4_RM1 |
+doubleDamage_img |
 DripStank_lod0 |
 ElectroField1 |
+electroTrail |
 Elevator |
 EnemySpawner |
 energyBeam |
@@ -89,14 +92,14 @@ GhostSwitch |
 Gorea1A_lod0 |
 Gorea1B_lod0 |
 Gorea2_lod0 |
+gorea_gun |
 goreaArmRegen |
 goreaGeo |
 goreaGrappleBeam |
-goreaLaserColl |
 goreaLaser |
+goreaLaserColl |
 goreaMeteor |
 goreaMindTrick |
-gorea_gun |
 Guardbot01_Dead |
 Guardbot02_Dead |
 GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
@@ -104,9 +107,9 @@ GuardBot2_lod0 |
 Guardian_Dead |
 Guardian_lod0 |
 Guardian_lod1 |
+Guardian_Stasis |
 GuardianR_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 GuardianR_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Guardian_Stasis |
 gunSmoke |
 Ice_Console |
 Ice_Monitor |
@@ -116,12 +119,12 @@ Ice_Switch |
 iceShard |
 iceWave |
 items_base |
+JumpPad |
 JumpPad_Alimbic |
 JumpPad_Beam |
-JumpPad_IceStation |
 JumpPad_Ice |
+JumpPad_IceStation |
 JumpPad_Lava |
-JumpPad |
 JumpPad_Station |
 Kanden_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Kanden_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
@@ -130,28 +133,25 @@ KandenAlt_TailBomb | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team
 KandenGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
 koth_data_flow |
 koth_terminal |
-LavaDemon | 0 `img_00`, 1 `img_03`
 Lava_Console |
 Lava_Monitor |
 Lava_Power |
 Lava_Scanner |
 Lava_Switch |
+LavaDemon | 0 `img_00`, 1 `img_03`
 lines |
 MoverTest |
+nox_ice |
 Nox_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Nox_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 NoxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 NoxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
-nox_ice |
+Octolith |
 octolith_bounty_img |
 octolith_ctf | 0 `green_img`, 1 `orange_img`
-Octolith |
 octolith_simple |
 particles |
 particles2 |
-PickUp_AmmoExp |
-PickUp_EnergyExp |
-PickUp_MissileExp |
 pick_ammo_green |
 pick_ammo_orange |
 pick_dblDamage |
@@ -169,30 +169,33 @@ pick_wpn_missile |
 pick_wpn_mortar |
 pick_wpn_shotgun |
 pick_wpn_snipergun |
+PickUp_AmmoExp |
+PickUp_EnergyExp |
+PickUp_MissileExp |
 pillar |
-pistonmp7 |
 piston_gorealand |
+pistonmp7 |
 PlantCarnivarous_Branched |
-PlantCarnivarous_PodLeaves |
 PlantCarnivarous_Pod |
+PlantCarnivarous_PodLeaves |
 PlantCarnivarous_Vine |
 platform |
 Platform_Unit4_C1 |
 PowerBomb |
-Psychobit_Dead |
 PsychoBit | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
+Psychobit_Dead |
 quads |
 Ruins_Console |
 Ruins_Monitor |
 Ruins_Power |
 Ruins_Scanner |
 Ruins_Switch |
-SamusShip |
+samus_ice |
 Samus_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 Samus_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 SamusAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 SamusGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
-samus_ice |
+SamusShip |
 SecretSwitch | 0 `default`, 1 `pal_01`, 2 `pal_02`, 3 `pal_03`, 4 `pal_04`, 5 `pal_05`, 6 `pal_06`
 shriekbat |
 slots |
@@ -210,10 +213,12 @@ Sylux_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `
 Sylux_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 SyluxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 SyluxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+SyluxShip |
+SyluxTurret |
 TearParticle |
 Teleporter | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`, 8 `pal_09`
-TeleporterSmall | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`, 8 `pal_09`
 TeleporterMP |
+TeleporterSmall | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`, 8 `pal_09`
 Temroid_lod0 |
 ThinDoorLock |
 Trace_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
@@ -239,8 +244,8 @@ unit3_mover1 |
 unit3_mover2 |
 unit3_pipe1 |
 unit3_pipe2 |
-Unit3_platform1 |
 unit3_platform |
+Unit3_platform1 |
 unit3_platform2 |
 unit4_mover2 |
 unit4_mover3 |
@@ -256,6 +261,3 @@ WeavelAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`,
 WeavelAlt_Turret_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 WeavelGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
 zoomer |
-doubleDamage_img |
-arcWelder |
-electroTrail |
