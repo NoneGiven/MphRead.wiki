@@ -26,20 +26,20 @@ AlimbicStatue_lod0 | <img src="https://user-images.githubusercontent.com/2163967
 AlimbicThinDoor | <img src="https://user-images.githubusercontent.com/2163967/87832738-a6d4e680-c854-11ea-845c-6a779d601d95.png" height="400" alt="AlimbicThinDoor">
 alt_ice | <img src="https://user-images.githubusercontent.com/2163967/87832739-a6d4e680-c854-11ea-85a3-4ca0a4500eb2.png" height="400" alt="alt_ice">
 arcWelder | <img src="https://user-images.githubusercontent.com/2163967/87832747-a9374080-c854-11ea-9e97-2dddf4e4e8a7.png" height="400" alt="arcWelder">
-arcWelder1 | <img src="https://user-images.githubusercontent.com/2163967/87832748-a9cfd700-c854-11ea-96da-deecdfe299a7.png" height="400" alt="arcWelder1">
-arcWelder2 |
-arcWelder3 |
-arcWelder4 |
-arcWelder5 |
+arcWelder1 | <img src="https://user-images.githubusercontent.com/2163967/87836507-56fb1d00-c85e-11ea-86ed-1e92c54cb1e9.png" height="400" alt="arcWelder1">
+arcWelder2 | <img src="https://user-images.githubusercontent.com/2163967/87836509-56fb1d00-c85e-11ea-98e5-7721eb14adb9.png" height="400" alt="arcWelder2">
+arcWelder3 | <img src="https://user-images.githubusercontent.com/2163967/87836510-5793b380-c85e-11ea-8e7d-65c43109f407.png" height="400" alt="arcWelder3">
+arcWelder4 | <img src="https://user-images.githubusercontent.com/2163967/87836511-5793b380-c85e-11ea-8199-217b32046177.png" height="400" alt="arcWelder4">
+arcWelder5 | <img src="https://user-images.githubusercontent.com/2163967/87836512-5793b380-c85e-11ea-983a-812cdf09f929.png" height="400" alt="arcWelder5">
 Artifact_Key | <img src="https://user-images.githubusercontent.com/2163967/87832749-a9cfd700-c854-11ea-8cda-396b013e3bee.png" height="400" alt="Artifact_Key">
-Artifact01 | <img src="https://user-images.githubusercontent.com/2163967/87832750-a9cfd700-c854-11ea-924e-09e1b1bd87de.png" height="400" alt="Artifact01">
-Artifact02 | <img src="https://user-images.githubusercontent.com/2163967/87832751-a9cfd700-c854-11ea-91ad-9ce283c2ff17.png" height="400" alt="Artifact02">
-Artifact03 | <img src="https://user-images.githubusercontent.com/2163967/87832755-ac323100-c854-11ea-8cc1-cc1128143783.png" height="400" alt="Artifact03">
-Artifact04 | <img src="https://user-images.githubusercontent.com/2163967/87832756-accac780-c854-11ea-9d64-2ad1c0f9b1f9.png" height="400" alt="Artifact04">
-Artifact05 | <img src="https://user-images.githubusercontent.com/2163967/87832757-accac780-c854-11ea-8fc9-49d60daa869c.png" height="400" alt="Artifact05">
-Artifact06 | <img src="https://user-images.githubusercontent.com/2163967/87832758-accac780-c854-11ea-931d-ed0eb6bd02f0.png" height="400" alt="Artifact06">
-Artifact07 | <img src="https://user-images.githubusercontent.com/2163967/87832759-accac780-c854-11ea-81d0-b2c16b199d2e.png" height="400" alt="Artifact07">
-Artifact08 | <img src="https://user-images.githubusercontent.com/2163967/87832767-af2d2180-c854-11ea-88e0-bbcebd174687.png" height="400" alt="Artifact08">
+Artifact01 | <img src="https://user-images.githubusercontent.com/2163967/87836513-5793b380-c85e-11ea-8e14-51907c203732.png" height="400" alt="Artifact01">
+Artifact02 | <img src="https://user-images.githubusercontent.com/2163967/87836514-5793b380-c85e-11ea-8603-fe85a7d1bfca.png" height="400" alt="Artifact02">
+Artifact03 | <img src="https://user-images.githubusercontent.com/2163967/87836515-582c4a00-c85e-11ea-9b04-04bec308a1b8.png" height="400" alt="Artifact03">
+Artifact04 | <img src="https://user-images.githubusercontent.com/2163967/87836516-582c4a00-c85e-11ea-9c5b-b651aba2085b.png" height="400" alt="Artifact04">
+Artifact05 | <img src="https://user-images.githubusercontent.com/2163967/87836517-582c4a00-c85e-11ea-9c7a-980a03b4b890.png" height="400" alt="Artifact05">
+Artifact06 | <img src="https://user-images.githubusercontent.com/2163967/87836518-582c4a00-c85e-11ea-8197-111994f9a554.png" height="400" alt="Artifact06">
+Artifact07 | <img src="https://user-images.githubusercontent.com/2163967/87836519-595d7700-c85e-11ea-8de4-bbfe4208755c.png" height="400" alt="Artifact07">
+Artifact08 | <img src="https://user-images.githubusercontent.com/2163967/87836520-59f60d80-c85e-11ea-85c9-63c82a1d2582.png" height="400" alt="Artifact08">
 ArtifactBase | <img src="https://user-images.githubusercontent.com/2163967/87832768-afc5b800-c854-11ea-92f8-8b8cb94c862d.png" height="400" alt="ArtifactBase">
 balljump | <img src="https://user-images.githubusercontent.com/2163967/87832769-afc5b800-c854-11ea-9c26-d1b21e895043.png" height="400" alt="balljump">
 balljump_ray | <img src="https://user-images.githubusercontent.com/2163967/87832770-afc5b800-c854-11ea-9423-25e70b46768c.png" height="400" alt="balljump_ray">
@@ -47,20 +47,20 @@ BarbedWarWasp | <img src="https://user-images.githubusercontent.com/2163967/8783
 BigEyeBall | <img src="https://user-images.githubusercontent.com/2163967/87832955-2cf12d00-c855-11ea-8b2d-c1fbb8d36147.png" height="400" alt="BigEyeBall">
 BigEyeNest | <img src="https://user-images.githubusercontent.com/2163967/87832956-2cf12d00-c855-11ea-867f-83c8a04c2a60.png" height="400" alt="BigEyeNest">
 BigEyeShield | <img src="https://user-images.githubusercontent.com/2163967/87832957-2cf12d00-c855-11ea-8055-bb03ab139ce4.png" height="400" alt="BigEyeShield">
-BigEyeSynapse_01 | <img src="https://user-images.githubusercontent.com/2163967/87832958-2d89c380-c855-11ea-9974-39209effc809.png" height="400" alt="BigEyeSynapse_01">
-BigEyeSynapse_02 |
-BigEyeSynapse_03 |
-BigEyeSynapse_04 |
+BigEyeSynapse_01 | <img src="https://user-images.githubusercontent.com/2163967/87836521-59f60d80-c85e-11ea-9caa-9285e6ede34f.png" height="400" alt="BigEyeSynapse_01">
+BigEyeSynapse_02 | <img src="https://user-images.githubusercontent.com/2163967/87836522-59f60d80-c85e-11ea-8ffa-d3f9273235b0.png" height="400" alt="BigEyeSynapse_02">
+BigEyeSynapse_03 | <img src="https://user-images.githubusercontent.com/2163967/87836524-59f60d80-c85e-11ea-983e-a14d4ae9af28.png" height="400" alt="BigEyeSynapse_03">
+BigEyeSynapse_04 | <img src="https://user-images.githubusercontent.com/2163967/87836525-5a8ea400-c85e-11ea-9da3-319d3d17bf09.png" height="400" alt="BigEyeSynapse_04">
 BigEyeTurret | <img src="https://user-images.githubusercontent.com/2163967/87832960-2d89c380-c855-11ea-86be-d437a2cd9df3.png" height="400" alt="BigEyeTurret">
 blastcap | <img src="https://user-images.githubusercontent.com/2163967/87832964-3084b400-c855-11ea-8904-804bab4eb09b.png" height="400" alt="blastcap">
 brain_unit3_c2 | <img src="https://user-images.githubusercontent.com/2163967/87832965-3084b400-c855-11ea-8447-49fbe47d1fad.png" height="400" alt="brain_unit3_c2">
 Chomtroid | <img src="https://user-images.githubusercontent.com/2163967/87832966-3084b400-c855-11ea-819b-df6e2aa3ea9a.png" height="400" alt="Chomtroid">
 Crate01 | <img src="https://user-images.githubusercontent.com/2163967/87832967-311d4a80-c855-11ea-9fbd-51ecdf1a1a55.png" height="400" alt="Crate01">
-cylBossLaser | <img src="https://user-images.githubusercontent.com/2163967/87832969-311d4a80-c855-11ea-830f-9d55d3885442.png" height="400" alt="cylBossLaser">
+cylBossLaser | <img src="https://user-images.githubusercontent.com/2163967/87836526-5a8ea400-c85e-11ea-909b-b6ab1f5fda18.png" height="400" alt="cylBossLaser">
 cylBossLaserBurn | <img src="https://user-images.githubusercontent.com/2163967/87832976-34183b00-c855-11ea-99da-048d687fd8ea.png" height="400" alt="cylBossLaserBurn">
 cylBossLaserColl | <img src="https://user-images.githubusercontent.com/2163967/87832977-34183b00-c855-11ea-99b4-099ee1c2997a.png" height="400" alt="cylBossLaserColl">
-cylBossLaserG | <img src="https://user-images.githubusercontent.com/2163967/87832980-34183b00-c855-11ea-9102-b265f9de36af.png" height="400" alt="cylBossLaserG">
-cylBossLaserY |
+cylBossLaserG | <img src="https://user-images.githubusercontent.com/2163967/87836527-5a8ea400-c85e-11ea-964a-6442cab78c12.png" height="400" alt="cylBossLaserG">
+cylBossLaserY | <img src="https://user-images.githubusercontent.com/2163967/87836528-5a8ea400-c85e-11ea-9616-edee4fe3eb36.png" height="400" alt="cylBossLaserY">
 cylinderbase | <img src="https://user-images.githubusercontent.com/2163967/87832981-34b0d180-c855-11ea-9c3c-dadcd05e71a0.png" height="400" alt="cylinderbase">
 CylinderBoss | <img src="https://user-images.githubusercontent.com/2163967/87832982-34b0d180-c855-11ea-89fc-684aa564c812.png" height="400" alt="CylinderBoss">
 CylinderBossEye | <img src="https://user-images.githubusercontent.com/2163967/87832986-37abc200-c855-11ea-8077-83eaaa3b8bf9.png" height="400" alt="CylinderBossEye">
