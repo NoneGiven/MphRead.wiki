@@ -5,8 +5,8 @@
 ballDeath | <img src="https://user-images.githubusercontent.com/2163967/87835882-7729dc80-c85c-11ea-8700-f25238aed4f8.png" height="400" alt="ballDeath">
 balljump | <img src="https://user-images.githubusercontent.com/2163967/87835883-77c27300-c85c-11ea-9522-99721a4c0be2.png" height="400" alt="balljump">
 balljump_ray | <img src="https://user-images.githubusercontent.com/2163967/87835884-77c27300-c85c-11ea-818f-2d2f7f521762.png" height="400" alt="balljump_ray">
-bomb | <img src="https://user-images.githubusercontent.com/2163967/87835886-785b0980-c85c-11ea-8371-a13c93653ff9.png" height="400" alt="bomb">
-bombLite | <img src="https://user-images.githubusercontent.com/2163967/87835887-785b0980-c85c-11ea-840b-28e4e623b699.png" height="400" alt="bombLite">
+bomb* | <img src="https://user-images.githubusercontent.com/2163967/87835886-785b0980-c85c-11ea-8371-a13c93653ff9.png" height="400" alt="bomb">
+bombLite* | <img src="https://user-images.githubusercontent.com/2163967/87835887-785b0980-c85c-11ea-840b-28e4e623b699.png" height="400" alt="bombLite">
 bombStart | <img src="https://user-images.githubusercontent.com/2163967/87835888-785b0980-c85c-11ea-91c3-e4bd293e9ee1.png" height="400" alt="bombStart">
 bombStartLite | <img src="https://user-images.githubusercontent.com/2163967/87835890-785b0980-c85c-11ea-9c03-2b3ca7413348.png" height="400" alt="bombStartLite">
 bombStartLiter | <img src="https://user-images.githubusercontent.com/2163967/87835892-785b0980-c85c-11ea-92b5-ffbfe452ec3c.png" height="400" alt="bombStartLiter">
@@ -15,12 +15,12 @@ door | <img src="https://user-images.githubusercontent.com/2163967/87835895-7a24
 door2 | <img src="https://user-images.githubusercontent.com/2163967/87835896-7a24cd00-c85c-11ea-831a-61c2602d2c05.png" height="400" alt="door2">
 door2_holo | <img src="https://user-images.githubusercontent.com/2163967/87835897-7abd6380-c85c-11ea-892c-19d035775a9a.png" height="400" alt="door2_holo">
 effWaspDeath | <img src="https://user-images.githubusercontent.com/2163967/87835898-7abd6380-c85c-11ea-92a5-43c1be9a4726.png" height="400" alt="effWaspDeath">
-furlEffect | <img src="https://user-images.githubusercontent.com/2163967/87835899-7abd6380-c85c-11ea-90b5-b1e55191c1f7.png" height="400" alt="furlEffect">
+furlEffect* | <img src="https://user-images.githubusercontent.com/2163967/87835899-7abd6380-c85c-11ea-90b5-b1e55191c1f7.png" height="400" alt="furlEffect">
 fuzzball | <img src="https://user-images.githubusercontent.com/2163967/87835900-7abd6380-c85c-11ea-9c08-a1a01e0ce677.png" height="400" alt="fuzzball">
 genericmover | <img src="https://user-images.githubusercontent.com/2163967/87835902-7b55fa00-c85c-11ea-998b-757a844f93b8.png" height="400" alt="genericmover">
 gun_idle | <img src="https://user-images.githubusercontent.com/2163967/87835903-7b55fa00-c85c-11ea-8b25-90b78e1eb1d8.png" height="400" alt="gun_idle">
-gunEffElectroCharge | <img src="https://user-images.githubusercontent.com/2163967/87835904-7b55fa00-c85c-11ea-830b-752037fdafac.png" height="400" alt="gunEffElectroCharge">
-gunEffMissileCharge | <img src="https://user-images.githubusercontent.com/2163967/87835908-7d1fbd80-c85c-11ea-87f8-6cd0b23f99ad.png" height="400" alt="gunEffMissileCharge">
+gunEffElectroCharge* | <img src="https://user-images.githubusercontent.com/2163967/87835904-7b55fa00-c85c-11ea-830b-752037fdafac.png" height="400" alt="gunEffElectroCharge">
+gunEffMissileCharge* | <img src="https://user-images.githubusercontent.com/2163967/87835908-7d1fbd80-c85c-11ea-87f8-6cd0b23f99ad.png" height="400" alt="gunEffMissileCharge">
 gunLobFlash | <img src="https://user-images.githubusercontent.com/2163967/87835909-7d1fbd80-c85c-11ea-94be-9417d8bab067.png" height="400" alt="gunLobFlash">
 gunMuzzleFlash | <img src="https://user-images.githubusercontent.com/2163967/87835910-7d1fbd80-c85c-11ea-9111-ac7aa7d4b2dd.png" height="400" alt="gunMuzzleFlash">
 gunSmoke | <img src="https://user-images.githubusercontent.com/2163967/87835911-7d1fbd80-c85c-11ea-92a5-218cbfb249b4.png" height="400" alt="gunSmoke">
@@ -60,7 +60,7 @@ samus_hi_green | <img src="https://user-images.githubusercontent.com/2163967/878
 samus_hi_white | <img src="https://user-images.githubusercontent.com/2163967/87835957-8872e900-c85c-11ea-8f66-b8bc275d2697.png" height="400" alt="samus_hi_white">
 samus_hi_yellow | <img src="https://user-images.githubusercontent.com/2163967/87835959-8872e900-c85c-11ea-8ef5-b3541507d2ce.png" height="400" alt="samus_hi_yellow">
 samus_low_yellow | <img src="https://user-images.githubusercontent.com/2163967/87835960-8872e900-c85c-11ea-9c8f-03768ad9121b.png" height="400" alt="samus_low_yellow">
-spawnEffect | <img src="https://user-images.githubusercontent.com/2163967/87835964-8ad54300-c85c-11ea-9098-1d509a193b2c.png" height="400" alt="spawnEffect">
+spawnEffect* | <img src="https://user-images.githubusercontent.com/2163967/87835964-8ad54300-c85c-11ea-9098-1d509a193b2c.png" height="400" alt="spawnEffect">
 trail | <img src="https://user-images.githubusercontent.com/2163967/87835965-8ad54300-c85c-11ea-8724-ccdb84d0f4ef.png" height="400" alt="trail">
 warWasp | <img src="https://user-images.githubusercontent.com/2163967/87835966-8ad54300-c85c-11ea-9e4e-9ab2e19b81f5.png" height="400" alt="warWasp">
 zoomer | <img src="https://user-images.githubusercontent.com/2163967/87835968-8b6dd980-c85c-11ea-9886-72a0731e455c.png" height="400" alt="zoomer">
