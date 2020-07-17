@@ -7,16 +7,16 @@ Alimbic_Monitor |
 Alimbic_Power | 
 Alimbic_Scanner | 
 Alimbic_Switch | 
-Alimbic_Turret | 0 `img_00`, 1 `img_04`, 2 `img_05`
+Alimbic_Turret | 
 AlimbicBossDoor | 
 AlimbicBossDoorLock | 
-AlimbicCapsule | 
+AlimbicCapsule | Artifact capsule
 AlimbicComputerStationControl | 
 AlimbicComputerStationControl02 | 
 AlimbicDoor | 
 AlimbicDoorLock | 
 AlimbicEnergySensor | 
-AlimbicGhost_01 | 
+AlimbicGhost_01 | Lore scan object
 AlimbicLightPole | 
 AlimbicLightPole02 | 
 AlimbicMorphBallDoor | 
@@ -41,10 +41,10 @@ Artifact06 |
 Artifact07 | 
 Artifact08 | 
 ArtifactBase | 
-balljump | 
-balljump_ray | 
-BarbedWarWasp | 0 `img_00`, 1 `img_02`, 2 `img_03`
-BigEyeBall | 
+balljump | Unused
+balljump_ray | Unused
+BarbedWarWasp | 
+BigEyeBall | Slench
 BigEyeNest | 
 BigEyeShield | 
 BigEyeSynapse_01 | 
@@ -62,13 +62,13 @@ cylBossLaserColl |
 cylBossLaserG | 
 cylBossLaserY | 
 cylinderbase | 
-CylinderBoss | 
+CylinderBoss | Cretaphid
 CylinderBossEye | 
 deathParticle | 
 deepspace | 
 Door_Unit4_RM1 | 
 doubleDamage_img | 
-DripStank_lod0 | 
+DripStank_lod0 | Quadtroid
 ElectroField1 | 
 electroTrail | 
 Elevator | 
@@ -77,8 +77,8 @@ energyBeam |
 filter | 
 flagbase_bounty | 
 flagbase_cap | 
-flagbase_ctf | 0 `green_img`, 1 `orange_img`
-ForceField | 
+flagbase_ctf | 
+ForceField | Affinity weapon force field
 ForceFieldLock | 
 furlEffect | 
 geemer | 
@@ -102,14 +102,12 @@ goreaMeteor |
 goreaMindTrick | 
 Guardbot01_Dead | 
 Guardbot02_Dead | 
-GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
+GuardBot1 | Voldrum
 GuardBot2_lod0 | 
 Guardian_Dead | 
 Guardian_lod0 | 
 Guardian_lod1 | 
 Guardian_Stasis | 
-GuardianR_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-GuardianR_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 gunSmoke | 
 Ice_Console | 
 Ice_Monitor | 
@@ -126,11 +124,11 @@ JumpPad_Ice |
 JumpPad_IceStation | 
 JumpPad_Lava | 
 JumpPad_Station | 
-Kanden_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Kanden_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-KandenAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-KandenAlt_TailBomb | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-KandenGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+Kanden_lod0 | 
+Kanden_lod1 | 
+KandenAlt_lod0 | Stinglarva
+KandenAlt_TailBomb | 
+KandenGun | 
 koth_data_flow | 
 koth_terminal | 
 Lava_Console | 
@@ -138,40 +136,40 @@ Lava_Monitor |
 Lava_Power | 
 Lava_Scanner | 
 Lava_Switch | 
-LavaDemon | 0 `img_00`, 1 `img_03`
+LavaDemon | Fire Spawn
 lines | 
-MoverTest | 
+MoverTest | Unsued
 nox_ice | 
-Nox_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Nox_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-NoxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-NoxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+Nox_lod0 | 
+Nox_lod1 | 
+NoxAlt_lod0 | Vhoscythe
+NoxGun | 
 Octolith | 
 octolith_bounty_img | 
-octolith_ctf | 0 `green_img`, 1 `orange_img`
+octolith_ctf | 
 octolith_simple | 
 particles | 
 particles2 | 
-pick_ammo_green | 
-pick_ammo_orange | 
-pick_dblDamage | 
-pick_deathball | 
-pick_health_A | 
-pick_health_B | 
-pick_health_C | 
-pick_invis | 
-pick_wpn_all | 
-pick_wpn_electro | 
-pick_wpn_ghostbuster | 
-pick_wpn_gorea | 
-pick_wpn_jackhammer | 
-pick_wpn_missile | 
-pick_wpn_mortar | 
-pick_wpn_shotgun | 
-pick_wpn_snipergun | 
-PickUp_AmmoExp | 
-PickUp_EnergyExp | 
-PickUp_MissileExp | 
+pick_ammo_green | Universal Ammo refill
+pick_ammo_orange | Missile refill
+pick_dblDamage | Double damage
+pick_deathball | Deathalt
+pick_health_A | Small health (blue)
+pick_health_B | Medium health (pink)
+pick_health_C | Large health (yellow)
+pick_invis | Cloak
+pick_wpn_all | Affinity weapon
+pick_wpn_electro | Volt Driver
+pick_wpn_ghostbuster | Shock Coil
+pick_wpn_gorea | Omega Cannon
+pick_wpn_jackhammer | Battlehammer
+pick_wpn_missile | Missile
+pick_wpn_mortar | Magmaul
+pick_wpn_shotgun | Judicator
+pick_wpn_snipergun | Imperialist
+PickUp_AmmoExp | Universal Ammo expansion
+PickUp_EnergyExp | Energy Tank
+PickUp_MissileExp | Missile expansion
 pillar | 
 piston_gorealand | 
 pistonmp7 | 
@@ -181,8 +179,8 @@ PlantCarnivarous_PodLeaves |
 PlantCarnivarous_Vine | 
 platform | 
 Platform_Unit4_C1 | 
-PowerBomb | 
-PsychoBit | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
+PowerBomb | Trocra
+PsychoBit | 
 Psychobit_Dead | 
 quads | 
 Ruins_Console | 
@@ -191,40 +189,40 @@ Ruins_Power |
 Ruins_Scanner | 
 Ruins_Switch | 
 samus_ice | 
-Samus_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
-Samus_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
-SamusAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
-SamusGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+Samus_lod0 | 
+Samus_lod1 | 
+SamusAlt_lod0 | Morph Ball
+SamusGun | 
 SamusShip | 
-SecretSwitch | 0 `default`, 1 `pal_01`, 2 `pal_02`, 3 `pal_03`, 4 `pal_04`, 5 `pal_05`, 6 `pal_06`
+SecretSwitch | 
 shriekbat | 
 slots | 
 smasher | 
 sniperBeam | 
 SniperTarget | 
-SphinkTick_lod0 | 
-Spire_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Spire_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-SpireAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-SpireGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+SphinkTick_lod0 | Ithrak
+Spire_lod0 | 
+Spire_lod1 | 
+SpireAlt_lod0 | Dialanche
+SpireGun | 
 splashRing | 
 Switch | 
-Sylux_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Sylux_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-SyluxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-SyluxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
-SyluxShip | 
+Sylux_lod0 | 
+Sylux_lod1 | 
+SyluxAlt_lod0 | Lockjaw
+SyluxGun | 
+SyluxShip | Delano 7
 SyluxTurret | 
 TearParticle | 
-Teleporter | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`, 8 `pal_09`
+Teleporter | 
 TeleporterMP | 
-TeleporterSmall | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`, 8 `pal_09`
+TeleporterSmall | 
 Temroid_lod0 | 
 ThinDoorLock | 
-Trace_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Trace_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-TraceAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-TraceGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+Trace_lod0 | 
+Trace_lod1 | 
+TraceAlt_lod0 | Triskelion
+TraceGun | 
 trail | 
 unit1_land_plat1 | 
 unit1_land_plat2 | 
@@ -255,11 +253,11 @@ unit4_tp1_artifact_wo |
 unit4_tp2_artifact_wo | 
 WallSwitch | 
 warwasp_lod0 | 
-Weavel_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-Weavel_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-WeavelAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-WeavelAlt_Turret_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-WeavelGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
+Weavel_lod0 | 
+Weavel_lod1 | 
+WeavelAlt_lod0 | Halfturret
+WeavelAlt_Turret_lod0 | 
+WeavelGun | 
 zoomer | 
 
 ## Recolors
