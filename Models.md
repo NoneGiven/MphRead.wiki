@@ -245,6 +245,7 @@ unit3_pipe2 |
 unit3_platform | 
 Unit3_platform1 | 
 unit3_platform2 | 
+unit4_mover1 | 
 unit4_mover2 | 
 unit4_mover3 | 
 unit4_mover4 | 
