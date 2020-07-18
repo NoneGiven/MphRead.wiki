@@ -264,9 +264,15 @@ zoomer |
 
 Unless otherwise specified, all models have exactly one recolor named `default` with index 0.
 
+`GuardianR` is a modified version of `Guardian` that can load its alternate palettes, which are unused in the game.
+
+`AlimbicDoor` does not use recolors 5 or 7 in-game. `AlimbicThinDoor` only uses recolors 0 and 7 in-game.
+
 | Name | Recolors |
 :- | :-
 Alimbic_Turret | 0 `img_00`, 1 `img_04`, 2 `img_05`
+AlimbicDoor | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
+AlimbicThinDoor | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 BarbedWarWasp | 0 `img_00`, 1 `img_02`, 2 `img_03`
 flagbase_ctf | 0 `green_img`, 1 `orange_img`
 GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
