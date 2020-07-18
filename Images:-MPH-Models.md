@@ -9,7 +9,7 @@ Alimbic_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87
 Alimbic_Power | <img src="https://user-images.githubusercontent.com/2163967/87832691-945aad00-c854-11ea-859f-b463e6e95dbb.png" height="400" alt="Alimbic_Power">
 Alimbic_Scanner | <img src="https://user-images.githubusercontent.com/2163967/87832704-9ae92480-c854-11ea-9748-ece6348e94b0.png" height="400" alt="Alimbic_Scanner">
 Alimbic_Switch | <img src="https://user-images.githubusercontent.com/2163967/87832705-9ae92480-c854-11ea-9cb1-e415f1bc3499.png" height="400" alt="Alimbic_Switch">
-Alimbic_Turret | <img src="https://user-images.githubusercontent.com/2163967/87832706-9b81bb00-c854-11ea-995a-185f64830e15.png" height="400" alt="Alimbic_Turret">
+Alimbic_Turret | <img src="https://user-images.githubusercontent.com/2163967/87832706-9b81bb00-c854-11ea-995a-185f64830e15.png" height="400" alt="Alimbic_Turret"><br><a href="https://user-images.githubusercontent.com/2163967/87858028-3338e500-c8f9-11ea-930f-5031d2a86f33.png" target="_blank"><img src="https://user-images.githubusercontent.com/2163967/87858028-3338e500-c8f9-11ea-930f-5031d2a86f33.png" height="150" alt="Alimbic_Turret"></a>
 AlimbicBossDoor | <img src="https://user-images.githubusercontent.com/2163967/87832708-9b81bb00-c854-11ea-873a-2c187a1e42a5.png" height="400" alt="AlimbicBossDoor">
 AlimbicBossDoorLock | <img src="https://user-images.githubusercontent.com/2163967/87832710-9b81bb00-c854-11ea-878b-13f3ba252a4f.png" height="400" alt="AlimbicBossDoorLock">
 AlimbicCapsule | <img src="https://user-images.githubusercontent.com/2163967/87832715-9e7cab80-c854-11ea-896c-ae4e444801e9.png" height="400" alt="AlimbicCapsule">
