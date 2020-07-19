@@ -77,9 +77,9 @@ Elevator | <img src="https://user-images.githubusercontent.com/2163967/87832995-
 EnemySpawner | <img src="https://user-images.githubusercontent.com/2163967/87832996-3c707600-c855-11ea-840f-b54e210163bc.png" height="400" alt="EnemySpawner">
 energyBeam | <img src="https://user-images.githubusercontent.com/2163967/87833004-4003fd00-c855-11ea-9122-7578748166f4.png" height="400" alt="energyBeam">
 filter* | <img src="https://user-images.githubusercontent.com/2163967/87833006-409c9380-c855-11ea-8eb1-6ff2b7906c56.png" height="400" alt="filter">
-flagbase_bounty | <img src="https://user-images.githubusercontent.com/2163967/87833007-409c9380-c855-11ea-9e30-f8cd4a564f4a.png" height="400" alt="flagbase_bounty">
+flagbase_bounty | <img src="https://user-images.githubusercontent.com/2163967/87885122-6a82c100-c9e1-11ea-8708-aecb5779d764.png" height="400" alt="flagbase_bounty">
 flagbase_cap | <img src="https://user-images.githubusercontent.com/2163967/87833008-409c9380-c855-11ea-91e3-cdecead1ba1b.png" height="400" alt="flagbase_cap">
-flagbase_ctf | <img src="https://user-images.githubusercontent.com/2163967/87833009-409c9380-c855-11ea-918a-afc206c1b1d6.png" height="400" alt="flagbase_ctf"><br><a href="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png"><img src="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png" height="150" alt="flagbase_ctf recolors"></a>
+flagbase_ctf | <img src="https://user-images.githubusercontent.com/2163967/87885121-69ea2a80-c9e1-11ea-8766-7c69a471bc6f.png" height="400" alt="flagbase_ctf"><br><a href="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png"><img src="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png" height="150" alt="flagbase_ctf recolors"></a>
 ForceField | <img src="https://user-images.githubusercontent.com/2163967/87833015-44301a80-c855-11ea-984c-0508e14620ff.png" height="400" alt="ForceField">
 ForceFieldLock | <img src="https://user-images.githubusercontent.com/2163967/87833016-44301a80-c855-11ea-83c7-d65abd6c21bd.png" height="400" alt="ForceFieldLock">
 furlEffect* | <img src="https://user-images.githubusercontent.com/2163967/87833018-44301a80-c855-11ea-8872-15c7a3298912.png" height="400" alt="furlEffect">
@@ -118,7 +118,7 @@ Ice_Scanner | <img src="https://user-images.githubusercontent.com/2163967/878331
 Ice_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833131-6aee5100-c855-11ea-8453-2e33c16c7995.png" height="400" alt="Ice_Switch">
 iceShard | <img src="https://user-images.githubusercontent.com/2163967/87833132-6aee5100-c855-11ea-9f9f-ce89f90260bd.png" height="400" alt="iceShard">
 iceWave* | <img src="https://user-images.githubusercontent.com/2163967/87833134-6b86e780-c855-11ea-964e-c80dc70b8d77.png" height="400" alt="iceWave">
-items_base | <img src="https://user-images.githubusercontent.com/2163967/87833135-6b86e780-c855-11ea-8142-bc65eae104da.png" height="400" alt="items_base">
+items_base | <img src="https://user-images.githubusercontent.com/2163967/87885123-6a82c100-c9e1-11ea-84e6-7a93b80b5e44.png" height="400" alt="items_base">
 JumpPad | <img src="https://user-images.githubusercontent.com/2163967/87833136-6b86e780-c855-11ea-9482-ab54d0cb363d.png" height="400" alt="JumpPad">
 JumpPad_Alimbic | <img src="https://user-images.githubusercontent.com/2163967/87833146-6e81d800-c855-11ea-8c3b-000096a79f48.png" height="400" alt="JumpPad_Alimbic">
 JumpPad_Beam | <img src="https://user-images.githubusercontent.com/2163967/87833148-6e81d800-c855-11ea-9ae1-dad416977805.png" height="400" alt="JumpPad_Beam">
