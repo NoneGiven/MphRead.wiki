@@ -21,8 +21,8 @@ furlEffect* | <img src="https://user-images.githubusercontent.com/2163967/878358
 fuzzball | <img src="https://user-images.githubusercontent.com/2163967/87835900-7abd6380-c85c-11ea-9c08-a1a01e0ce677.png" height="400" alt="fuzzball">
 genericmover | <img src="https://user-images.githubusercontent.com/2163967/87835902-7b55fa00-c85c-11ea-998b-757a844f93b8.png" height="400" alt="genericmover">
 gun_idle | <img src="https://user-images.githubusercontent.com/2163967/87835903-7b55fa00-c85c-11ea-8b25-90b78e1eb1d8.png" height="400" alt="gun_idle">
-gunEffElectroCharge* | <img src="https://user-images.githubusercontent.com/2163967/87835904-7b55fa00-c85c-11ea-830b-752037fdafac.png" height="400" alt="gunEffElectroCharge">
-gunEffMissileCharge* | <img src="https://user-images.githubusercontent.com/2163967/87835908-7d1fbd80-c85c-11ea-87f8-6cd0b23f99ad.png" height="400" alt="gunEffMissileCharge">
+gunEffElectroCharge* | <img src="https://user-images.githubusercontent.com/2163967/88001231-98ddca80-cacd-11ea-9b3a-b9ef38fdad8f.png" height="400" alt="gunEffElectroCharge">
+gunEffMissileCharge* | <img src="https://user-images.githubusercontent.com/2163967/88001233-99766100-cacd-11ea-9cae-5797a7039e5d.png" height="400" alt="gunEffMissileCharge">
 gunLobFlash | <img src="https://user-images.githubusercontent.com/2163967/87835909-7d1fbd80-c85c-11ea-94be-9417d8bab067.png" height="400" alt="gunLobFlash">
 gunMuzzleFlash | <img src="https://user-images.githubusercontent.com/2163967/87835910-7d1fbd80-c85c-11ea-9111-ac7aa7d4b2dd.png" height="400" alt="gunMuzzleFlash">
 gunSmoke | <img src="https://user-images.githubusercontent.com/2163967/87835911-7d1fbd80-c85c-11ea-92a5-218cbfb249b4.png" height="400" alt="gunSmoke">
