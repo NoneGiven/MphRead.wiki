@@ -75,7 +75,7 @@ ElectroField1 | <img src="https://user-images.githubusercontent.com/2163967/8783
 electroTrail* | <img src="https://user-images.githubusercontent.com/2163967/87832994-3bd7df80-c855-11ea-9097-ab7e5d33cb6c.png" height="400" alt="electroTrail">
 Elevator | <img src="https://user-images.githubusercontent.com/2163967/87832995-3bd7df80-c855-11ea-88d1-a9d5144c09a1.png" height="400" alt="Elevator">
 EnemySpawner | <img src="https://user-images.githubusercontent.com/2163967/87832996-3c707600-c855-11ea-840f-b54e210163bc.png" height="400" alt="EnemySpawner">
-energyBeam | <img src="https://user-images.githubusercontent.com/2163967/87833004-4003fd00-c855-11ea-9122-7578748166f4.png" height="400" alt="energyBeam">
+energyBeam | <img src="https://user-images.githubusercontent.com/2163967/88707292-0e562600-d0e0-11ea-86ec-4b0dff4964dd.png" height="400" alt="energyBeam">
 filter* | <img src="https://user-images.githubusercontent.com/2163967/87833006-409c9380-c855-11ea-8eb1-6ff2b7906c56.png" height="400" alt="filter">
 flagbase_bounty | <img src="https://user-images.githubusercontent.com/2163967/87885122-6a82c100-c9e1-11ea-8708-aecb5779d764.png" height="400" alt="flagbase_bounty">
 flagbase_cap | <img src="https://user-images.githubusercontent.com/2163967/87885121-69ea2a80-c9e1-11ea-8766-7c69a471bc6f.png" height="400" alt="flagbase_cap">
