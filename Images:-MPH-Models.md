@@ -90,7 +90,7 @@ Generic_Power | <img src="https://user-images.githubusercontent.com/2163967/8783
 Generic_Scanner | <img src="https://user-images.githubusercontent.com/2163967/87833054-51e5a000-c855-11ea-9588-b303b82d6804.png" height="400" alt="Generic_Scanner">
 Generic_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833055-51e5a000-c855-11ea-834f-49303e3ab2a5.png" height="400" alt="Generic_Switch">
 geo1 | <img src="https://user-images.githubusercontent.com/2163967/87833058-527e3680-c855-11ea-8e2f-8430b9612da3.png" height="400" alt="geo1">
-GhostSwitch | <img src="https://user-images.githubusercontent.com/2163967/87833074-5742ea80-c855-11ea-9b77-b8854f3f683f.png" height="400" alt="GhostSwitch">
+GhostSwitch | <img src="https://user-images.githubusercontent.com/2163967/88707497-4fe6d100-d0e0-11ea-8c9b-1654cd287c17.png" height="400" alt="GhostSwitch">
 Gorea1A_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833076-57db8100-c855-11ea-8adc-21d712285446.png" height="400" alt="Gorea1A_lod0">
 Gorea1B_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833078-57db8100-c855-11ea-9165-112de4555b25.png" height="400" alt="Gorea1B_lod0">
 Gorea2_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833080-58741780-c855-11ea-81e4-60223dec60c3.png" height="400" alt="Gorea2_lod0">
