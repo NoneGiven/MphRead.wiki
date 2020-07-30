@@ -3,6 +3,7 @@ Model files begin with one `Header` struct.
 - [Header](#Header)
 - [Mesh](#Mesh)
 - [DisplayList](#DisplayList)
+- [Material](#Material)
 
 See also: [[Types]]
 
@@ -63,3 +64,42 @@ See also: [[Types]]
 0x04 | 4 | uint | Size | Size of data in bytes
 0x08 | 12 | vec3fx32 | MinCoordinates | ?
 0x14 | 12 | vec3fx32 | MaxCoordinates | ?
+
+## Material
+
+- Size: 0x84 (132)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 64 | char[] | Name | Material name
+0x40 | 1 | byte | Lighting | Lighting mode
+0x41 | 1 | byte | Culling | Culling mode
+0x42 | 1 | byte | Alpha | Material opacity
+0x43 | 1 | byte | Wireframe | ?
+0x44 | 2 | ushort | PaletteId | Index of this material's `Palette`
+0x46 | 2 | ushort | TextureId | Index of this material's `Texture`
+0x48 | 1 | byte | XRepeat | Horizontal texcoord repeat mode
+0x49 | 1 | byte | YRepeat | Vertical texcoord repeat mode
+0x4A | 3 | ColorRgb | Diffuse | Diffuse lighting color
+0x4D | 3 | ColorRgb | Ambient | Ambient lighting color
+0x50 | 3 | ColorRgb | Specular | Specular lighting color
+0x53 | 1 |  |  | 
+0x54 | 4 | uint | PolygonMode | Polygon mode
+0x58 | 1 | byte | RenderMode | Render mode
+0x59 | 1 | byte | AnimationFlags | Material animation flags
+0x5A | 2 |  |  | 
+0x5C | 4 | uint | TexcoordTransformMode | Texgen mode
+0x60 | 2 | ushort | TexcoordAnimationId | ?
+0x62 | 2 |  |  | 
+0x64 | 4 | uint | MatrixId | Index of this material's `TextureMatrix`
+0x68 | 4 | fx32 | ScaleS | Horizontal texcoord scale
+0x6C | 4 | fx32 | ScaleT | Vertical texcoord scale
+0x70 | 2 | ushort | RotateZ | Texcoord rotation
+0x72 | 2 |  |  | 
+0x74 | 4 | fx32 | TranslateS | Horizontal texcoord translation
+0x78 | 4 | fx32 | TranslateT | Vertical texcoord translation
+0x7C | 2 | ushort | MaterialAnimationId | ?
+0x7E | 2 |  |  | 
+0x80 | 1 | byte | PackedRepeatMode | ?
+0x81 | 1 |  |  | 
+0x82 | 2 |  |  | 
