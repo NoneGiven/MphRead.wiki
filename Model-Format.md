@@ -139,7 +139,7 @@ See also: [[Types]]
 0x08 | 4 |  |  | 
 0x0C | 4 |  | | 
 
-## Palette
+## Node
 
 - Size: 0xF0 (240)
 
