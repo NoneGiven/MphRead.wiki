@@ -4,6 +4,11 @@ Render instruction metadata is contained in [[DisplayList|Model Format#DisplayLi
 
 Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, vector, and texcoord values are [[fixed-point|Types#Fixed]], but with differing numbers of bits for each part, which are outlined below.
 
+| Instructions |  |  |  |  |  |  |
+:- | :- | :- | :- | :- | :- | :-
+[NOP](#NOP) | [MTX_RESTORE](#MTX_RESTORE) | [COLOR](#COLOR) | [NORMAL](#NORMAL) | [TEXCOORD](#TEXCOORD) | [VTX_16](#VTX_16) | [VTX_10](#VTX_10)
+[VTX_XY](#VTX_XY) | [VTX_XZ](#VTX_XZ) | [VTX_YZ](#VTX_YZ) | [VTX_DIFF](#VTX_DIFF) | [DIF_AMB](#DIF_AMB) | [BEGIN_VTXS](#BEGIN_VTXS) | [END_VTXS](#END_VTXS)
+
 ## NOP
 
 | ID | Code | Arity | Description
@@ -226,8 +231,15 @@ The vertex coordinates have 1 sign bit, 0 bits for integral digits, and 9 bits f
 
 | Bits | Count | Description |
 :- | :- | :-
-0 - 1 | 2 | Primitive type
+0 - 1 | 2 | Primitive type ID
 2 - 31 | 30 | Unused
+
+| ID | Primitive Type |
+:- | :-
+0 | Triangles
+1 | Quads
+2 | Triangle strip
+3 | Quad strip
 
 ## END_VTXS
 
