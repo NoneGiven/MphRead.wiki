@@ -76,7 +76,7 @@ Texture and palette data can be found in either the model file or an external [[
 0x40 | 1 | byte | Lighting | Lighting mode
 0x41 | 1 | byte | Culling | Culling mode
 0x42 | 1 | byte | Alpha | Material opacity
-0x43 | 1 | byte | Wireframe | ?
+0x43 | 1 | byte | Wireframe | Whether meshes using this material should be rendered as wireframes
 0x44 | 2 | ushort | PaletteId | Index of this material's `Palette`
 0x46 | 2 | ushort | TextureId | Index of this material's `Texture`
 0x48 | 1 | byte | XRepeat | Horizontal texcoord repeat mode
