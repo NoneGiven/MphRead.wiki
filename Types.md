@@ -17,3 +17,15 @@ To convert to floating-point, divide the integer by `1 << 12` as a float. To con
 0x00 | 4 | fx32| X
 0x04 | 4 | fx32 | Y
 0x08 | 4 | fx32 | Z
+
+## ColorRgb
+
+- Size: 0x3 (3)
+
+`ColorRgb` is a 3-element struct of Nintendo DS color values. NDS color values are in the range `0` to `31` (5-bit color). `0` is equivalent to a float color value of `0.0`, and `31` is equivalent to `1.0`.
+
+| Offset | Size | Type | Name
+:- | :- | :- | :-
+0x00 | 1 | byte | Red
+0x01 | 1 | byte | Green
+0x02 | 1 | byte | Blue
