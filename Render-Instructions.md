@@ -2,7 +2,7 @@ Render instructions are commands which are used by the Nintendo DS GPU to render
 
 Render instruction metadata is contained in [[DisplayList|Model Format#DisplayList]] structs in the model file. Render instructions outside of `DisplayList` data are used by MPH for other purposes, such as [[lighting]], and may include codes not listed here.
 
-Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, vector, and texcoord values are [[fixed-point|Types#Fixed]], but with differing numbers of bits for each part, which are outlined below.
+Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, normal, and texcoord values are [[fixed-point|Types#Fixed]], but with differing numbers of bits for each part, which are outlined below.
 
 | Instructions |  |  |  |  |  |  |
 :- | :- | :- | :- | :- | :- | :-
