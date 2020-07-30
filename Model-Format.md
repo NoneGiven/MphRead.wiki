@@ -5,6 +5,7 @@ Model files begin with one `Header` struct.
 - [DisplayList](#DisplayList)
 - [Material](#Material)
 - [Texture](#Texture)
+- [Palette](#Palette)
 
 See also: [[Types]]
 
@@ -125,3 +126,14 @@ See also: [[Types]]
 0x24 | 1 | byte | PackedSize | ?
 0x25 | 1 | byte | NativeTextureFormat | ?
 0x26 | 2 | ushort | TextureObjRef | ?
+
+## Palette
+
+- Size: 0x10 (16)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 4 | uint | Offset | Offset to palette data
+0x04 | 4 | uint | Count | Number of entries in palette
+0x08 | 4 |  |  | 
+0x0C | 4 |  | | 
