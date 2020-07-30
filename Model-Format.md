@@ -37,3 +37,12 @@ Model files begin with one `Header` struct.
 0x5C | 4 | uint | TextureAnimations | Offset to `TextureAnimationGroup` metadata
 0x60 | 2 | ushort | MeshCount | Number of `Mesh` structs
 0x62 | 2 | ushort | MatrixCount | Number of `TextureMatrix` structs
+
+## Mesh
+
+- Size: 0x4 (4)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 2 | ushort | MaterialId | Index of this mesh's `Material`
+0x02 | 2 | ushort | DlistId | Index of this mesh's `DisplayList`
