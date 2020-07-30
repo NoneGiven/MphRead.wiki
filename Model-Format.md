@@ -1,6 +1,6 @@
 | Structs | Enums |
 | :- | :- |
-| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[LightingMode](#LightingMode)</li><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li></ul> |
+| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[LightingMode](#LightingMode)</li><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li><li>[BillboardMode](#BillboardMode)</li></ul> |
 
 See also: [[Types]], [[Render Instructions]]
 
@@ -73,23 +73,23 @@ Texture and palette data can be found in either the model file or an external [[
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 64 | char[] | Name | Material name
-0x40 | 1 | byte | Lighting | Lighting mode
-0x41 | 1 | byte | Culling | Culling mode
-0x42 | 1 | byte | Alpha | Material opacity
+0x40 | 1 | byte | Lighting | [Lighting mode](#LightingMode)
+0x41 | 1 | byte | Culling | [Culling mode](#CullingMode)
+0x42 | 1 | byte | Alpha | Material opacity (0 to 31)
 0x43 | 1 | byte | Wireframe | Whether meshes using this material should be rendered as wireframes
 0x44 | 2 | ushort | PaletteId | Index of this material's `Palette`
 0x46 | 2 | ushort | TextureId | Index of this material's `Texture`
-0x48 | 1 | byte | XRepeat | Horizontal texcoord repeat mode
-0x49 | 1 | byte | YRepeat | Vertical texcoord repeat mode
+0x48 | 1 | byte | XRepeat | Horizontal texcoord [repeat mode](#RepeatMode)
+0x49 | 1 | byte | YRepeat | Vertical texcoord [repeat mode](#RepeatMode)
 0x4A | 3 | ColorRgb | Diffuse | Diffuse lighting color
 0x4D | 3 | ColorRgb | Ambient | Ambient lighting color
 0x50 | 3 | ColorRgb | Specular | Specular lighting color
 0x53 | 1 |  |  | 
-0x54 | 4 | uint | PolygonMode | Polygon mode
-0x58 | 1 | byte | RenderMode | Render mode
+0x54 | 4 | uint | PolygonMode | [Polygon mode](#PolygonMode)
+0x58 | 1 | byte | RenderMode | [Render mode](#RenderMode)
 0x59 | 1 | byte | AnimationFlags | Material animation flags
 0x5A | 2 |  |  | 
-0x5C | 4 | uint | TexcoordTransformMode | Texgen mode
+0x5C | 4 | uint | TexcoordTransformMode | [Texgen mode](#TexgenMode)
 0x60 | 2 | ushort | TexcoordAnimationId | ?
 0x62 | 2 |  |  | 
 0x64 | 4 | uint | MatrixId | Index of this material's `TextureMatrix`
@@ -111,7 +111,7 @@ Texture and palette data can be found in either the model file or an external [[
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 2 | ushort | Format | Texture format
+0x00 | 2 | ushort | Format | [Texture format](#TextureFormat)
 0x02 | 2 | ushort | Width | Image width
 0x04 | 2 | ushort | Height | Image height
 0x06 | 2 | ushort | Padding | ?
@@ -160,7 +160,7 @@ Texture and palette data can be found in either the model file or an external [[
 0x70 | 4 |  |  | 
 0x74 | 12 | vec3fx32 | Vector1 | ?
 0x80 | 12 | vec3fx32 | Vector2 | ?
-0x8C | 1 | byte | Billboard | Billboard mode
+0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
 0x8D | 1 | byte |  | 
 0x8E | 2 | ushort |  | 
 0x90 | 48 | mat43fx32 | Transform | Node transform
@@ -255,3 +255,13 @@ Texture and palette data can be found in either the model file or an external [[
 6 | PaletteA3I5 | Palette with 5 bits for index and 3 bits for alpha
 
 Format 3 would correspond to "4x4-Texel Compressed Texture," which is not used by MPH.
+
+## BillboardMode
+
+- Type: `byte`
+
+| Value | Name | Description
+:- | :- | :-
+0 | None | Not a billboard
+1 | Sphere | Spherical billboard
+2 | Cylinder | Cylindrical billboard
