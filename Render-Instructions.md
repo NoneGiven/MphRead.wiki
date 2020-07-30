@@ -218,11 +218,19 @@ The vertex coordinates have 1 sign bit, 0 bits for integral digits, and 9 bits f
 
 | ID | Code | Arity | Description
 :- | :- | :- | :-
-0x500 | BEGIN_VTXS | 1 | Do nothing
+0x500 | BEGIN_VTXS | 1 | Begin specifying vertices for next polygon
 
+**Argument 0**
+
+- Polygon primitive type
+
+| Bits | Count | Description |
+:- | :- | :-
+0 - 1 | 2 | Primitive type
+2 - 31 | 30 | Unused
 
 ## END_VTXS
 
 | ID | Code | Arity | Description
 :- | :- | :- | :-
-0x504 | END_VTXS | 0 | Do nothing
+0x504 | END_VTXS | 0 | End specifying vertices for current polygon
