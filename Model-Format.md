@@ -61,5 +61,5 @@ See also: [[Types]]
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to render instruction data
 0x04 | 4 | uint | Size | Size of data in bytes
-0x08 | 12 | vec3fx32 | MinCoordinates | Minimum vertex coordinates
-0x14 | 12 | vec3fx32 | MaxCoordinates | Maximum vertex coordinates
+0x08 | 12 | vec3fx32 | MinCoordinates | ?
+0x14 | 12 | vec3fx32 | MaxCoordinates | ?
