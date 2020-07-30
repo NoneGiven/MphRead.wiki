@@ -160,8 +160,8 @@ See also: [[Types]]
 0x62 | 2 |  |  | 
 0x64 | 12 | vec3fx32 | Position | Node position
 0x70 | 4 |  |  | 
-0x74 | 12 | vec3fx32 | Vector1 | Node up vector
-0x80 | 12 | vec3fx32 | Vector2 | Node right vector
+0x74 | 12 | vec3fx32 | Vector1 | ?
+0x80 | 12 | vec3fx32 | Vector2 | ?
 0x8C | 1 | byte | Billboard | Billboard mode
 0x8D | 1 | byte |  | 
 0x8E | 2 | ushort |  | 
