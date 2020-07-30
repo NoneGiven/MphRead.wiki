@@ -1,5 +1,9 @@
 Model files begin with one `Header` struct.
 
+- [Header](#Header)
+- [Mesh](#Mesh)
+- [DisplayList](#DisplayList)
+
 ## Header
 
 - Size: 0x64 (100)
