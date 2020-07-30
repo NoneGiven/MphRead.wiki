@@ -4,7 +4,9 @@
 
 See also: [[Types]]
 
-Model files begin with one `Header` struct.
+Model files begin with one `Header` struct. The header has offsets and counts to `Mesh`, `Material`, `Texture`, `Palette`, `Node`, and `TextureMatrix` structs. There is also an offset to `DisplayList` structs, and the count for display lists is the same as number of meshes.
+
+Texture and palette data can be found in either the model file or an external [[texture file]]. Animation data can be found in an external [[animation file]]. Some models have multiple [[recolors|recolor]], which are alternate sets of texture/palette data found in separate external files.
 
 ## Header
 
