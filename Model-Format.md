@@ -1,5 +1,7 @@
 Model files begin with one `Header` struct.
 
+Structs:
+
 - [Header](#Header)
 - [Mesh](#Mesh)
 - [DisplayList](#DisplayList)
@@ -7,6 +9,16 @@ Model files begin with one `Header` struct.
 - [Texture](#Texture)
 - [Palette](#Palette)
 - [Node](#Node)
+
+Enums:
+
+- LightingMode
+- CullingMode
+- RepeatMode
+- PolygonMode
+- RenderMode
+- TexgenMode
+- TextureFormat
 
 See also: [[Types]]
 
