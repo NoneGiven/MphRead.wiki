@@ -2,7 +2,7 @@
 | :- | :- |
 | <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[LightingMode](#LightingMode)</li><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li></ul> |
 
-See also: [[Types]]
+See also: [[Types]], [[Render Instructions]]
 
 Model files begin with one `Header` struct. The header has offsets and counts to `Mesh`, `Material`, `Texture`, `Palette`, `Node`, and `TextureMatrix` structs. There is also an offset to `DisplayList` structs, and the count for display lists is the same as number of meshes.
 
