@@ -1,3 +1,7 @@
+- [Fixed](#Fixed)
+- [Vector3Fx](#Vector3Fx)
+- [ColorRgb](#ColorRgb)
+
 ## Fixed
 
 - Size: 0x4 (4)
