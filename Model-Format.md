@@ -6,6 +6,7 @@ Model files begin with one `Header` struct.
 - [Material](#Material)
 - [Texture](#Texture)
 - [Palette](#Palette)
+- [Node](#Node)
 
 See also: [[Types]]
 
@@ -137,3 +138,43 @@ See also: [[Types]]
 0x04 | 4 | uint | Count | Number of entries in palette
 0x08 | 4 |  |  | 
 0x0C | 4 |  | | 
+
+## Palette
+
+- Size: 0xF0 (240)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 64 | char[] | Name | Node name
+0x40 | 2 | ushort | ParentId | Parent node index
+0x42 | 2 | ushort | ChildId | Child node index
+0x44 | 2 | ushort | NextId | Next node index
+0x46 | 2 |  |  | 
+0x48 | 4 | uint | Enabled | Whether this node should be rendered
+0x4C | 2 | ushort | MeshCount | Number of `Mesh` structs
+0x4E | 2 | ushort | MeshId | Index of the first mesh multiplied by 2
+0x50 | 12 | vec3fx32 | Scale | Node scale
+0x5C | 2 | short | AngleX | Node X rotation
+0x5E | 2 | short | AngleY | Node Y rotation
+0x60 | 2 | short | AngleZ | Node Z rotation
+0x62 | 2 |  |  | 
+0x64 | 12 | vec3fx32 | Position | Node position
+0x70 | 4 |  |  | 
+0x74 | 12 | vec3fx32 | Vector1 | Node up vector
+0x80 | 12 | vec3fx32 | Vector2 | Node right vector
+0x8C | 1 | byte | Billboard | Billboard mode
+0x8D | 1 | byte |  | 
+0x8E | 2 | ushort |  | 
+0x90 | 48 | mat43fx32 | Transform | Node transform
+0xC0 | 4 |  |  | 
+0xC4 | 4 |  |  | 
+0xC8 | 4 |  |  | 
+0xCC | 4 |  |  | 
+0xD0 | 4 |  |  | 
+0xD4 | 4 |  |  | 
+0xD8 | 4 |  |  | 
+0xDC | 4 |  |  | 
+0xE0 | 4 |  |  | 
+0xE4 | 4 |  |  | 
+0xE8 | 4 |  |  | 
+0xEC | 4 |  |  | 
