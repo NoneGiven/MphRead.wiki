@@ -4,6 +4,7 @@ Model files begin with one `Header` struct.
 - [Mesh](#Mesh)
 - [DisplayList](#DisplayList)
 - [Material](#Material)
+- [Texture](#Texture)
 
 See also: [[Types]]
 
@@ -103,3 +104,24 @@ See also: [[Types]]
 0x80 | 1 | byte | PackedRepeatMode | ?
 0x81 | 1 |  |  | 
 0x82 | 2 |  |  | 
+
+## Texture
+
+- Size: 0x28 (40)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 2 | ushort | Format | Texture format
+0x02 | 2 | ushort | Width | Image width
+0x04 | 2 | ushort | Height | Image height
+0x06 | 2 | ushort | Padding | ?
+0x08 | 4 | uint | ImageOffset | Offset to image data
+0x0C | 4 | uint | ImageSize | Data size in bytes
+0x10 | 4 |  |  | 
+0x14 | 4 |  |  | 
+0x18 | 4 | uint | VramOffset | ?
+0x1C | 4 | uint | Opaque | Opacity flag
+0x20 | 4 |  |  | 
+0x24 | 1 | byte | PackedSize | ?
+0x25 | 1 | byte | NativeTextureFormat | ?
+0x26 | 2 | ushort | TextureObjRef | ?
