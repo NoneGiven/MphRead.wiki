@@ -1,32 +1,16 @@
-Model files begin with one `Header` struct.
-
-Structs:
-
-- [Header](#Header)
-- [Mesh](#Mesh)
-- [DisplayList](#DisplayList)
-- [Material](#Material)
-- [Texture](#Texture)
-- [Palette](#Palette)
-- [Node](#Node)
-
-Enums:
-
-- [LightingMode](#LightingMode)
-- [CullingMode](#CullingMode)
-- [RepeatMode](#RepeatMode)
-- [PolygonMode](#PolygonMode)
-- [RenderMode](#RenderMode)
-- [TexgenMode](#TexgenMode)
-- [TextureFormat](#TextureFormat)
+| Structs | Enums |
+| :- | :- |
+| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[LightingMode](#LightingMode)</li><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li></ul> |
 
 See also: [[Types]]
+
+Model files begin with one `Header` struct.
 
 ## Header
 
 - Size: 0x64 (100)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | ScaleFactor | See `ScaleBase`
 0x04 | 4 | fx32 | ScaleBase | `Scale = ScaleBase * (1 << ScaleFactor)`
@@ -64,7 +48,7 @@ See also: [[Types]]
 
 - Size: 0x4 (4)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 2 | ushort | MaterialId | Index of this mesh's `Material`
 0x02 | 2 | ushort | DlistId | Index of this mesh's `DisplayList`
@@ -73,7 +57,7 @@ See also: [[Types]]
 
 - Size: 0x20 (32)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to render instruction data
 0x04 | 4 | uint | Size | Size of data in bytes
@@ -84,7 +68,7 @@ See also: [[Types]]
 
 - Size: 0x84 (132)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 64 | char[] | Name | Material name
 0x40 | 1 | byte | Lighting | Lighting mode
@@ -123,7 +107,7 @@ See also: [[Types]]
 
 - Size: 0x28 (40)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 2 | ushort | Format | Texture format
 0x02 | 2 | ushort | Width | Image width
@@ -144,7 +128,7 @@ See also: [[Types]]
 
 - Size: 0x10 (16)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to palette data
 0x04 | 4 | uint | Count | Number of entries in palette
@@ -155,7 +139,7 @@ See also: [[Types]]
 
 - Size: 0xF0 (240)
 
-| Offset | Size | Type | Name | Description
+| Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 64 | char[] | Name | Node name
 0x40 | 2 | ushort | ParentId | Parent node index
@@ -195,7 +179,7 @@ See also: [[Types]]
 
 - Type: `byte`
 
-| Value | Name | Description
+| Value | Name | Description |
 :- | :- | :-
 0 | None | Material does not use lighting
 1 | Enabled | Material uses lighting
@@ -205,7 +189,7 @@ See also: [[Types]]
 
 - Type: `byte`
 
-| Value | Name | Description
+| Value | Name | Description |
 :- | :- | :-
 0 | Neither | Face culling is disabled
 1 | Front | Front faces are culled
@@ -215,7 +199,7 @@ See also: [[Types]]
 
 - Type: `byte`
 
-| Value | Name | Description
+| Value | Name | Description |
 :- | :- | :-
 0 | Clamp | Texcoords are clamped between `0.0` and `1.0`
 1 | Repeat | Texcoords repeat from `0.0` to `1.0`
@@ -225,7 +209,7 @@ See also: [[Types]]
 
 - Type: `uint`
 
-| Value | Name | Description
+| Value | Name | Description |
 :- | :- | :-
 0 | Modulate | Default rendering
 1 | Decal | Opacity is always `1.0`
@@ -236,7 +220,7 @@ See also: [[Types]]
 
 - Type: `byte`
 
-| Value | Name | Description
+| Value | Name | Description |
 :- | :- | :-
 0 | Normal | Default rendering
 1 | Decal | Material only renders on another surface
