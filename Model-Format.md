@@ -46,3 +46,14 @@ Model files begin with one `Header` struct.
 :- | :- | :- | :- | :-
 0x00 | 2 | ushort | MaterialId | Index of this mesh's `Material`
 0x02 | 2 | ushort | DlistId | Index of this mesh's `DisplayList`
+
+## DisplayList
+
+- Size: 0x20 (32)
+
+| Offset | Size | Type | Name | Description
+:- | :- | :- | :- | :-
+0x00 | 4 | uint | Offset | Offset to render instruction data
+0x04 | 4 | uint | Size | Size of data in bytes
+0x08 | 12 | vec3fx32 | MinCoordinates | Minimum vertex coordinates
+0x14 | 12 | vec3fx32 | MaxCoordinates | Maximum vertex coordinates
