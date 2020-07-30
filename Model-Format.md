@@ -12,13 +12,13 @@ Structs:
 
 Enums:
 
-- LightingMode
-- CullingMode
-- RepeatMode
-- PolygonMode
-- RenderMode
-- TexgenMode
-- TextureFormat
+- [LightingMode](#LightingMode)
+- [CullingMode](#CullingMode)
+- [RepeatMode](#RepeatMode)
+- [PolygonMode](#PolygonMode)
+- [RenderMode](#RenderMode)
+- [TexgenMode](#TexgenMode)
+- [TextureFormat](#TextureFormat)
 
 See also: [[Types]]
 
@@ -190,3 +190,82 @@ See also: [[Types]]
 0xE4 | 4 |  |  | 
 0xE8 | 4 |  |  | 
 0xEC | 4 |  |  | 
+
+## LightingMode
+
+- Type: `byte`
+
+| Value | Name | Description
+:- | :- | :-
+0 | None | Material does not use lighting
+1 | Enabled | Material uses lighting
+2 |  | 
+
+## CullingMode
+
+- Type: `byte`
+
+| Value | Name | Description
+:- | :- | :-
+0 | Neither | Face culling is disabled
+1 | Front | Front faces are culled
+2 | Back | Back faces are culled
+
+## RepeatMode
+
+- Type: `byte`
+
+| Value | Name | Description
+:- | :- | :-
+0 | Clamp | Texcoords are clamped between `0.0` and `1.0`
+1 | Repeat | Texcoords repeat from `0.0` to `1.0`
+2 | Mirror | Texcoords ping-pong between `0.0` and `1.0`
+
+## PolygonMode
+
+- Type: `uint`
+
+| Value | Name | Description
+:- | :- | :-
+0 | Modulate | Default rendering
+1 | Decal | Opacity is always `1.0`
+2 | Toon | ?
+3 | Shadow | ?
+
+## RenderMode
+
+- Type: `byte`
+
+| Value | Name | Description
+:- | :- | :-
+0 | Normal | Default rendering
+1 | Decal | Material only renders on another surface
+2 | Translucent | Material renders with transparency
+3 |  | 
+4 |  | 
+
+## TexgenMode
+
+- Type: `uint`
+
+| Value | Name | Description
+:- | :- | :-
+0 | None | Default texcoord use
+1 | Texcoord | ?
+2 | Normal | ?
+3 | Vertex | ?
+
+## TextureFormat
+
+- Type: `ushort`
+
+| Value | Name | Description
+:- | :- | :-
+0 | Palette2Bit | Palette with 4 palette entries per byte
+1 | Palette4Bit | Palette with 2 palette entries per byte
+2 | Palette8Bit | Palette with 1 palette entry per byte
+4 | PaletteA5I3 | Palette with 3 bits for index and 5 bits for alpha
+5 | DirectRgb | 5 bits each for red/blue/green and 1 bit for alpha
+6 | PaletteA3I5 | Palette with 5 bits for index and 3 bits for alpha
+
+Format 3 would correspond to "4x4-Texel Compressed Texture," which is not used by MPH.
