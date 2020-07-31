@@ -213,9 +213,9 @@ Texture and palette data can be found in either the model file or an external [[
 
 | Value | Name | Description |
 :- | :- | :-
-0 | Modulate | Default rendering
-1 | Decal | Opacity is always `1.0`
-2 | Toon | ?
+0 | Modulate | Vertex color is multiplied by texture color
+1 | Decal | Texture alpha is used as ratio between texture and vertex color
+2 | Toon | Texture color is multiplied by value from toon table with fragment alpha as an index
 3 | Shadow | ?
 
 ## RenderMode
