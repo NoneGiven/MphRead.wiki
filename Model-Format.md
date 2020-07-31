@@ -157,7 +157,7 @@ Texture and palette data can be found in either the model file or an external [[
 0x60 | 2 | short | AngleZ | Node Z rotation
 0x62 | 2 |  |  | 
 0x64 | 12 | vec3fx32 | Position | Node position
-0x70 | 4 |  |  | 
+0x70 | 4 | fx32 | Offset | Height offset used by some entities
 0x74 | 12 | vec3fx32 | Vector1 | ?
 0x80 | 12 | vec3fx32 | Vector2 | ?
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
