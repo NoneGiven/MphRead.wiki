@@ -133,7 +133,7 @@ Texture and palette data can be found in either the model file or an external [[
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to palette data
-0x04 | 4 | uint | Count | Number of entries in palette
+0x04 | 4 | uint | Size | Size of palette data in bytes
 0x08 | 4 |  |  | 
 0x0C | 4 |  | | 
 
