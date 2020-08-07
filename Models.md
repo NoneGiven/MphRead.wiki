@@ -11,8 +11,8 @@ Alimbic_Turret |
 AlimbicBossDoor | 
 AlimbicBossDoorLock | 
 AlimbicCapsule | Artifact capsule
-AlimbicComputerStationControl | 
-AlimbicComputerStationControl02 | 
+AlimbicComputerStationControl | Unused
+AlimbicComputerStationControl02 | Spiral light disc
 AlimbicDoor | 
 AlimbicDoorLock | 
 AlimbicEnergySensor | 
@@ -22,7 +22,7 @@ AlimbicLightPole02 |
 AlimbicMorphBallDoor | 
 AlimbicMorphBallDoorLock | 
 AlimbicStationShieldControl | 
-AlimbicStatue_lod0 | 
+AlimbicStatue_lod0 | Crash Pillar
 AlimbicThinDoor | 
 alt_ice | 
 arcWelder | 
@@ -54,7 +54,7 @@ BigEyeSynapse_04 |
 BigEyeTurret | 
 blastcap | 
 brain_unit3_c2 | 
-Chomtroid | 
+Chomtroid | Petrasyl
 Crate01 | 
 cylBossLaser | 
 cylBossLaserBurn | 
@@ -74,9 +74,9 @@ Elevator |
 EnemySpawner | 
 energyBeam | 
 filter | 
-flagbase_bounty | 
-flagbase_cap | 
-flagbase_ctf | 
+flagbase_bounty | Bounty Octolith base
+flagbase_cap | Bounty drop-off
+flagbase_ctf | Capture Octolith base
 ForceField | Affinity weapon force field
 ForceFieldLock | 
 furlEffect | 
@@ -115,21 +115,21 @@ Ice_Scanner |
 Ice_Switch | 
 iceShard | 
 iceWave | 
-items_base | 
+items_base | Item expansion base
 JumpPad | 
-JumpPad_Alimbic | 
+JumpPad_Alimbic | Unused
 JumpPad_Beam | 
-JumpPad_Ice | 
-JumpPad_IceStation | 
-JumpPad_Lava | 
-JumpPad_Station | 
+JumpPad_Ice | Unused
+JumpPad_IceStation | Unused
+JumpPad_Lava | Unused
+JumpPad_Station | Unused
 Kanden_lod0 | 
 Kanden_lod1 | 
 KandenAlt_lod0 | Stinglarva
 KandenAlt_TailBomb | 
 KandenGun | 
-koth_data_flow | 
-koth_terminal | 
+koth_data_flow | Defender node
+koth_terminal | Defender ring
 Lava_Console | 
 Lava_Monitor | 
 Lava_Power | 
@@ -215,7 +215,7 @@ TearParticle |
 Teleporter | 
 TeleporterMP | 
 TeleporterSmall | 
-Temroid_lod0 | 
+Temroid_lod0 | Unused
 ThinDoorLock | 
 Trace_lod0 | 
 Trace_lod1 | 
