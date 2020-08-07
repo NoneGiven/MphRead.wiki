@@ -67,7 +67,6 @@ CylinderBossEye |
 deathParticle | 
 deepspace | 
 Door_Unit4_RM1 | 
-doubleDamage_img | 
 DripStank_lod0 | Quadtroid
 ElectroField1 | 
 electroTrail | 
@@ -145,7 +144,6 @@ Nox_lod1 |
 NoxAlt_lod0 | Vhoscythe
 NoxGun | 
 Octolith | 
-octolith_bounty_img | 
 octolith_ctf | 
 octolith_simple | 
 particles | 
@@ -275,7 +273,7 @@ Alimbic_Turret | 0 `img_00`, 1 `img_04`, 2 `img_05`
 AlimbicDoor | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 AlimbicThinDoor | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 BarbedWarWasp | 0 `img_00`, 1 `img_02`, 2 `img_03`
-flagbase_ctf | 0 `green_img`, 1 `orange_img`
+flagbase_ctf | 0 `orange_img`, 1 `green_img`
 GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
 GuardianR_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 GuardianR_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
@@ -289,7 +287,7 @@ Nox_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pa
 Nox_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 NoxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 NoxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
-octolith_ctf | 0 `green_img`, 1 `orange_img`
+octolith_ctf | 0 `orange_img`, 1 `green_img`, 2 `bounty_img`
 PsychoBit | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
 Samus_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 Samus_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
