@@ -237,9 +237,9 @@ Texture and palette data can be found in either the model file or an external [[
 | Value | Name | Description
 :- | :- | :-
 0 | None | Default texcoord use
-1 | Texcoord | ?
-2 | Normal | ?
-3 | Vertex | ?
+1 | Texcoord | Texcoord is multiplied by a matrix using material parameters
+2 | Normal | Normal is multiplied by a matrix including the texcoord
+3 | Vertex | Vertex is multiplied by a matrix including the texcoord
 
 ## TextureFormat
 
@@ -254,7 +254,7 @@ Texture and palette data can be found in either the model file or an external [[
 5 | DirectRgb | 5 bits each for red/blue/green and 1 bit for alpha
 6 | PaletteA3I5 | Palette with 5 bits for index and 3 bits for alpha
 
-Format 3 would correspond to "4x4-Texel Compressed Texture," which is not used by MPH.
+Format 3 would correspond to "4x4-Texel Compressed Texture," which is not used by MPH or FH.
 
 ## BillboardMode
 
