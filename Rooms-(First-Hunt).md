@@ -4,7 +4,7 @@ Rows with the same Archive value load the same model, animation, and collision f
 
 | Index | Archive | Name | Area | Description
 -: | :- | :- | :- | :-
---- | mp1 | FH_SURVIVOR | Training | Survivor
+--- | mp2 | FH_SURVIVOR | Training | Survivor
 --- | blueRoom | FH_REGULATOR | Training | Regulator
 --- | e3Level | FH_MORPHBALL | Training | Morph Ball
 --- | mp1| FH_MP1 | Multiplayer | Trooper Module
