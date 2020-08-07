@@ -185,7 +185,8 @@ Texture and palette data can be found in either the model file or an external [[
 :- | :- | :-
 0 | None | Material does not use lighting
 1 | Enabled | Material uses lighting
-2 |  | 
+3 |  | 
+5 |  | 
 
 ## CullingMode
 
