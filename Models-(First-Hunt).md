@@ -3,8 +3,8 @@
 | Name | Description |
 :- | :-
 ballDeath | 
-balljump | 
-balljump_ray | 
+balljump | Morph Ball jump pad
+balljump_ray | Morph Ball jump pad beam
 bomb | 
 bombLite | 
 bombStart | 
@@ -24,9 +24,9 @@ gunEffMissileCharge |
 gunLobFlash | 
 gunMuzzleFlash | 
 gunSmoke | 
-jumpad_ray | 
-jumppad_base | 
-jumppad_ray | 
+jumpad_ray | Jump pad beam
+jumppad_base | Jump pad
+jumppad_ray | Unused
 lightningCol | 
 lightningColLite | 
 lightningColLiter | 
@@ -40,22 +40,22 @@ missileColLiter |
 missileColLiterER | 
 Mochtroid | 
 Mochtroid_Lo | 
-morphBall | 
+morphBall | Morph Ball
 morphBall_Blue | 
 morphBall_Green | 
 morphBall_White | 
 pb_charged | 
 pb_normal | 
-pick_ammo_A | 
-pick_ammo_B | 
-pick_dblDamage | 
-pick_health_A | 
-pick_health_B | 
-pick_morphball | 
-pick_wpn_electro | 
-pick_wpn_missile | 
+pick_ammo_A | Small ammo pickup
+pick_ammo_B | Large ammo pickup
+pick_dblDamage | Double damage
+pick_health_A | Small health pickup
+pick_health_B | Large health pickup
+pick_morphball | Point pickup
+pick_wpn_electro | Electro Lob pickup
+pick_wpn_missile | Missile pickup
 platform | 
-samus_hi_blue | 
+samus_hi_blue | Samus
 samus_hi_green | 
 samus_hi_white | 
 samus_hi_yellow | 
