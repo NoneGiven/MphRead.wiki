@@ -1,0 +1,44 @@
+Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P mode only at the moment.
+
+| Offset | RAM Location | Size | Type | Description |
+:- | :- | :- | :- | :-
+0x0 | 0x020DB034 | 2 | ushort | Entity
+0x1C | 0x020DB050 | 4 | fx32 | X position
+0x20 | 0x020DB054 | 4 | fx32 | Y position
+0x24 | 0x020DB058 | 4 | fx32 | Z position
+0x34 | 0x020DB068 | 4 | fx32 | X speed
+0x38 | 0x020DB06C | 4 | fx32 | Y speed
+0x3C | 0x020DB070 | 4 | fx32 | Z speed
+0xDA | 0x020DB10E | 2 | ushort | Health
+0xDC | 0x020DB110 | 2 | ushort | Health max
+0xEC | 0x020DB120 | 4 | fx32 | Some X
+0xF0 | 0x020DB124 | 4 | fx32 | Some Y
+0xF4 | 0x020DB128 | 4 | fx32 | Some Z
+0x148 | 0x020DB17C | 1 | byte | Boost Ball charge level
+0x14A | 0x020DB17E | 1 | byte | Boost Ball cooldown timer
+0x14C | 0x020DB180 | 2 | ushort | UA
+0x14E | 0x020DB182 | 2 | ushort | Missile ammo
+0x150 | 0x020DB184 | 2 | ushort | UA max
+0x152 | 0x020DB186 | 2 | ushort | Missile max
+0x15C | 0x020DB190 | 72 | struct | Gun model
+0x2C0 | 0x020DB2F4 | 72 | struct | Hunter model
+0x308 | 0x020DB33C | 72 | struct | Gun smoke model
+0x434 | 0x020DB468 | 1 | byte | Shot cooldown timer
+0x43C | 0x020DB470 | 2 | ushort | Shock Coil timer
+0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
+0x4B4 | 0x020DB4E8 | 2 | ushort | Deathalt timer
+0x4C7 | 0x020DB4FB | 1 | byte | Boost Ball touch flag
+0x4CB | 0x020DB4FF | 2 | ushort | Cloak timer
+0x4CE | 0x020DB502 | 1 | byte | Something Prime Hunter
+0x4CF | 0x020DB503 | 1 | byte | Current weapon
+0x4D2 | 0x20DB506 | 1 | byte | Something weapons 1
+0x4D3 | 0x20DB507 | 1 | byte | Something Omega Cannon
+0x4D4 | 0x20DB508 | 1 | byte | Something weapons 2
+0x4F4 | 0x20DB528 | 48 | mtx43 | Some matrix
+0x53C | 0x20DB570 | 1 | byte | Stinglarva/Morph Ball Bomb refill timer
+0x53D | 0x20DB571 | 1 | byte | Stinglarva/Morph Ball Bomb count
+0x694 | 0x20DB6C8 | 31 | struct | Light info
+0x6C0 | 0x20DB6F4 | 4 | uint | Last jump pad pointer
+0x708 | 0x20DB73C | 1 | byte | Lockjaw Bomb count
+0x84D | 0x20DB881 | 1 | byte | Last kill
+0x860 | 0x20DB894 | 2 | ushort | Weapon charge level
