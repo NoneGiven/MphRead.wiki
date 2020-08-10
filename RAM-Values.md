@@ -1,4 +1,4 @@
-Memory locations are for the EU title (AMHP). RAM locations are for player 1 (or single-player mode).
+Memory locations are for the EU title (AMHP) and apply to player 1 (or single-player mode).
 
 ## Player
 
