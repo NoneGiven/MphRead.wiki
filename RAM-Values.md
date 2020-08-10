@@ -41,3 +41,17 @@ Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P
 0x708 | 0x020DB73C | 1 | byte | Lockjaw Bomb count, some Dialanche attack
 0x84D | 0x020DB881 | 1 | byte | Last kill
 0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
+
+## Weapon IDs
+
+| ID | Weapon |
+:- | :-
+0 | Power Beam
+1 | Volt Driver
+2 | Missile
+3 | Battlehammer
+4 | Imperialist
+5 | Judicator
+6 | Magmaul
+7 | Shock Coil
+8 | Omega Cannon
