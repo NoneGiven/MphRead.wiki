@@ -63,8 +63,8 @@ Texture and palette data can be found in either the model file or an external [[
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to render instruction data
 0x04 | 4 | uint | Size | Size of data in bytes
-0x08 | 12 | vec3fx32 | MinCoordinates | ?
-0x14 | 12 | vec3fx32 | MaxCoordinates | ?
+0x08 | 12 | vec3 | MinCoordinates | ?
+0x14 | 12 | vec3 | MaxCoordinates | ?
 
 ## Material
 
@@ -151,15 +151,15 @@ Texture and palette data can be found in either the model file or an external [[
 0x48 | 4 | uint | Enabled | Whether this node should be rendered
 0x4C | 2 | ushort | MeshCount | Number of `Mesh` structs
 0x4E | 2 | ushort | MeshId | Index of the first mesh multiplied by 2
-0x50 | 12 | vec3fx32 | Scale | Node scale
+0x50 | 12 | vec3 | Scale | Node scale
 0x5C | 2 | short | AngleX | Node X rotation
 0x5E | 2 | short | AngleY | Node Y rotation
 0x60 | 2 | short | AngleZ | Node Z rotation
 0x62 | 2 |  |  | 
-0x64 | 12 | vec3fx32 | Position | Node position
+0x64 | 12 | vec3 | Position | Node position
 0x70 | 4 | fx32 | Offset | Height offset used by some [[entities]]
-0x74 | 12 | vec3fx32 | Vector1 | ?
-0x80 | 12 | vec3fx32 | Vector2 | ?
+0x74 | 12 | vec3 | Vector1 | ?
+0x80 | 12 | vec3 | Vector2 | ?
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
 0x8D | 1 | byte |  | 
 0x8E | 2 | ushort |  | 
