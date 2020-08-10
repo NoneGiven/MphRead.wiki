@@ -31,14 +31,14 @@ Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P
 0x4CB | 0x020DB4FF | 2 | ushort | Cloak timer
 0x4CE | 0x020DB502 | 1 | byte | Something Prime Hunter
 0x4CF | 0x020DB503 | 1 | byte | Current weapon
-0x4D2 | 0x20DB506 | 1 | byte | Something weapons 1
-0x4D3 | 0x20DB507 | 1 | byte | Something Omega Cannon
-0x4D4 | 0x20DB508 | 1 | byte | Something weapons 2
-0x4F4 | 0x20DB528 | 48 | mtx43 | Some matrix
-0x53C | 0x20DB570 | 1 | byte | Stinglarva/Morph Ball Bomb refill timer
-0x53D | 0x20DB571 | 1 | byte | Stinglarva/Morph Ball Bomb count
-0x694 | 0x20DB6C8 | 31 | struct | Light info
-0x6C0 | 0x20DB6F4 | 4 | uint | Last jump pad pointer
-0x708 | 0x20DB73C | 1 | byte | Lockjaw Bomb count
-0x84D | 0x20DB881 | 1 | byte | Last kill
-0x860 | 0x20DB894 | 2 | ushort | Weapon charge level
+0x4D2 | 0x020DB506 | 1 | byte | Something weapons 1
+0x4D3 | 0x020DB507 | 1 | byte | Something Omega Cannon
+0x4D4 | 0x020DB508 | 1 | byte | Something weapons 2
+0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
+0x53C | 0x020DB570 | 1 | byte | Stinglarva/Morph Ball Bomb refill timer
+0x53D | 0x020DB571 | 1 | byte | Stinglarva/Morph Ball Bomb count
+0x694 | 0x020DB6C8 | 31 | struct | Light info
+0x6C0 | 0x020DB6F4 | 4 | uint | Last jump pad pointer
+0x708 | 0x020DB73C | 1 | byte | Lockjaw Bomb count
+0x84D | 0x020DB881 | 1 | byte | Last kill
+0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
