@@ -26,7 +26,7 @@ Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P
 0x43C | 0x020DB470 | 2 | ushort | Shock Coil timer
 0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
 0x4B4 | 0x020DB4E8 | 2 | ushort | Deathalt timer
-0x4C7 | 0x020DB4FB | 1 | byte | Boost Ball touch flag
+0x4C4 | 0x020DB4FB | 4 | uint | Some flags
 0x4CB | 0x020DB4FF | 2 | ushort | Cloak timer
 0x4CE | 0x020DB502 | 1 | byte | Something Prime Hunter
 0x4CF | 0x020DB503 | 1 | byte | Current weapon
