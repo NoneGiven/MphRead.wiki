@@ -1,8 +1,10 @@
 Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P mode only at the moment.
 
+## Player
+
 | Offset | RAM Location | Size | Type | Description |
 :- | :- | :- | :- | :-
-0x0 | 0x020DB034 | 2 | ushort | Entity
+0x0 | 0x020DB034 | 2 | ushort | Entity type
 0x1C | 0x020DB050 | 4 | fx32 | X position
 0x20 | 0x020DB054 | 4 | fx32 | Y position
 0x24 | 0x020DB058 | 4 | fx32 | Z position
