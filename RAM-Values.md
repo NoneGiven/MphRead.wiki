@@ -13,9 +13,6 @@ Memory locations are for the EU title (AMHP). RAM locations are confirmed for 1P
 0x3C | 0x020DB070 | 4 | fx32 | Z speed
 0xDA | 0x020DB10E | 2 | ushort | Health
 0xDC | 0x020DB110 | 2 | ushort | Health max
-0xEC | 0x020DB120 | 4 | fx32 | Some X
-0xF0 | 0x020DB124 | 4 | fx32 | Some Y
-0xF4 | 0x020DB128 | 4 | fx32 | Some Z
 0x148 | 0x020DB17C | 1 | byte | Boost Ball charge level
 0x14A | 0x020DB17E | 1 | byte | Boost Ball cooldown timer
 0x14C | 0x020DB180 | 2 | ushort | UA
