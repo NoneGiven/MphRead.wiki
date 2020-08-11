@@ -8,6 +8,9 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x1C | 0x020DB050 | 4 | fx32 | X position
 0x20 | 0x020DB054 | 4 | fx32 | Y position
 0x24 | 0x020DB058 | 4 | fx32 | Z position
+0x28 | 0x020DB050 | 4 | fx32 | Previous X position
+0x2C | 0x020DB054 | 4 | fx32 | Previous Y position
+0x30 | 0x020DB058 | 4 | fx32 | Previous Z position
 0x34 | 0x020DB068 | 4 | fx32 | X speed
 0x38 | 0x020DB06C | 4 | fx32 | Y speed
 0x3C | 0x020DB070 | 4 | fx32 | Z speed
