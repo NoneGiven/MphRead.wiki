@@ -28,7 +28,7 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
 0x4B2 | 0x020DB4E6 | 2 | ushort | Cloak timer
 0x4B4 | 0x020DB4E8 | 2 | ushort | Deathalt timer
-0x4C4 | 0x020DB4FB | 4 | uint | Some flags
+0x4C4 | 0x020DB4F8 | 4 | uint | Some flags
 0x4CE | 0x020DB502 | 1 | byte | Weapon equipped
 0x4CF | 0x020DB503 | 1 | byte | Weapon selection
 0x4D2 | 0x020DB506 | 1 | byte | Available weapons bit field
