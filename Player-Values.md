@@ -70,14 +70,6 @@ Field `0x4CE` holds the ID of the currently equipped weapon. Field `0x4CF` holds
 
 If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to equip. If a bit is set in field `0x4D4`, the corresponding weapon 0-7 can be charged (if it is a weapon with a charge shot). In practice, these two bit fields always have the same value, and the default value is `00000101`. If bit 0 of field `0x4D3` is set, the Omega Cannon is available to equip.
 
-Notes:
-
-* Running out of ammo will unequip a weapon, and it cannot be equipped again until ammo is available.
-* Firing the Omega Cannon once will unequip it and clear its availability flag.
-* If a weapon is equipped, it can be fired as long as it has ammo, even if it is removed from the available weapon field.
-* If an Affinity Weapon or the Omega Cannon is unequipped and then removed from the available weapon field, it cannot be equipped again even though its icon remains visible in the third weapon slot.
-* Because it never appears in the weapon selection menu, the Omega Cannon can only be equipped by collecting its pickup. However, if the value of `0x4CF` is set to `8` and bit 0 of `0x4D3` is set, the Omega Cannon will be equipped upon closing the selection menu.
-
 ## Ammo
 
 The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed amount, and the actual UA values at `0x14C` and `0x150` are 5 times the displayed amount. The costs for firing and ammo restored from pickups are also scaled as such.
