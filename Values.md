@@ -31,7 +31,7 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 0x4CE | 0x020DB502 | 1 | byte | Weapon equipped
 0x4CF | 0x020DB503 | 1 | byte | Weapon selection
 0x4D2 | 0x020DB506 | 1 | byte | Available weapons bit field
-0x4D3 | 0x020DB507 | 1 | byte | Something Omega Cannon
+0x4D3 | 0x020DB507 | 1 | byte | Omega Cannon available
 0x4D4 | 0x020DB508 | 1 | byte | Available charges bit field
 0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
 0x53C | 0x020DB570 | 1 | byte | Stinglarva/Morph Ball Bomb refill timer
@@ -48,7 +48,7 @@ Various alt form values:
 * Some Dialanche attack timer
 * Something movement-related for Stinglarva
 
-## Weapon IDs
+## Weapons
 
 | ID | Weapon |
 :- | :-
@@ -62,4 +62,13 @@ Various alt form values:
 7 | Shock Coil
 8 | Omega Cannon
 
-If a bit 0-7 is set in the weapon bit fields, the corresponding weapon/charge shot is available to use. The charge bit field does not affect weapons which don't have charge shots. The Omega Cannon has its own field for its availability flag.
+Field `0x4CE` holds the ID of the currently equipped weapon. Field `0x4CF` holds the ID of the weapon which will be equipped when the weapon selection menu is closed, provided it is an available weapon. In practice, this is the same as the currently equipped weapon ID, until an available weapon is highlighted in the weapon selection menu.
+
+If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to equip. If a bit is set in field `0x4D4`, the corresponding weapon 0-7 can be charged (if it is a weapon with a charge shot). In practice, these two bit fields always have the same value, and the default value is `00000101`. If bit 0 of field `0x4D3` is set, the Omega Cannon is available to equip.
+
+Notes:
+
+* If a weapon is equipped, it can be fired as long as it has ammo, even if it is removed from the available weapon values.
+* If an Affinity Weapon or the Omega Cannon is unequipped and then removed from the available weapon values, it cannot be equipped again even though its icon remains visible in the third weapon slot.
+* Because it never appears in the weapon selection menu, the Omega Cannon can only be equipped by collecting its pickup. However, if the value of `0x4CF` is set to `8` and bit 0 of `0x4D3` is set, the Omega Cannon will be equipped upon closing the selection menu.
+* Normally, picking up a weapon automatically equips it and grants some UA. If values are modified to avoid this, then when no Affinity Weapon is equipped, the weapon selection menu cannot be used to select one unless the player has UA available.
