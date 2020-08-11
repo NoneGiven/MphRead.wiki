@@ -73,7 +73,7 @@ If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to e
 Notes:
 
 * Running out of ammo will unequip a weapon, and it cannot be equipped again until ammo is available.
-* Firing the Omega Cannon once will unequip it and remove clear its availability flag.
+* Firing the Omega Cannon once will unequip it and clear its availability flag.
 * If a weapon is equipped, it can be fired as long as it has ammo, even if it is removed from the available weapon field.
 * If an Affinity Weapon or the Omega Cannon is unequipped and then removed from the available weapon field, it cannot be equipped again even though its icon remains visible in the third weapon slot.
 * Because it never appears in the weapon selection menu, the Omega Cannon can only be equipped by collecting its pickup. However, if the value of `0x4CF` is set to `8` and bit 0 of `0x4D3` is set, the Omega Cannon will be equipped upon closing the selection menu.
