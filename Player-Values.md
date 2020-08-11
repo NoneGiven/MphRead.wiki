@@ -1,4 +1,4 @@
-Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-player mode).
+Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-player mode). Players 1-4 are contiguous in memory, so the size of the player struct (0xF30) can be used as an offset to access them.
 
 ## Player
 
