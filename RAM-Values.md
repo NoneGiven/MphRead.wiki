@@ -38,9 +38,15 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 0x53D | 0x020DB571 | 1 | byte | Stinglarva/Morph Ball Bomb count
 0x694 | 0x020DB6C8 | 31 | struct | Light info
 0x6C0 | 0x020DB6F4 | 4 | uint | Last jump pad pointer
-0x708 | 0x020DB73C | 1 | byte | Lockjaw Bomb count, some Dialanche attack
+0x708 | 0x020DB73C | 1 | byte | Various alt form values?
 0x84D | 0x020DB881 | 1 | byte | Last kill
 0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
+
+Various alt form values:
+
+* Lockjaw bomb count
+* Some Dialanche attack timer
+* Something movement-related for Stinglarva
 
 ## Weapon IDs
 
