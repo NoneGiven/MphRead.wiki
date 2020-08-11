@@ -146,7 +146,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 13 | 0x2000 |  | 
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
-16 | 0x10000 |  | Set when spawning, cleared after firing a shot?
+16 | 0x10000 |  | Set when spawning, cleared when firing a shot?
 17 | 0x20000 |  | 
 18 | 0x40000 |  | 
 19 | 0x80000 |  | 
