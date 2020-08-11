@@ -120,11 +120,11 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 16 | 0x10000 | | 
 17 | 0x20000 | | 
 18 | 0x40000 | | 
-19 | 0x80000 | | Set when gun model is open?
+19 | 0x80000 | | Set while gun model is open?
 20 | 0x100000 | | 
 21 | 0x200000 | | 
-22 | 0x400000 | | Set when moving in biped?
-23 | 0x800000 | | Set when moving in biped?
+22 | 0x400000 | | Set while moving in biped?
+23 | 0x800000 | | Set while moving in biped?
 24 | 0x1000000 | Block aim input | Set for 6 frames after touching a button
 25 | 0x2000000 | Weapon menu open | 
 26 | 0x4000000 |  | 
@@ -139,7 +139,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 | Bit | Mask | Description |
 :- | :- | :-
 0 | 0x1 | Weapon fully charged | Once set, it's only cleared when beginning a new charge
-1 | 0x2 | Hide player model | Set when respawning, game over, etc.
+1 | 0x2 | Hide player model | Set while respawning, game over, etc.
 2 | 0x4 | Weapon firing | 
 3 | 0x8 |  | 
 4 | 0x10 |  | 
@@ -148,9 +148,9 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 7 | 0x80 |  | 
 8 | 0x100 |  | 
 9 | 0x200 |  | 
-10 | 0x400 |  | Set in alt form?
+10 | 0x400 |  | Set while in alt form?
 11 | 0x800 |  | 
-12 | 0x1000 |  | Set when alt form is drawn?
+12 | 0x1000 |  | Set while alt form is drawn?
 13 | 0x2000 |  | 
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
