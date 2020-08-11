@@ -25,6 +25,7 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 0x434 | 0x020DB468 | 1 | byte | Shot cooldown timer
 0x43C | 0x020DB470 | 2 | ushort | Shock Coil timer
 0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
+0x4B2 | 0x020DB4E6 | 2 | ushort | Cloak timer
 0x4B4 | 0x020DB4E8 | 2 | ushort | Deathalt timer
 0x4C4 | 0x020DB4FB | 4 | uint | Some flags
 0x4CE | 0x020DB502 | 1 | byte | Weapon equipped
