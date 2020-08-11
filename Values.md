@@ -138,7 +138,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Weapon fully charged | Once set, it's only cleared when beginning a new charge
+0 | 0x1 | Weapon fully charged | Set at full charge, cleared when beginning new charge
 1 | 0x2 | Hide player model | Set while respawning, game over, etc.
 2 | 0x4 | Weapon firing | 
 3 | 0x8 |  | 
