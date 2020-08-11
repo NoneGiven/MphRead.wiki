@@ -150,7 +150,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 9 | 0x200 |  | 
 10 | 0x400 |  | Set while in alt form?
 11 | 0x800 |  | 
-12 | 0x1000 |  | Set while alt form is drawn?
+12 | 0x1000 |  | Set while biped form is hidden?
 13 | 0x2000 |  | 
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
