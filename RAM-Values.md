@@ -32,7 +32,7 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 0x4CF | 0x020DB503 | 1 | byte | Weapon selection
 0x4D2 | 0x020DB506 | 1 | byte | Available weapons bit field
 0x4D3 | 0x020DB507 | 1 | byte | Something Omega Cannon
-0x4D4 | 0x020DB508 | 1 | byte | Same as 0x4D2?
+0x4D4 | 0x020DB508 | 1 | byte | Available charges bit field
 0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
 0x53C | 0x020DB570 | 1 | byte | Stinglarva/Morph Ball Bomb refill timer
 0x53D | 0x020DB571 | 1 | byte | Stinglarva/Morph Ball Bomb count
@@ -56,4 +56,4 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 7 | Shock Coil
 8 | Omega Cannon
 
-If a bit 0-7 is set in the weapons bit field, the corresponding weapon is available to use. The Omega Cannon has its own field for its availability flag.
+If a bit 0-7 is set in the weapons bit fields, the corresponding weapon/charge shot is available to use. The charge bit field does not affect weapons which don't have charge shots. The Omega Cannon has its own field for its availability flag.
