@@ -56,4 +56,4 @@ Memory locations are for the EU title (AMHP) and apply to player 1 (or single-pl
 7 | Shock Coil
 8 | Omega Cannon
 
-If a bit 0-7 is set in the weapons bit fields, the corresponding weapon/charge shot is available to use. The charge bit field does not affect weapons which don't have charge shots. The Omega Cannon has its own field for its availability flag.
+If a bit 0-7 is set in the weapon bit fields, the corresponding weapon/charge shot is available to use. The charge bit field does not affect weapons which don't have charge shots. The Omega Cannon has its own field for its availability flag.
