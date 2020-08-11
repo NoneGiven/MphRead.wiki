@@ -78,3 +78,16 @@ Notes:
 ## Ammo
 
 The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed amount, and the actual UA values at `0x14C` and `0x150` are 5 times the displayed amount. The costs for firing and ammo restored from pickups are also scaled as such.
+
+## Hunters
+
+| ID | Weapon |
+:- | :-
+0 | Samus
+1 | Kanden
+2 | Trace
+3 | Sylux
+4 | Noxus
+5 | Spire
+6 | Weavel
+7 | Guardian
