@@ -72,10 +72,11 @@ If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to e
 
 Notes:
 
-* If a weapon is equipped, it can be fired as long as it has ammo, even if it is removed from the available weapon values.
-* If an Affinity Weapon or the Omega Cannon is unequipped and then removed from the available weapon values, it cannot be equipped again even though its icon remains visible in the third weapon slot.
+* Running out of ammo will unequip a weapon, and it cannot be equipped again until ammo is available.
+* Firing the Omega Cannon once will unequip it and remove clear its availability flag.
+* If a weapon is equipped, it can be fired as long as it has ammo, even if it is removed from the available weapon field.
+* If an Affinity Weapon or the Omega Cannon is unequipped and then removed from the available weapon field, it cannot be equipped again even though its icon remains visible in the third weapon slot.
 * Because it never appears in the weapon selection menu, the Omega Cannon can only be equipped by collecting its pickup. However, if the value of `0x4CF` is set to `8` and bit 0 of `0x4D3` is set, the Omega Cannon will be equipped upon closing the selection menu.
-* Normally, picking up a weapon automatically equips it and grants some UA. If values are modified to avoid this, then when no Affinity Weapon is equipped, the weapon selection menu cannot be used to select one unless the player has UA available.
 
 ## Ammo
 
@@ -93,3 +94,79 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 5 | Spire
 6 | Weavel
 7 | Guardian
+
+## Flags
+
+`some_flags`:
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 | | 
+1 | 0x2 | | 
+2 | 0x4 | | 
+3 | 0x8 | | 
+4 | 0x10 | Surface collision | Includes platforms, standing on surface doesn't count
+5 | 0x20 | | 
+6 | 0x40 | | 
+7 | 0x80 | Platform collision | Standing on platform does count
+8 | 0x100 | Used jump | 
+9 | 0x200 | Alt form | 
+10 | 0x400 | Draw alt form | 
+11 | 0x800 | | Set for one frame upon morphing?
+12 | 0x1000 | | Set while unmorphing?
+13 | 0x2000 | | Set while strafing in biped?
+14 | 0x4000 | | 
+15 | 0x8000 | | 
+16 | 0x10000 | | 
+17 | 0x20000 | | 
+18 | 0x40000 | | 
+19 | 0x80000 | | Set when gun model is open?
+20 | 0x100000 | | 
+21 | 0x200000 | | 
+22 | 0x400000 | | Set when moving in biped?
+23 | 0x800000 | | Set when moving in biped?
+24 | 0x1000000 | Block aim input | Set for 6 frames after touching a button
+25 | 0x2000000 | Weapon menu open | 
+26 | 0x4000000 |  | 
+27 | 0x8000000 |  | Almost always set?
+28 | 0x10000000 |  | 
+29 | 0x20000000 |  | Set during camera sequences?
+30 | 0x40000000 |  | 
+31 | 0x80000000 | Draw gun smoke | 
+
+`more_flags`:
+
+| Bit | Mask | Description |
+:- | :- | :-
+0 | 0x1 | Weapon fully charged | Once set, it's only cleared when beginning a new charge
+1 | 0x2 | Hide player model | Set when respawning, game over, etc.
+2 | 0x4 | Weapon firing | 
+3 | 0x8 |  | 
+4 | 0x10 |  | 
+5 | 0x20 |  | 
+6 | 0x40 |  | 
+7 | 0x80 |  | 
+8 | 0x100 |  | 
+9 | 0x200 |  | 
+10 | 0x400 |  | Set in alt form?
+11 | 0x800 |  | 
+12 | 0x1000 |  | Set when alt form is drawn?
+13 | 0x2000 |  | 
+14 | 0x4000 |  | 
+15 | 0x8000 |  | 
+16 | 0x10000 |  | Set when spawning, cleared after firing a shot?
+17 | 0x20000 |  | 
+18 | 0x40000 |  | 
+19 | 0x80000 |  | 
+20 | 0x100000 |  | 
+21 | 0x200000 |  | 
+22 | 0x400000 |  | 
+23 | 0x800000 |  | 
+24 | 0x1000000 |  | 
+25 | 0x2000000 |  | 
+26 | 0x4000000 |  | 
+27 | 0x8000000 |  | 
+28 | 0x10000000 |  | 
+29 | 0x20000000 |  | 
+30 | 0x40000000 |  | 
+31 | 0x80000000 |  | 
