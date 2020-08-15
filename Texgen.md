@@ -1,0 +1,74 @@
+This documentation starts at the place where the texenv matrix is applied for `TEXGEN_NORMAL`, and works backward to explain where the values come from at each step.
+
+### Function: `prepare_animated_material`
+
+Executed starting at `0x02045D2C`.
+
+* If the material's texgen mode is equal to `TEXGEN_NORMAL`:
+  * If the value at memory location `0x020E3EA0` is greater than or equal to 0:
+    * Set `texenv_mtx` to `current_node_transform` multiplied by `current_texture_matrix`
+  * Else:
+    * Set `texenv_mtx` to `current_node_transform`
+  * Multiply the first column of `texenv_mtx` by `tex_width / 2.0` and multiply the second and third columns by `-(tex_height / 2.0)`
+  * Set `temp_mtx` to `texenv_mtx` multiplied by the model texture matrix indexed with the material's `matrix_id`
+  * Set `texenv_mtx` to `temp_mtx` multiplied by `texcoord_mtx` 
+  * Execute `TEXCOORD` as `S = tex_width / 2.0` and `T = tex_height / 2.0`
+  * Multiply the upper 4x3 of `texenv_mtx` by `16`, set `MTX_MODE` to `3`, and load the matrix
+
+### Variable: `texcoord_mtx`
+
+This is a `MtxFx44` variable used in `prepare_animated_material`. Set in `prepare_animated_material` starting at `0x02045C74`.
+
+* If the material's texgen mode is not equal to `TEXGEN_NONE`:
+  * If the model's texcoord animation pointer is set and the material's texcoord animation ID is not equal to `-1`:
+    * Set `texcoord_mtx` to the result of `process_texcoord_animation`
+  * Else, if the model's texture matrix pointer is set:
+    * Set `texcoord_mtx` to the model texture matrix indexed with the material's `matrix_id`
+  * Else:
+    * Set `texcoord_mtx` based on the material's `scale_s`, `scale_t`, `rot_z`, `translate_s`, and `translate_t` fields
+
+### Value: Memory location `0x020E3EA0`
+
+This is an `int` value used in `prepare_animated_material`. Set in `draw_animated_model` starting at `0x02047158`.
+
+* If the model's node animation pointer is set and bit 0 of `flags` is cleared:
+  * Set to `-2147483648`
+* Else:
+  * Set to `0`
+
+### Variable: `flags`
+
+This is a `byte` value passed to `draw_animated_model`.
+
+* TODO
+
+### Variable: `current_texture_matrix`
+
+This is a `MtxFx43` variable used in `prepare_animated_material` whose address is at memory location `0x27E2E10`. Set in `draw_animated_model` starting at `0x0204704C`.
+
+* If `model->scale` is equal to `1.0`:
+  * Set `temp_mtx` to `some_matrix`
+* Else:
+  * Set `temp_mtx` to a scaling matrix of factor `model->scale` concatenated with `some_matrix`
+* If bit 0 of `model->flags` is set:
+  * Set `current_texture_matrix` to `temp_mtx` concatenated with `view_matrix`
+* Else:
+  * Set `current_texture_matrix` to `temp_mtx`
+
+### Field: `model->flags`
+
+This is a `byte` field of the `Model` struct.
+
+* TODO
+* The bit 0 check in `draw_animated_model` may be "is the model currently playing a node animation?"
+
+### Variable: `some_matrix`
+
+This is a `MtxFx43` variable passed to `draw_animated_model`. For certain Hunter alt forms, set in `sub_2015ED4` using orientation vector fields on the `CPlayer` struct, and updated in `sub_201DCE4` based on player movement.
+
+* TODO
+* For the Morph Ball, this matrix is used in lieu of the node transform to hold the model's rotation.
+
+### Field: Model texture matrices
+
+*  TODO
