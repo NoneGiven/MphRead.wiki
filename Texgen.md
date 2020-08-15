@@ -13,7 +13,7 @@ Executed starting at `0x02045D2C`.
   * Set `temp_mtx` to `texenv_mtx` multiplied by the model texture matrix indexed with the material's `matrix_id` [→](#field-model-texture-matrices)
   * Set `texenv_mtx` to `temp_mtx` multiplied by `texcoord_mtx` [→](#variable-texcoord_mtx)
   * Execute `TEXCOORD` as `S = tex_width / 2.0` and `T = tex_height / 2.0`
-  * Multiply the upper 4x3 of `texenv_mtx` by `16`, set `MTX_MODE` to `3`, and load the matrix
+  * Multiply the upper 3x4 of `texenv_mtx` by `16`, set `MTX_MODE` to `3`, and load the matrix
 
 Notes:
 
@@ -22,14 +22,14 @@ Notes:
 * The model texture matrix is 4x4, but only the leftmost 4x2 elements are set and the rest is garbage data
   * As noted below, when this matrix is used, only the upper-left 3x2 elements are read
 * Multiplication of `current_node_transform` and `current_texture_matrix` (or setting of `texenv_mtx` to `current_node_transform`) is done inline:
-  * Only the upper 3x3 elements of `current_node_transform` are read
-  * Only the upper 3x3 elements of `current_texture_matrix` are read
-  * Only the upper 3x3 elements of `texenv_mtx` are written
+  * Only the upper-left 3x3 elements of `current_node_transform` are read
+  * Only the upper-left 3x3 elements of `current_texture_matrix` are read
+  * Only the upper-left 3x3 elements of `texenv_mtx` are written
 * The last row of `texenv_mtx` is not multiplied by the texture width/height
 * Multiplication of `texenv_mtx` with the model texture matrix and `texcoord_mtx` is done with a function call:
-  * Only the upper 3x3 elements of the first matrix argument are read
-  * Only the upper 3x2 elements of the second matrix argument are read
-  * Only the upper 3x3 elements of the destination matrix are written
+  * Only the upper-left 3x3 elements of the first matrix argument are read
+  * Only the upper-left 3x2 elements of the second matrix argument are read
+  * Only the upper-left 3x3 elements of the destination matrix are written
 
 ### Variable: `texcoord_mtx`
 
