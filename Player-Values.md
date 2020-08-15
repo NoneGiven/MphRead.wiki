@@ -136,9 +136,9 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 0 | 0x1 | Weapon fully charged | Set at full charge, cleared when beginning new charge
 1 | 0x2 | Hide player model | Set while respawning, game over, etc.
 2 | 0x4 | Weapon firing | 
-3 | 0x8 |  | 
+3 | 0x8 | Alt form attack hitbox | Applies to Dialanche, Triskelion, Vhoscythe, and Halfturret
 4 | 0x10 |  | 
-5 | 0x20 |  | 
+5 | 0x20 | Halfturret turret | Set while turret is active
 6 | 0x40 |  | 
 7 | 0x80 |  | 
 8 | 0x100 |  | 
