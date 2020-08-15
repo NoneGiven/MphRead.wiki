@@ -5,13 +5,13 @@ This documentation starts at the place where the texenv matrix is applied for `T
 Executed starting at `0x02045D2C`.
 
 * If the material's texgen mode is equal to `TEXGEN_NORMAL`:
-  * If the value at memory location `0x020E3EA0` is greater than or equal to 0:
-    * Set `texenv_mtx` to `current_node_transform` multiplied by `current_texture_matrix`
+  * If the value at memory location `0x020E3EA0` [→](#value-memory-location-0x020e3ea0) is greater than or equal to 0:
+    * Set `texenv_mtx` to `current_node_transform` multiplied by `current_texture_matrix` [→](#variable-current_texture_matrix)
   * Else:
     * Set `texenv_mtx` to `current_node_transform`
   * Multiply the first column of `texenv_mtx` by `tex_width / 2.0` and multiply the second and third columns by `-(tex_height / 2.0)`
-  * Set `temp_mtx` to `texenv_mtx` multiplied by the model texture matrix indexed with the material's `matrix_id`
-  * Set `texenv_mtx` to `temp_mtx` multiplied by `texcoord_mtx` 
+  * Set `temp_mtx` to `texenv_mtx` multiplied by the model texture matrix indexed with the material's `matrix_id` [→](#field-model-texture-matrices)
+  * Set `texenv_mtx` to `temp_mtx` multiplied by `texcoord_mtx` [→](#variable-texcoord_mtx)
   * Execute `TEXCOORD` as `S = tex_width / 2.0` and `T = tex_height / 2.0`
   * Multiply the upper 4x3 of `texenv_mtx` by `16`, set `MTX_MODE` to `3`, and load the matrix
 
@@ -31,7 +31,7 @@ This is a `MtxFx44` variable used in `prepare_animated_material`. Set in `prepar
 
 This is an `int` value used in `prepare_animated_material`. Set in `draw_animated_model` starting at `0x02047158`.
 
-* If the model's node animation pointer is set and bit 0 of `flags` is cleared:
+* If the model's node animation pointer is set and bit 0 of `flags` [→](#variable-flags) is cleared:
   * Set to `-2147483648`
 * Else:
   * Set to `0`
@@ -48,10 +48,10 @@ This is a `byte` value passed to `draw_animated_model`.
 This is a `MtxFx43` variable used in `prepare_animated_material` whose address is at memory location `0x27E2E10`. Set in `draw_animated_model` starting at `0x0204704C`.
 
 * If `model->scale` is equal to `1.0`:
-  * Set `temp_mtx` to `some_matrix`
+  * Set `temp_mtx` to `some_matrix` [→](#variable-some_matrix)
 * Else:
   * Set `temp_mtx` to a scaling matrix of factor `model->scale` concatenated with `some_matrix`
-* If bit 0 of `model->flags` is set:
+* If bit 0 of `model->flags` [→](#field-model-flags) is set:
   * Set `current_texture_matrix` to `temp_mtx` concatenated with `view_matrix`
 * Else:
   * Set `current_texture_matrix` to `temp_mtx`
