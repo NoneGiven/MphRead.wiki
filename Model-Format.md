@@ -46,6 +46,21 @@ Texture and palette data can be found in either the model file or an external [[
 0x60 | 2 | ushort | MeshCount | Number of `Mesh` structs
 0x62 | 2 | ushort | MatrixCount | Number of `TextureMatrix` structs
 
+`Flags`:
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 | Lighting | If any of the mode's materials have lighting enabled
+1 | 0x2 |  | 
+2 | 0x4 |  | 
+3 | 0x8 |  | 
+4 | 0x10 |  | 
+5 | 0x20 |  | 
+6 | 0x40 |  | 
+7 | 0x80 |  | 
+
+The `Flags` field is always 0 in model files.
+
 ## Mesh
 
 - Size: 0x4 (4)
@@ -109,8 +124,8 @@ Texture and palette data can be found in either the model file or an external [[
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Color | Disable color animation if set
-1 | 0x2 | Alpha | Disable alpha animation if set
+0 | 0x1 | Color | Disable color animation
+1 | 0x2 | Alpha | Disable alpha animation
 2 | 0x4 |  | 
 3 | 0x8 |  | 
 4 | 0x10 |  | 
