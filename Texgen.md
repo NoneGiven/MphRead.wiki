@@ -77,6 +77,7 @@ This is a `MtxFx43` variable used in `prepare_animated_material` whose address i
 This is a `byte` field of the `Model` struct.
 
 * TODO
+* The bit 0 check in `draw_animated_model` may be "does this model have any materials with lighting enabled?"
 
 ### Variable: `some_matrix`
 
