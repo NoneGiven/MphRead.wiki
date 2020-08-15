@@ -61,7 +61,7 @@ This is a `byte` value passed to `draw_animated_model`.
 
 ### Variable: `current_texture_matrix`
 
-This is a `MtxFx43` variable used in `prepare_animated_material` whose address is at memory location `0x27E2E10`. Set in `draw_animated_model` starting at `0x0204704C`.
+This is a `MtxFx43` variable used in `prepare_animated_material` whose address is stored at memory location `0x27E2E10`. Set in `draw_animated_model` starting at `0x0204704C`.
 
 * If `model->scale` is equal to `1.0`:
   * Set `temp_mtx` to `some_matrix` [→](#variable-some_matrix)
