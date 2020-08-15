@@ -50,7 +50,7 @@ Texture and palette data can be found in either the model file or an external [[
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Lighting | If any of the mode's materials have lighting enabled
+0 | 0x1 | Lighting | If any of the model's materials have lighting enabled
 1 | 0x2 |  | 
 2 | 0x4 |  | 
 3 | 0x8 |  | 
