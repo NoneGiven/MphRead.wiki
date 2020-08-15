@@ -105,6 +105,19 @@ Texture and palette data can be found in either the model file or an external [[
 0x81 | 1 |  |  | 
 0x82 | 2 |  |  | 
 
+`AnimationFlags`:
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 | Color | Play RGB color animation
+1 | 0x2 | Alpha | Play alpha animation
+2 | 0x4 |  | 
+3 | 0x8 |  | 
+4 | 0x10 |  | 
+5 | 0x20 |  | 
+6 | 0x40 |  | 
+7 | 0x80 |  | 
+
 ## Texture
 
 - Size: 0x28 (40)
