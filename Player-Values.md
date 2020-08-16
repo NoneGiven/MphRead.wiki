@@ -25,7 +25,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x15C | 0x020DB190 | 72 | struct | Gun model
 0x2C0 | 0x020DB2F4 | 72 | struct | Hunter model
 0x308 | 0x020DB33C | 72 | struct | Gun smoke model
-0x400 | 0x020DB434 | 4 | uint | Hunter ID
+0x400 | 0x020DB434 | 1 | byte | Hunter ID
 0x434 | 0x020DB468 | 1 | byte | Frames since last shot
 0x43C | 0x020DB470 | 2 | ushort | Shock Coil timer
 0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
