@@ -179,7 +179,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 0 | Fully charged beam
 1 | Shooting charged beam
 2 | Charging beam
-3 | Default
+3 | Idle
 4 | 
 5 | Fully charged Missile
 6 | Charging Missile
