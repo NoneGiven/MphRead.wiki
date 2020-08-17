@@ -117,7 +117,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 13 | 0x2000 | | Set while strafing in biped?
 14 | 0x4000 | | 
 15 | 0x8000 | | 
-16 | 0x10000 | | 
+16 | 0x10000 | | Set while shooting?
 17 | 0x20000 | | 
 18 | 0x40000 | | 
 19 | 0x80000 | | Set while gun model is open?
