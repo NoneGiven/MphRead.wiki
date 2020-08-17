@@ -22,12 +22,16 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x14E | 0x020DB182 | 2 | ushort | Missile ammo
 0x150 | 0x020DB184 | 2 | ushort | UA max
 0x152 | 0x020DB186 | 2 | ushort | Missile max
+0x158 | 0x020DB18C | 1 | byte | Weapon in slot 0
+0x159 | 0x020DB18D | 1 | byte | Weapon in slot 1
+0x15A | 0x020DB18E | 1 | byte | Weapon in slot 2
 0x15C | 0x020DB190 | 72 | struct | Gun model
 0x2C0 | 0x020DB2F4 | 72 | struct | Hunter model
 0x308 | 0x020DB33C | 72 | struct | Gun smoke model
 0x400 | 0x020DB434 | 1 | byte | Hunter ID
 0x434 | 0x020DB468 | 1 | byte | Frames since last shot
 0x43C | 0x020DB470 | 2 | ushort | Shock Coil timer
+0x440 | 0x020DB474 | 4 | uint | Last Shock Coil target
 0x4B0 | 0x020DB4E4 | 2 | ushort | Double Damage timer
 0x4B2 | 0x020DB4E6 | 2 | ushort | Cloak timer
 0x4B4 | 0x020DB4E8 | 2 | ushort | Deathalt timer
@@ -37,6 +41,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x4CF | 0x020DB503 | 1 | byte | Weapon selection
 0x4D2 | 0x020DB506 | 1 | byte | Available weapons bit field
 0x4D3 | 0x020DB507 | 1 | byte | Omega Cannon available
+0x4D5 | 0x020DB509 | 1 | byte | Same as 0x4D3?
 0x4D4 | 0x020DB508 | 1 | byte | Available charges bit field
 0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
 0x53C | 0x020DB570 | 1 | byte | Bomb refill timer
