@@ -25,6 +25,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x158 | 0x020DB18C | 1 | byte | Weapon in slot 0
 0x159 | 0x020DB18D | 1 | byte | Weapon in slot 1
 0x15A | 0x020DB18E | 1 | byte | Weapon in slot 2
+0x15B | 0x020DB18F | 1 | byte | Gun animation
 0x15C | 0x020DB190 | 72 | struct | Gun model
 0x2C0 | 0x020DB2F4 | 72 | struct | Hunter model
 0x308 | 0x020DB33C | 72 | struct | Gun smoke model
@@ -170,3 +171,21 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 29 | 0x20000000 |  | 
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
+
+## Gun Animations
+
+| ID | Description |
+:- | :-
+0 | Fully charged beam
+1 | Shooting charged beam
+2 | Charging beam
+3 | Default
+4 | 
+5 | Fully charged Missile
+6 | Charging Missile
+7 | Missiles closing
+8 | Missiles opening
+9 | 
+10 | Shooting Missile
+11 | Put away
+12 | Shooting uncharged beam
