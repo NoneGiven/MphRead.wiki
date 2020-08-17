@@ -187,5 +187,5 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 8 | Missiles opening
 9 | 
 10 | Shooting Missile
-11 | Put away
+11 | Put away/raise up
 12 | Shooting uncharged beam
