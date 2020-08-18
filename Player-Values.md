@@ -216,6 +216,8 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 0xEC | 2 | ushort |  | 
 0xEE | 2 | ushort |  | 
 
+Imperialist does half damage when not scoped.
+
 ## Hunters
 
 | ID | Weapon |
