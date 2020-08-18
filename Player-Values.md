@@ -61,6 +61,8 @@ Various alt form values:
 
 The Lockjaw bomb cooldown (and the long delay after using too many bombs) are handled by some timer other than `0x53C`.
 
+`0x4B2` is also used for the time spent standing still as Trace before his natural cloaking ability activates.
+
 ## Weapons
 
 | ID | Weapon |
