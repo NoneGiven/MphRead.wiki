@@ -91,3 +91,4 @@ This is a `MtxFx43` variable passed to `draw_animated_model`. For certain Hunter
 ### Field: Model texture matrices
 
 *  TODO
+* Hard coded for the AlimbicCapsule model. Identity for the SamusAlt_lod0 and SpireAlt_lod0 models.
