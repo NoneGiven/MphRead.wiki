@@ -81,7 +81,21 @@ If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to e
 
 ## Ammo
 
-The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed amount, and the actual UA values at `0x14C` and `0x150` are 5 times the displayed amount. The costs for firing and ammo restored from pickups are also scaled as such.
+In single-player mode, UA and missile ammo values have a scale of 10; that is, the actual missile ammo values at `0x14E` and `0x152` and the actual UA values at `0x14C` and `0x150` are 10 times the displayed amount. Uncharged shots consume 10 ammo (displayed as 1) and charged shots consume 30 (displayed as 3). The maximum missile value is 950 (95 missiles) and maximum UA value is 4000 (400 UA) with all expansions.
+
+In multiplayer mode, ammo values have varying scales. The maximum missile value and UA values are 599 (59 missiles, varying UA). UA pickups have a value of 100.
+
+| Weapon | Uncharged Scale | Charged Scale | Max Ammo | 
+:- | :- | :- | :-
+Volt Driver | 5 | 25 | 119
+Missile | 10 | 15 | 59
+Battlehammer | 4 |  | 149
+Imperialist | 20 |  | 29
+Judicator | 5 | 25 | 119
+Magmaul | 10 | 20 | 59
+Shock Coil | 10 |  | 59
+
+Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
 
 ## Weapon Info
 
@@ -216,7 +230,7 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 0xEC | 2 | ushort |  | 
 0xEE | 2 | ushort |  | 
 
-Imperialist does half damage when not scoped.
+The Imperialist does half damage when not scoped.
 
 ## Hunters
 
