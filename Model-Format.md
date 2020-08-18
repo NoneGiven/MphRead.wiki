@@ -244,9 +244,9 @@ The `Flags` field is always 0 in model files.
 :- | :- | :-
 0 | Modulate | Vertex color is multiplied by texture color
 1 | Decal | Texture alpha is used as ratio between texture and vertex color
-2 | Toon | Texture color is multiplied by value from toon table with fragment alpha as an index
+2 | Highlight | Texture color is multiplied by and added with toon table value with fragment alpha as an index
 
-PolygonMode 3 would correspond to "Shadow," which is not used in model files by MPH or FH.
+PolygonMode 3 would correspond to "Shadow," which is not used in model files by MPH or FH. PolygonMode 2 could indicate either "Toon" or "Highlight" shading depending on a per-frame display setting; MPH always uses Highlight.
 
 ## RenderMode
 
