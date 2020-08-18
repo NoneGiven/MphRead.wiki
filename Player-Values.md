@@ -89,13 +89,15 @@ In multiplayer mode, ammo values have varying scales. The maximum missile value 
 :- | :- | :- | :-
 Volt Driver | 5 | 25 | 119
 Missile | 10 | 15 | 59
-Battlehammer | 4 |  | 149
-Imperialist | 20 |  | 29
+Battlehammer | 4 | - | 149
+Imperialist | 20 | - | 29
 Judicator | 5 | 25 | 119
 Magmaul | 10 | 20 | 59
-Shock Coil | 10 |  | 59
+Shock Coil | 10 | - | 59
 
 Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
+
+In single-player, the Omega Cannon has unlimited ammo. In multiplayer, it is always unequipped/removed after being fired once.
 
 ## Weapon Info
 
