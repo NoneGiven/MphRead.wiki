@@ -91,130 +91,130 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 :- | :- | :- | :- | :-
 0x0 | 1 | byte | Id1 | 
 0x1 | 1 | byte | Id2 | 
-0x2 | 2 | ushort Field2 | 
-0x4 | 2 | ushort | Field4 | 
-0x6 | 2 | ushort | Field6 | 
+0x2 | 2 | ushort   | 
+0x4 | 2 | ushort |   | 
+0x6 | 2 | ushort |   | 
 0x8 | 1 | byte | Priority | 
-0x9 | 1 | byte | Field9 | 
-0xA | 1 | byte | FieldA | 
-0xB | 1 | byte | FieldB | 
-0xC | 2 | ushort | FieldC | 
-0xE | 2 | ushort | FieldE | 
-0x10 | 2 | ushort | Field10 | 
-0x12 | 2 | ushort | Field12 | 
-0x14 | 2 | ushort | Field14 | 
+0x9 | 1 | byte |   | 
+0xA | 1 | byte |   | 
+0xB | 1 | byte |   | 
+0xC | 2 | ushort |   | 
+0xE | 2 | ushort |   | 
+0x10 | 2 | ushort |   | 
+0x12 | 2 | ushort |   | 
+0x14 | 2 | ushort |   | 
 0x16 | 1 | byte | AmmoType | 
-0x17 | 1 | byte | Field17 | 
-0x18 | 1 | byte | Field18 | 
-0x19 | 1 | byte | Field19 | 
-0x1A | 1 | byte | Field1A | 
-0x1B | 1 | byte | Field1B | 
-0x1C | 2 | ushort | Field1C | 
-0x1E | 2 | ushort | Field1E | 
-0x20 | 2 | ushort | Field20 | 
+0x17 | 1 | byte |   | 
+0x18 | 1 | byte |   | 
+0x19 | 1 | byte |   | 
+0x1A | 1 | byte |   | 
+0x1B | 1 | byte |   | 
+0x1C | 2 | ushort |   | 
+0x1E | 2 | ushort |   | 
+0x20 | 2 | ushort |   | 
 0x22 | 2 | ushort | FullCharge | 
-0x24 | 2 | ushort | Field24 | 
+0x24 | 2 | ushort |   | 
 0x26 | 2 | ushort | AmmoCost | 
 0x28 | 2 | ushort | SomeAmmo1 | 
 0x2A | 2 | ushort | SomeAmmo2 | 
-0x2C | 2 | ushort | Field2C | 
-0x2E | 2 | ushort | Field2E | 
-0x30 | 2 | ushort | Field30 | 
-0x32 | 2 | ushort | Field32 | 
-0x34 | 2 | ushort | Field34 | 
-0x36 | 2 | ushort | Field36 | 
-0x38 | 2 | ushort | Field38 | 
-0x3A | 2 | ushort | Field3A | 
-0x3C | 2 | ushort | Field3C | 
-0x3E | 2 | ushort | Field3E | 
-0x40 | 2 | ushort | Field40 | 
-0x42 | 2 | ushort | Field42 | 
-0x44 | 2 | ushort | Field44 | 
-0x46 | 2 | ushort | Field46 | 
-0x48 | 2 | ushort | Field48 | 
-0x4A | 2 | ushort | Field4A | 
-0x4C | 2 | ushort | Field4C | 
-0x4E | 2 | ushort | Field4E | 
-0x50 | 2 | ushort | Field50 | 
-0x52 | 2 | ushort | Field52 | 
-0x54 | 2 | ushort | Field54 | 
-0x56 | 2 | ushort | Field56 | 
-0x58 | 2 | ushort | Field58 | 
-0x5A | 2 | ushort | Field5A | 
-0x5C | 2 | ushort | Field5C | 
-0x5E | 2 | ushort | Field5E | 
-0x60 | 2 | ushort | Field60 | 
-0x60 | 2 | ushort | Field62 | 
-0x64 | 2 | ushort | Field64 | 
-0x66 | 2 | ushort | Field66 | 
-0x68 | 2 | ushort | Field68 | 
-0x6A | 2 | ushort | Field6A | 
-0x6C | 2 | ushort | Field6C | 
-0x6E | 2 | ushort | Field6E | 
-0x70 | 2 | ushort | Field70 | 
-0x72 | 2 | ushort | Field72 | 
-0x74 | 2 | ushort | Field74 | 
-0x76 | 2 | ushort | Field76 | 
-0x78 | 2 | ushort | Field78 | 
-0x7A | 2 | ushort | Field7A | 
-0x7C | 2 | ushort | Field7C | 
-0x7E | 2 | ushort | Field7E | 
-0x80 | 2 | ushort | Field80 | 
-0x80 | 2 | ushort | Field82 | 
-0x84 | 2 | ushort | Field84 | 
-0x86 | 2 | ushort | Field86 | 
-0x88 | 2 | ushort | Field88 | 
-0x8A | 2 | ushort | Field8A | 
-0x8C | 2 | ushort | Field8C | 
-0x8E | 2 | ushort | Field8E | 
-0x90 | 2 | ushort | Field90 | 
-0x92 | 2 | ushort | Field92 | 
-0x94 | 2 | ushort | Field94 | 
-0x96 | 2 | ushort | Field96 | 
-0x98 | 2 | ushort | Field98 | 
-0x9A | 2 | ushort | Field9A | 
-0x9C | 2 | ushort | Field9C | 
-0x9E | 2 | ushort | Field9E | 
-0xA0 | 2 | ushort | FieldA0 | 
-0xA2 | 2 | ushort | FieldA2 | 
-0xA4 | 2 | ushort | FieldA4 | 
-0xA6 | 2 | ushort | FieldA6 | 
-0xA8 | 2 | ushort | FieldA8 | 
-0xAA | 2 | ushort | FieldAA | 
-0xAC | 2 | ushort | FieldAC | 
-0xAE | 2 | ushort | FieldAE | 
-0xB0 | 2 | ushort | FieldB0 | 
-0xB2 | 2 | ushort | FieldB2 | 
-0xB4 | 2 | ushort | FieldB4 | 
-0xB6 | 2 | ushort | FieldB6 | 
-0xB8 | 2 | ushort | FieldB8 | 
-0xBA | 2 | ushort | FieldBA | 
-0xBC | 2 | ushort | FieldBC | 
-0xBE | 2 | ushort | FieldBE | 
-0xC0 | 2 | ushort | FieldC0 | 
-0xC2 | 2 | ushort | FieldC2 | 
-0xC4 | 2 | ushort | FieldC4 | 
-0xC6 | 2 | ushort | FieldC6 | 
-0xC8 | 2 | ushort | FieldC8 | 
-0xCA | 2 | ushort | FieldCA | 
-0xCC | 2 | ushort | FieldCC | 
-0xCE | 2 | ushort | FieldCE | 
-0xD0 | 2 | ushort | FieldD0 | 
-0xD2 | 2 | ushort | FieldD2 | 
-0xD4 | 2 | ushort | FieldD4 | 
-0xD6 | 2 | ushort | FieldD6 | 
-0xD8 | 2 | ushort | FieldD8 | 
-0xDA | 2 | ushort | FieldDA | 
-0xDC | 2 | ushort | FieldDC | 
-0xDE | 2 | ushort | FieldDE | 
-0xE0 | 2 | ushort | FieldE0 | 
-0xE2 | 2 | ushort | FieldE2 | 
-0xE4 | 2 | ushort | FieldE4 | 
-0xE6 | 2 | ushort | FieldE6 | 
-0xE8 | 2 | ushort | FieldE8 | 
-0xEA | 2 | ushort | FieldEA | 
-0xEC | 2 | ushort | FieldEC | 
-0xEE | 2 | ushort | FieldEE | 
+0x2C | 2 | ushort |   | 
+0x2E | 2 | ushort |   | 
+0x30 | 2 | ushort |   | 
+0x32 | 2 | ushort |   | 
+0x34 | 2 | ushort |   | 
+0x36 | 2 | ushort |   | 
+0x38 | 2 | ushort |   | 
+0x3A | 2 | ushort |   | 
+0x3C | 2 | ushort |   | 
+0x3E | 2 | ushort |   | 
+0x40 | 2 | ushort |   | 
+0x42 | 2 | ushort |   | 
+0x44 | 2 | ushort |   | 
+0x46 | 2 | ushort |   | 
+0x48 | 2 | ushort |   | 
+0x4A | 2 | ushort |   | 
+0x4C | 2 | ushort |   | 
+0x4E | 2 | ushort |   | 
+0x50 | 2 | ushort |   | 
+0x52 | 2 | ushort |   | 
+0x54 | 2 | ushort |   | 
+0x56 | 2 | ushort |   | 
+0x58 | 2 | ushort |   | 
+0x5A | 2 | ushort |   | 
+0x5C | 2 | ushort |   | 
+0x5E | 2 | ushort |   | 
+0x60 | 2 | ushort |   | 
+0x60 | 2 | ushort |   | 
+0x64 | 2 | ushort |   | 
+0x66 | 2 | ushort |   | 
+0x68 | 2 | ushort |   | 
+0x6A | 2 | ushort |   | 
+0x6C | 2 | ushort |   | 
+0x6E | 2 | ushort |   | 
+0x70 | 2 | ushort |   | 
+0x72 | 2 | ushort |   | 
+0x74 | 2 | ushort |   | 
+0x76 | 2 | ushort |   | 
+0x78 | 2 | ushort |   | 
+0x7A | 2 | ushort |   | 
+0x7C | 2 | ushort |   | 
+0x7E | 2 | ushort |   | 
+0x80 | 2 | ushort |   | 
+0x80 | 2 | ushort |   | 
+0x84 | 2 | ushort |   | 
+0x86 | 2 | ushort |   | 
+0x88 | 2 | ushort |   | 
+0x8A | 2 | ushort |   | 
+0x8C | 2 | ushort |   | 
+0x8E | 2 | ushort |   | 
+0x90 | 2 | ushort |   | 
+0x92 | 2 | ushort |   | 
+0x94 | 2 | ushort |   | 
+0x96 | 2 | ushort |   | 
+0x98 | 2 | ushort |   | 
+0x9A | 2 | ushort |   | 
+0x9C | 2 | ushort |   | 
+0x9E | 2 | ushort |   | 
+0xA0 | 2 | ushort |   | 
+0xA2 | 2 | ushort |   | 
+0xA4 | 2 | ushort |   | 
+0xA6 | 2 | ushort |   | 
+0xA8 | 2 | ushort |   | 
+0xAA | 2 | ushort |   | 
+0xAC | 2 | ushort |   | 
+0xAE | 2 | ushort |   | 
+0xB0 | 2 | ushort |   | 
+0xB2 | 2 | ushort |   | 
+0xB4 | 2 | ushort |   | 
+0xB6 | 2 | ushort |   | 
+0xB8 | 2 | ushort |   | 
+0xBA | 2 | ushort |   | 
+0xBC | 2 | ushort |   | 
+0xBE | 2 | ushort |   | 
+0xC0 | 2 | ushort |   | 
+0xC2 | 2 | ushort |   | 
+0xC4 | 2 | ushort |   | 
+0xC6 | 2 | ushort |   | 
+0xC8 | 2 | ushort |   | 
+0xCA | 2 | ushort |   | 
+0xCC | 2 | ushort |   | 
+0xCE | 2 | ushort |   | 
+0xD0 | 2 | ushort |   | 
+0xD2 | 2 | ushort |   | 
+0xD4 | 2 | ushort |   | 
+0xD6 | 2 | ushort |   | 
+0xD8 | 2 | ushort |   | 
+0xDA | 2 | ushort |   | 
+0xDC | 2 | ushort |   | 
+0xDE | 2 | ushort |   | 
+0xE0 | 2 | ushort |   | 
+0xE2 | 2 | ushort |   | 
+0xE4 | 2 | ushort |   | 
+0xE6 | 2 | ushort |   | 
+0xE8 | 2 | ushort |   | 
+0xEA | 2 | ushort |   | 
+0xEC | 2 | ushort |   | 
+0xEE | 2 | ushort |   | 
 
 ## Hunters
 
