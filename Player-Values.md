@@ -121,7 +121,7 @@ The weapon info table holds 18 of these structs. The first 9 are weapon info for
 0x9 | 1 | byte |  | 
 0xA | 1 | byte |  | 
 0xB | 1 | byte |  | 
-0xC | 2 | ushort |  | Splash damage?
+0xC | 2 | ushort | SplashDamage | 
 0xE | 2 | ushort |  | 
 0x10 | 2 | ushort |  | 
 0x12 | 2 | ushort |  | 
