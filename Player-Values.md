@@ -92,6 +92,7 @@ In multiplayer mode, ammo values have varying scales. The maximum missile value 
 Volt Driver | 5 | 25 | 119
 Missile | 10 | 15 | 59
 Battlehammer | 4 | - | 149
+Battlehammer<br>(Affinity) | 5 | - | 119
 Imperialist | 20 | - | 29
 Judicator | 5 | 25 | 119
 Magmaul | 10 | 20 | 59
@@ -99,9 +100,13 @@ Shock Coil | 10 | - | 59
 
 Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
 
+Note: When acquiring Prime Hunter status while not playing as Weavel, the displayed ammo value for the Battlehammer will continue to use a scale of 4, but the ammo cost will be 5. This makes it appear as though shots sometimes consume 1 ammo and sometimes consume 2.
+
 In single-player, the Omega Cannon has unlimited ammo. In multiplayer, it is always unequipped/removed after being fired once.
 
 ## Weapon Info
+
+The weapon info table holds 18 of these structs. The first 9 are weapon info for the weapons in ID in order, and the second 9 are weapon info for the same weapons with their affinity weapon stats.
 
 - Size: 0xF0 (240)
 
