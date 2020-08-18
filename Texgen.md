@@ -59,7 +59,7 @@ Note: While performing the Dialanche attack, the node animation pointer is nulle
 This is a `byte` value passed to `draw_animated_model`.
 
 * TODO
-* The bit 0 check in `draw_animated_model` may be "is the model currently playing a node animation?"
+* Depending on where `draw_animated_model` is called from, the value is either constant `0` or comes from the `some_flag` field of the `CModel` struct. In the latter case, none of the models that use normal texgen ever seem to change this flag, so it can be ignored.
 
 ### Variable: `current_texture_matrix`
 
@@ -79,6 +79,7 @@ This is a `MtxFx43` variable used in `prepare_animated_material` whose address i
 This is a `byte` field of the `Model` struct.
 
 * TODO
+* Bit 0 appears to be set when any materials on the model use lighting, making the test of this flag in `current_texture_matrix` setup "does this model use lighting?" When the model uses lighting, the view matrix is included in the matrix setup; otherwise, it is not.
 
 ### Variable: `some_matrix`
 
