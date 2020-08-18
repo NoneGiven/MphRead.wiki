@@ -89,21 +89,21 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 1 | byte | Id | 
-0x1 | 1 | byte |  | Same as 0x0?
+0x0 | 1 | byte | WeaponId | 
+0x1 | 1 | byte |  | Same as 0x0
 0x2 | 2 | ushort  | 
 0x4 | 2 | ushort |  | 
 0x6 | 2 | ushort |  | 
-0x8 | 1 | byte | Priority | 
+0x8 | 1 | byte | Priority | Used to select next weapon when ammo is empty
 0x9 | 1 | byte |  | 
 0xA | 1 | byte |  | 
 0xB | 1 | byte |  | 
-0xC | 2 | ushort |  | 
+0xC | 2 | ushort |  | Splash damage?
 0xE | 2 | ushort |  | 
 0x10 | 2 | ushort |  | 
 0x12 | 2 | ushort |  | 
 0x14 | 2 | ushort |  | 
-0x16 | 1 | byte | AmmoType | 
+0x16 | 1 | byte | AmmoType | 0 - none/UA, 1 - Missiles
 0x17 | 1 | byte |  | 
 0x18 | 1 | byte |  | 
 0x19 | 1 | byte |  | 
@@ -112,17 +112,17 @@ The actual missile ammo values at `0x14E` and `0x152` are 10 times the displayed
 0x1C | 2 | ushort |  | 
 0x1E | 2 | ushort |  | 
 0x20 | 2 | ushort |  | 
-0x22 | 2 | ushort | FullCharge | 
+0x22 | 2 | ushort | FullCharge | Minimum charge for charge shot
 0x24 | 2 | ushort |  | 
-0x26 | 2 | ushort | AmmoCost | 
-0x28 | 2 | ushort | SomeAmmo1 | 
-0x2A | 2 | ushort | SomeAmmo2 | 
-0x2C | 2 | ushort |  | 
-0x2E | 2 | ushort |  | 
-0x30 | 2 | ushort |  | 
-0x32 | 2 | ushort |  | 
-0x34 | 2 | ushort |  | 
-0x36 | 2 | ushort |  | 
+0x26 | 2 | ushort |  | Ammo cost?
+0x28 | 2 | ushort |  | Some ammo value?
+0x2A | 2 | ushort |  | Same as 0x2A
+0x2C | 2 | ushort |  | Uncharged damage?
+0x2E | 2 | ushort |  | Some damage value?
+0x30 | 2 | ushort |  | Charged damage?
+0x32 | 2 | ushort |  | Uncharged headshot damage?
+0x34 | 2 | ushort |  | Some headshot damage value?
+0x36 | 2 | ushort |  | Charged headshot damage?
 0x38 | 2 | ushort |  | 
 0x3A | 2 | ushort |  | 
 0x3C | 2 | ushort |  | 
