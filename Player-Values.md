@@ -132,15 +132,15 @@ In single-player, the Omega Cannon has unlimited ammo. In multiplayer, it is alw
 0x20 | 2 | ushort |  | 
 0x22 | 2 | ushort | FullCharge | Minimum charge for charge shot
 0x24 | 2 | ushort |  | 
-0x26 | 2 | ushort |  | Ammo cost?
-0x28 | 2 | ushort |  | Some ammo value?
+0x26 | 2 | ushort | AmmoCost | Ammo value consumed for uncharged shots
+0x28 | 2 | ushort | ChargeCost | Ammo value consumed for charged shots
 0x2A | 2 | ushort |  | Same as 0x2A
-0x2C | 2 | ushort |  | Uncharged damage?
+0x2C | 2 | ushort | UnchargedDamage | 
 0x2E | 2 | ushort |  | Some damage value?
-0x30 | 2 | ushort |  | Charged damage?
-0x32 | 2 | ushort |  | Uncharged headshot damage?
+0x30 | 2 | ushort | ChargedDamage | 
+0x32 | 2 | ushort | HeadshotDamage | 
 0x34 | 2 | ushort |  | Some headshot damage value?
-0x36 | 2 | ushort |  | Charged headshot damage?
+0x36 | 2 | ushort | ChargedHeadshotDamage | 
 0x38 | 2 | ushort |  | 
 0x3A | 2 | ushort |  | 
 0x3C | 2 | ushort |  | 
