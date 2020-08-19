@@ -58,7 +58,6 @@ Note: While performing the Dialanche attack, the node animation pointer is nulle
 
 This is a `byte` value passed to `draw_animated_model`.
 
-* TODO
 * Depending on where `draw_animated_model` is called from, the value is either constant `0` or comes from the `some_flag` field of the `CModel` struct. In the latter case, none of the models that use normal texgen ever seem to change this flag, so it can be ignored.
 
 ### Variable: `current_texture_matrix`
@@ -78,7 +77,6 @@ This is a `MtxFx43` variable used in `prepare_animated_material` whose address i
 
 This is a `byte` field of the `Model` struct.
 
-* TODO
 * Bit 0 appears to be set when any materials on the model use lighting, making the test of this flag in `current_texture_matrix` setup "does this model use lighting?" When the model uses lighting, the view matrix is included in the matrix setup; otherwise, it is not.
 
 ### Variable: `some_matrix`
@@ -86,9 +84,9 @@ This is a `byte` field of the `Model` struct.
 This is a `MtxFx43` variable passed to `draw_animated_model`. For certain Hunter alt forms, set in `sub_2015ED4` using orientation vector fields on the `CPlayer` struct, and updated in `sub_201DCE4` based on player movement.
 
 * TODO
-* For the Morph Ball, this matrix is used in lieu of the node transform to hold the model's rotation.
+* For the Morph Ball and Dialanche, this matrix is used in lieu of the node transform to hold the model's rotation.
+* For items, this matrix holds the spinning/floating transform values.
 
 ### Field: Model texture matrices
 
-*  TODO
-* Hard coded for the AlimbicCapsule model. Identity for the SamusAlt_lod0 and SpireAlt_lod0 models.
+* Hard coded for AlimbicCapsule. For other models, these are the texcoord transform matrices for materials, computed at load from each material's `scale_s`, `scale_t`, `rot_z`, `translate_s`, and `translate_t` fields.
