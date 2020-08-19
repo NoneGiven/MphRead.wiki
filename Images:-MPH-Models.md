@@ -69,7 +69,6 @@ CylinderBossEye* | <img src="https://user-images.githubusercontent.com/2163967/8
 deathParticle | <img src="https://user-images.githubusercontent.com/2163967/87832987-37abc200-c855-11ea-9f3a-80a4166b7925.png" height="400" alt="deathParticle">
 deepspace | <img src="https://user-images.githubusercontent.com/2163967/87832988-37abc200-c855-11ea-9c4a-1c5a5bc5f271.png" height="400" alt="deepspace">
 Door_Unit4_RM1 | <img src="https://user-images.githubusercontent.com/2163967/87832989-37abc200-c855-11ea-8d0c-c27fea660af5.png" height="400" alt="Door_Unit4_RM1">
-doubleDamage_img* | <img src="https://user-images.githubusercontent.com/2163967/87832990-38445880-c855-11ea-8c99-bfaddd9ee3f3.png" height="400" alt="doubleDamage_img">
 DripStank_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87832992-3b3f4900-c855-11ea-825d-158b21a6ca67.png" height="400" alt="DripStank_lod0">
 ElectroField1 | <img src="https://user-images.githubusercontent.com/2163967/87832993-3b3f4900-c855-11ea-98b1-7ad7e5bb7e8f.png" height="400" alt="ElectroField1">
 electroTrail* | <img src="https://user-images.githubusercontent.com/2163967/87832994-3bd7df80-c855-11ea-9097-ab7e5d33cb6c.png" height="400" alt="electroTrail">
