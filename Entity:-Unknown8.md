@@ -39,9 +39,9 @@ Runtime struct
 0x24 | 12 | vec3 | Right | Unit right vector
 0x30 | 12 | vec3 | Up | Unit up vector
 0x3C | 1 | byte | Active | Boolean
-0x3D | 1 | byte |  | 
-0x3E | 1 | byte |  | 
-0x3F | 1 | byte |  | 
+0x3D | 1 |  |  | 
+0x3E | 1 |  |  | 
+0x3F | 1 |  |  | 
 0x40 | 4 |  |  | 
 0x44 | 4 |  |  | 
 0x48 | 4 | uint | Type | Effect type
