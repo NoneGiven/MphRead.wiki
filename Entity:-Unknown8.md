@@ -34,7 +34,7 @@ Runtime struct
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 24 | CEntity | Entity | Runtime entity base struct
+0x00 | 24 | CEntity | Entity | Runtime entity base struct
 0x18 | 12 | vec3 | Position | 
 0x24 | 12 | vec3 | Right | Unit right vector
 0x30 | 12 | vec3 | Up | Unit up vector
