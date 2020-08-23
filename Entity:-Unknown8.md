@@ -93,12 +93,12 @@ Type 22 is referenced by the game but is not found in any entity file.
 
 <img src="https://user-images.githubusercontent.com/2163967/90986120-86343680-e54e-11ea-9a09-02c9ac1da1fe.png" height="400" alt="5-01">
 
-### Type 7
+### Type 7 - Damage
 
 <img src="https://user-images.githubusercontent.com/2163967/90986124-86cccd00-e54e-11ea-89ce-20a706fceed6.png" height="400" alt="7-01"> <img src="https://user-images.githubusercontent.com/2163967/90986125-87656380-e54e-11ea-9f34-d87398dab312.png" height="400" alt="7-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986126-87656380-e54e-11ea-8c87-dbe368494565.png" height="400" alt="7-03">
 
-### Type 15
+### Type 15 - Gravity
 
 <img src="https://user-images.githubusercontent.com/2163967/90986128-8a605400-e54e-11ea-8a28-6d76a140194c.png" height="400" alt="15-01"> <img src="https://user-images.githubusercontent.com/2163967/90986129-8a605400-e54e-11ea-8986-a71f168ec85c.png" height="400" alt="15-02">
 
@@ -107,12 +107,12 @@ Type 22 is referenced by the game but is not found in any entity file.
 <img src="https://user-images.githubusercontent.com/2163967/90986130-8af8ea80-e54e-11ea-8daf-fb89833f185f.png" height="400" alt="18-01"> <img src="https://user-images.githubusercontent.com/2163967/90986131-8af8ea80-e54e-11ea-8dfe-bfb27e0c4179.png" height="400" alt="18-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986132-8b918100-e54e-11ea-8cd3-0215cb8debbd.png" height="400" alt="18-03">
 
-### Type 21
+### Type 21 - Death
 
 <img src="https://user-images.githubusercontent.com/2163967/90986134-8d5b4480-e54e-11ea-8218-f5e083916e33.png" height="400" alt="21-01"> <img src="https://user-images.githubusercontent.com/2163967/90986137-8e8c7180-e54e-11ea-8c6a-83dbd127fc51.png" height="400" alt="21-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986139-90eecb80-e54e-11ea-8cb7-5dfc4e9335b1.png" height="400" alt="21-03">
 
-### Type 23
+### Type 23 - Ship hatch
 
 <img src="https://user-images.githubusercontent.com/2163967/90986140-91876200-e54e-11ea-975d-4f940ed9f2db.png" height="400" alt="23-01">
 
@@ -125,7 +125,7 @@ Type 22 is referenced by the game but is not found in any entity file.
 <img src="https://user-images.githubusercontent.com/2163967/90986142-93512580-e54e-11ea-8995-f5f48046aa0c.png" height="400" alt="35-01"> <img src="https://user-images.githubusercontent.com/2163967/90986143-93e9bc00-e54e-11ea-8827-0ed78a9c9d30.png" height="400" alt="35-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986145-94825280-e54e-11ea-805e-72230ff43f38.png" height="400" alt="35-03">
 
-### Type 44
+### Type 44 - Sound effect
 
 <img src="https://user-images.githubusercontent.com/2163967/90986146-94825280-e54e-11ea-9051-697219cb3bde.png" height="400" alt="44-01"> <img src="https://user-images.githubusercontent.com/2163967/90986147-951ae900-e54e-11ea-8156-dd6ba0d9d5ed.png" height="400" alt="44-02">
 
@@ -142,7 +142,7 @@ Type 22 is referenced by the game but is not found in any entity file.
 <img src="https://user-images.githubusercontent.com/2163967/90986153-9b10ca00-e54e-11ea-9594-4524a0e3d1d0.png" height="400" alt="57-01"> <img src="https://user-images.githubusercontent.com/2163967/90986154-9ba96080-e54e-11ea-81a4-0b9e55bb52ac.png" height="400" alt="57-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986159-9ea45100-e54e-11ea-936e-254a97e26ca4.png" height="400" alt="57-03">
 
-### Type 58
+### Type 58 - Escape trigger
 
 Offset 0x74 holds the number of seconds for the escape timer.
 
