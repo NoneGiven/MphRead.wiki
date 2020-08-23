@@ -26,7 +26,7 @@
 0x90 | 4 |  |  | 
 0x94 | 4 | uint | Flags | 
 
-`Flags`:
+### Flags
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
@@ -62,3 +62,6 @@
 29 | 0x20000000 |  | 
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
+
+### Types
+
