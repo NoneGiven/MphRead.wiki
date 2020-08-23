@@ -77,7 +77,7 @@
 23 | Ship hatch | 
 25 |  | Only in test level
 35 |  | Morph constraint?
-44 | Sound effect | 
+44 |  | Sound effect?
 46 |  | Only in Drip Moat
 56 |  | Only in Alimbic Cannon Control Room
 57 |  | Event trigger?
@@ -125,7 +125,7 @@ Type 22 is referenced by the game but is not found in any entity file.
 <img src="https://user-images.githubusercontent.com/2163967/90986142-93512580-e54e-11ea-8995-f5f48046aa0c.png" height="400" alt="35-01"> <img src="https://user-images.githubusercontent.com/2163967/90986143-93e9bc00-e54e-11ea-8827-0ed78a9c9d30.png" height="400" alt="35-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986145-94825280-e54e-11ea-805e-72230ff43f38.png" height="400" alt="35-03">
 
-### Type 44 - Sound effect
+### Type 44
 
 <img src="https://user-images.githubusercontent.com/2163967/90986146-94825280-e54e-11ea-9051-697219cb3bde.png" height="400" alt="44-01"> <img src="https://user-images.githubusercontent.com/2163967/90986147-951ae900-e54e-11ea-8156-dd6ba0d9d5ed.png" height="400" alt="44-02">
 
