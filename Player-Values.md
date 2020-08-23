@@ -289,7 +289,7 @@ The Imperialist does half damage when not scoped.
 26 | 0x4000000 |  | 
 27 | 0x8000000 |  | Almost always set?
 28 | 0x10000000 |  | 
-29 | 0x20000000 |  | Set during camera sequences?
+29 | 0x20000000 |  | Set for camera sequences and camera positions
 30 | 0x40000000 |  | 
 31 | 0x80000000 | Draw gun smoke | 
 
