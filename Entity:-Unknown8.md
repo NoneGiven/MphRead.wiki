@@ -6,7 +6,7 @@
 :- | :- | :- | :- | :-
 0x00 | 40 | EntityDataHeader | Header | 
 0x28 | 64 | CollisionVolume | Volume | Effective area
-0x68 | 2 |  |  | Always 65535
+0x68 | 2 |  |  | 
 0x6A | 1 | byte | Active | Boolean
 0x6B | 1 |  |  | Boolean
 0x6C | 1 |  |  | Boolean
