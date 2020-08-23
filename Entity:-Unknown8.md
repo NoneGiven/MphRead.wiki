@@ -1,5 +1,7 @@
 ## Unknown8
 
+File struct
+
 - Size: 0x98 (152)
 
 | Offset | Size | Type | Name | Description |
@@ -25,6 +27,39 @@
 0x8E | 2 |  |  | 
 0x90 | 4 |  |  | 
 0x94 | 4 | uint | Flags | 
+
+Runtime struct
+
+- Size: 0xBC (188)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x0 | 24 | CEntity | Entity | Runtime entity base struct
+0x18 | 12 | vec3 | Position | 
+0x24 | 12 | vec3 | Right | Unit right vector
+0x30 | 12 | vec3 | Up | Unit up vector
+0x3C | 1 | byte | Active | Boolean
+0x3D | 1 | byte |  | 
+0x3E | 1 | byte |  | 
+0x3F | 1 | byte |  | 
+0x40 | 4 |  |  | 
+0x44 | 4 |  |  | 
+0x48 | 4 | uint | Type | Effect type
+0x4C | 4 |  |  | 
+0x50 | 4 |  |  | 
+0x54 | 4 |  |  | 
+0x58 | 4 |  |  | 
+0x5C | 4 |  |  | 
+0x60 | 4 | uint | Flags | Same as file struct
+0x64 | 2 |  |  | 
+0x66 | 2 |  |  | 
+0x68 | 2 |  |  | 
+0x6A | 2 |  |  | 
+0x6C | 4 |  |  | 
+0x70 | 4 |  |  | 
+0x74 | 4 |  |  | 
+0x78 | 4 | uint | NodeRef | Pointer to node ref
+0x7C | 64 | Collision volume | Volume | Effective area
 
 ### Flags
 
