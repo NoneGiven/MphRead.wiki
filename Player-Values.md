@@ -106,7 +106,7 @@ In single-player, the Omega Cannon has unlimited ammo. In multiplayer, it is alw
 
 ## Weapon Info
 
-There are two weapon info tables, one for single-player and one for multiplayer, each holding 18 of these structs. The first 9 are weapon info for the weapons in ID in order, and the second 9 are weapon info for the same weapons with their affinity weapon stats. The single-player table is copied from the multiplayer table, with a few small adjustments.
+There are two weapon info tables, one for single-player and one for multiplayer, each holding 18 of these structs. The first 9 are weapon info for the weapons in ID order, and the second 9 are weapon info for the same weapons with their affinity weapon stats. The single-player table is copied from the multiplayer table, with a few small adjustments.
 
 - Size: 0xF0 (240)
 
