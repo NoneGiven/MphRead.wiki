@@ -28,13 +28,13 @@ File struct
 0x90 | 4 |  |  | 
 0x94 | 4 | uint | Flags | 
 
-Runtime struct
+Runtime class
 
 - Size: 0xBC (188)
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 24 | CEntity | Entity | Runtime entity base struct
+0x00 | 24 | CEntity | Entity | Runtime entity base class
 0x18 | 12 | vec3 | Position | 
 0x24 | 12 | vec3 | Right | Unit right vector
 0x30 | 12 | vec3 | Up | Unit up vector
