@@ -139,7 +139,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x24 | 2 | ushort |  | 
 0x26 | 2 | ushort | AmmoCost | Ammo value consumed for uncharged shots
 0x28 | 2 | ushort | ChargeCost | Ammo value consumed for charged shots
-0x2A | 2 | ushort |  | Same as 0x2A
+0x2A | 2 | ushort |  | Same as 0x28
 0x2C | 2 | ushort | UnchargedDamage | 
 0x2E | 2 | ushort |  | Some damage value?
 0x30 | 2 | ushort | ChargedDamage | 
