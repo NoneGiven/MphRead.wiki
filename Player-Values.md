@@ -334,7 +334,7 @@ The Imperialist does half damage when not scoped.
 
 | ID | Description |
 :- | :-
-0 | Fully charged beam
+0 | Holding full charge
 1 | Shooting charged beam
 2 | Charging beam
 3 | Idle
