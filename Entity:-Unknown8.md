@@ -77,7 +77,7 @@
 23 | Ship hatch | 
 25 |  | Only in test level
 35 |  | Morph constraint?
-44 |  | Sound effect?
+44 |  | 
 46 |  | Only in Drip Moat
 56 |  | Only in Alimbic Cannon Control Room
 57 |  | Event trigger?
