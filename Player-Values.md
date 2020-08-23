@@ -4,7 +4,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 
 | Offset | RAM Location | Size | Type | Description |
 :- | :- | :- | :- | :-
-0x0 | 0x020DB034 | 2 | ushort | Entity type
+0x00 | 0x020DB034 | 2 | ushort | Entity type
 0x1C | 0x020DB050 | 4 | fx32 | X position
 0x20 | 0x020DB054 | 4 | fx32 | Y position
 0x24 | 0x020DB058 | 4 | fx32 | Z position
@@ -112,17 +112,17 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 1 | byte | WeaponId | 
-0x1 | 1 | byte |  | Same as 0x0
-0x2 | 2 | ushort  | 
-0x4 | 2 | ushort |  | 
-0x6 | 2 | ushort |  | 
-0x8 | 1 | byte | Priority | Used to select next weapon when ammo is empty
-0x9 | 1 | byte |  | 
-0xA | 1 | byte |  | 
-0xB | 1 | byte |  | 
-0xC | 2 | ushort | SplashDamage | 
-0xE | 2 | ushort |  | 
+0x00 | 1 | byte | WeaponId | 
+0x01 | 1 | byte |  | Same as 0x0
+0x02 | 2 | ushort  | 
+0x04 | 2 | ushort |  | 
+0x06 | 2 | ushort |  | 
+0x08 | 1 | byte | Priority | Used to select next weapon when ammo is empty
+0x09 | 1 | byte |  | 
+0x0A | 1 | byte |  | 
+0x0B | 1 | byte |  | 
+0x0C | 2 | ushort | SplashDamage | 
+0x0E | 2 | ushort |  | 
 0x10 | 2 | ushort |  | 
 0x12 | 2 | ushort |  | 
 0x14 | 2 | ushort |  | 
