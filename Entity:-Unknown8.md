@@ -74,7 +74,7 @@
 18 |  | Camera constraint?
 21 | Death | 
 22 |  | 
-23 | Save | 
+23 | Ship hatch | 
 25 |  | Only in test level
 35 |  | Morph constraint?
 44 | Sound effect | 
