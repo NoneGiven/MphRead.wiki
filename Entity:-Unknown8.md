@@ -28,8 +28,6 @@
 
 `Flags`:
 
-`some_flags`:
-
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
 0 | 0x1 |  | 
