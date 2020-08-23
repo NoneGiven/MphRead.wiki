@@ -74,6 +74,6 @@ To convert to floating-point, divide the integer by `1 << 12` as a float. To con
 </tbody>
 <tbody>
 <tr><td>0x04</td><td>12</td><td>vec3</td><td>SpherePosition</td></tr>
-<tr><td>0x1C</td><td>4</td><td>fx32</td><td>SphereRadius</td></tr>
+<tr><td>0x10</td><td>4</td><td>fx32</td><td>SphereRadius</td></tr>
 </tbody>
 </table>
