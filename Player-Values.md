@@ -345,5 +345,5 @@ The Imperialist does half damage when not scoped.
 8 | Missiles opening
 9 | 
 10 | Shooting Missile
-11 | Put away/raise up
+11 | Put away/take out
 12 | Shooting uncharged beam
