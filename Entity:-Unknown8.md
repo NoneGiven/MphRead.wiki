@@ -65,3 +65,22 @@
 
 ### Types
 
+| ID | Type | Description
+:- | :- | :-
+0 |  | Affects jumps?
+5 |  | Only in Subterranean force field maze
+7 | Damage | 
+15 | Gravity | 
+18 |  | Camera constraint?
+21 | Death | 
+22 |  | 
+23 | Save | 
+25 |  | Only in test level
+35 |  | Morph constraint?
+44 | Sound effect | 
+46 |  | Only in Drip Moat
+56 |  | Only in Alimbic Cannon Control Room
+57 |  | Event trigger?
+58 | Escape trigger | Only in boss teleporter rooms
+
+Type 22 is not found in any entity file.
