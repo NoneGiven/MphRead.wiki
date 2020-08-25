@@ -260,28 +260,28 @@ The Imperialist does half damage when not scoped.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | | 
-1 | 0x2 | | 
-2 | 0x4 | | 
-3 | 0x8 | | 
+0 | 0x1 |  | 
+1 | 0x2 |  | 
+2 | 0x4 |  | 
+3 | 0x8 |  | 
 4 | 0x10 | Surface collision | Includes platforms, standing on surface doesn't count
-5 | 0x20 | | 
-6 | 0x40 | | 
+5 | 0x20 |  | 
+6 | 0x40 |  | 
 7 | 0x80 | Platform collision | Standing on platform does count
 8 | 0x100 | Used jump | 
 9 | 0x200 | Alt form | 
 10 | 0x400 | Draw alt form | 
-11 | 0x800 | | Set for one frame upon morphing?
-12 | 0x1000 | | Set while unmorphing?
+11 | 0x800 | Morphing | Only set for one frame?
+12 | 0x1000 | Unmorphing | 
 13 | 0x2000 | | Set while strafing in biped?
-14 | 0x4000 | | 
-15 | 0x8000 | | 
+14 | 0x4000 |  | 
+15 | 0x8000 |  | 
 16 | 0x10000 | | Set while shooting?
-17 | 0x20000 | | 
-18 | 0x40000 | | 
+17 | 0x20000 |  | 
+18 | 0x40000 |  | 
 19 | 0x80000 | | Set while gun model is open?
-20 | 0x100000 | | 
-21 | 0x200000 | | 
+20 | 0x100000 |  | 
+21 | 0x200000 |  | 
 22 | 0x400000 | | Set while moving in biped?
 23 | 0x800000 | | Set while moving in biped?
 24 | 0x1000000 | Block aim input | Set for 6 frames after touching a button
@@ -292,6 +292,8 @@ The Imperialist does half damage when not scoped.
 29 | 0x20000000 |  | Set for camera sequences and camera positions
 30 | 0x40000000 |  | 
 31 | 0x80000000 | Draw gun smoke | 
+
+Bits 9, 11, and 12 are often checked together for camera-related code. 
 
 `more_flags`:
 
