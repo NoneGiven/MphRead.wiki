@@ -54,3 +54,15 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 58 | Escape trigger | Unk8, only in boss teleporter rooms
 60 |  | 
 61 |  | 
+
+## None (0)
+
+If an entity has this message ID in its metadata, it will often skip sending a message altogether. If a message with ID 0 is sent, no receiving entity will actually do anything with it. `Param1` and `Param2` are unused.
+
+## SetActive (5)
+
+`Param1` is a boolean indicating whether the target should be deactivated (false) or activated (true). `Param2` is unused?
+
+## Activate (18)
+
+The target entity should be activated. `Param1` and `Param2` are unused?
