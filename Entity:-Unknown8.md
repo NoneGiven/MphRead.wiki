@@ -95,27 +95,10 @@ Runtime class
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
 
-### Types
+### Entry event types
 
-| ID | Type | Description
-:- | :- | :-
-0 |  | Affects jumps?
-5 |  | Only in Subterranean force field maze
-7 | Damage | 
-15 | Gravity | 
-18 |  | Camera constraint?
-21 | Death | 
-22 |  | 
-23 | Ship hatch | 
-25 |  | Only in test level
-35 |  | Morph constraint?
-44 |  | 
-46 |  | Only in Drip Moat
-56 |  | Only in Alimbic Cannon Control Room
-57 |  | Event trigger?
-58 | Escape trigger | Only in boss teleporter rooms
-
-Type 22 is referenced by the game but is not found in any entity file.
+* 0, 5, 7, 15, 18, 21, 23, 25, 35, 44, 46, 56, 57, and 58
+* 22
 
 ### Type 0
 
