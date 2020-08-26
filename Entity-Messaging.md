@@ -22,21 +22,35 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 
 | ID | Type | Description
 :- | :- | :-
-0 | None | No event
+0 | None | No event | 
 5 | SetActive | Activates or deactivates the target
 7 | Damage | Unk8
 9 |  | Unk7
+12 |  | 
 15 | Gravity | Unk8
+16 |  | 
+17 |  | 
 18 | Activate | Activates the target
 21 | Death | Unk8
 22 |  | 
 23 | Ship hatch | Unk8
 25 |  | Unk8, only in test level
+26 |  | 
+27 |  | 
+28 |  | 
+33 |  | 
+34 |  | 
 35 |  | Unk8, morph constraint?
+36 |  | 
 42 |  | 
 43 |  | 
-44 |  | 
+44 |  |
+45 |  |  
 46 |  | Unk8, only in Drip Moat
+53 |  | 
+54 |  | 
 56 |  | Unk8, only in Alimbic Cannon Control Room
 57 |  | Unk8, event trigger?
 58 | Escape trigger | Unk8, only in boss teleporter rooms
+60 |  | 
+61 |  | 
