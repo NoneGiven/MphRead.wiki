@@ -53,8 +53,8 @@ Runtime class
 0x64 | 2 |  |  | 
 0x66 | 2 |  |  | 
 0x68 | 8 | ushort[4] | ??? | Indexed by player slot
-0x70 | 4 | uint | Parent | Pointer to entity (Initially set to `ParentId`)
-0x74 | 4 | uint | Child | Pointer to entity (Initially set to `ChildId`)
+0x70 | 4 | uint | Parent | Pointer to parent entity (Initially set to `ParentId`)
+0x74 | 4 | uint | Child | Pointer to child entity (Initially set to `ChildId`)
 0x78 | 4 | uint | NodeRef | Pointer to node ref
 0x7C | 64 | Collision volume | Volume | Effective area
 
