@@ -12,20 +12,19 @@ File struct
 0x6A | 1 | byte | Active | Boolean
 0x6B | 1 |  |  | Boolean
 0x6C | 1 |  |  | Boolean
-0x6D | 1 |  |  | Boolean
+0x6D | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
 0x6E | 2 |  |  | 0 or 1
-0x70 | 4 | uint | Type | Effect type
-0x74 | 2 |  |  | 
-0x76 | 2 |  |  | 
-0x78 | 4 |  |  | 
-0x7C | 2 |  |  | 
-0x7E | 2 |  |  | 
-0x80 | 4 |  |  | 
-0x84 | 4 |  |  | 
-0x88 | 4 |  |  | 
-0x8C | 2 |  |  | 
+0x70 | 4 | uint | EntryEventId | Event ID to send when player is inside
+0x74 | 4 | uint | EntryEventParam1 | Event-specific data
+0x78 | 4 | uint | EntryEventParam2 | Event-specific data
+0x7C | 2 | ushort | ParentId | Entity ID or 65535
+0x7E | 2 | --- | --- | Padding
+0x80 | 4 | uint | ExitEventId | Event ID to send when player is outside
+0x84 | 4 | uint | ExitEventParam1 | Event-specific data
+0x88 | 4 | uint | ExitEventParam2 | Event-specific data
+0x8C | 2 | ushort | ChildId | Same as ParentId
 0x8E | 2 |  |  | 
-0x90 | 4 |  |  | 
+0x90 | 4 |  |  | 0 or 1
 0x94 | 4 | uint | Flags | 
 
 Runtime class
