@@ -22,7 +22,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 
 | ID | Type | Description
 :- | :- | :-
-0 |  | Affects jumps?
+0 | None | No event
 5 | SetActive | Activates or deactivates the target
 7 | Damage | Unk8
 9 |  | Unk7
