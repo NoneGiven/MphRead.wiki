@@ -22,7 +22,7 @@ File struct
 0x80 | 4 | uint | ExitEventId | Event ID to send when player is outside
 0x84 | 4 | uint | ExitEventParam1 | Event-specific data
 0x88 | 4 | uint | ExitEventParam2 | Event-specific data
-0x8C | 2 | ushort | ChildId | Same as ParentId
+0x8C | 2 | ushort | ChildId | Same as `ParentId`
 0x8E | 2 |  |  | 
 0x90 | 4 |  |  | 0 or 1
 0x94 | 4 | uint | Flags | 
@@ -39,24 +39,22 @@ Runtime class
 0x30 | 12 | vec3 | Up | Unit up vector
 0x3C | 1 | byte | Active | Boolean
 0x3D | 1 |  |  | 
-0x3E | 1 |  |  | 
-0x3F | 1 |  |  | 
-0x40 | 4 |  |  | 
-0x44 | 4 |  |  | 
-0x48 | 4 | uint | Type | Effect type
-0x4C | 4 |  |  | 
-0x50 | 4 |  |  | 
-0x54 | 4 |  |  | 
-0x58 | 4 |  |  | 
-0x5C | 4 |  |  | 
+0x3E | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
+0x3F | 4 | byte[4] | ??? | Indexed by player slot
+0x43 | 4 | byte[4] | ??? | Indexed by player slot
+0x47 | 1 | --- | --- | Padding
+0x48 | 4 | uint | EntryEventId | Event ID to send when player is inside
+0x4C | 4 | uint | EntryEventParam1 | Event-specific data
+0x50 | 4 | uint | EntryEventParam2 | Event-specific data
+0x54 | 4 | uint | ExitEventId | Event ID to send when player is outside
+0x58 | 4 | uint | ExitEventParam1 | Event-specific data
+0x5C | 4 | uint | ExitEventParam2 | Event-specific data
 0x60 | 4 | uint | Flags | Same as file struct
 0x64 | 2 |  |  | 
 0x66 | 2 |  |  | 
-0x68 | 2 |  |  | 
-0x6A | 2 |  |  | 
-0x6C | 4 |  |  | 
-0x70 | 4 |  |  | 
-0x74 | 4 |  |  | 
+0x68 | 8 | ushort[4] | ??? | Indexed by player slot
+0x70 | 4 | uint | Parent | Pointer to entity (Initially set to `ParentId`)
+0x74 | 4 | uint | Child | Pointer to entity (Initially set to `ChildId`)
 0x78 | 4 | uint | NodeRef | Pointer to node ref
 0x7C | 64 | Collision volume | Volume | Effective area
 
