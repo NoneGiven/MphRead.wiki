@@ -14,14 +14,14 @@ File struct
 0x6C | 1 |  |  | Boolean
 0x6D | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
 0x6E | 2 |  |  | 0 or 1
-0x70 | 4 | uint | EntryEventType | Event type ID to send when player is inside
-0x74 | 4 | uint | EntryEventParam1 | Event-specific data
-0x78 | 4 | uint | EntryEventParam2 | Event-specific data
+0x70 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
+0x74 | 4 | uint | EntryMessageParam1 | Message-specific data
+0x78 | 4 | uint | EntryMessageParam2 | Message-specific data
 0x7C | 2 | ushort | ParentId | Entity ID or 65535
 0x7E | 2 | --- | --- | Padding
-0x80 | 4 | uint | ExitEventType | Event type ID to send when player is outside
-0x84 | 4 | uint | ExitEventParam1 | Event-specific data
-0x88 | 4 | uint | ExitEventParam2 | Event-specific data
+0x80 | 4 | uint | ExitMessageType | Message type ID to send when player is outside
+0x84 | 4 | uint | ExitMessageParam1 | Message-specific data
+0x88 | 4 | uint | ExitMessageParam2 | Message-specific data
 0x8C | 2 | ushort | ChildId | Same as `ParentId`
 0x8E | 2 |  |  | 
 0x90 | 4 |  |  | 0 or 1
@@ -43,12 +43,12 @@ Runtime class
 0x3F | 4 | byte[4] | ??? | Indexed by player slot
 0x43 | 4 | byte[4] | ??? | Indexed by player slot
 0x47 | 1 | --- | --- | Padding
-0x48 | 4 | uint | EntryEventType | Event type ID to send when player is inside
-0x4C | 4 | uint | EntryEventParam1 | Event-specific data
-0x50 | 4 | uint | EntryEventParam2 | Event-specific data
-0x54 | 4 | uint | ExitEventType | Event type ID to send when player is outside
-0x58 | 4 | uint | ExitEventParam1 | Event-specific data
-0x5C | 4 | uint | ExitEventParam2 | Event-specific data
+0x48 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
+0x4C | 4 | uint | EntryMessageParam1 | Message-specific data
+0x50 | 4 | uint | EntryMessageParam2 | Message-specific data
+0x54 | 4 | uint | ExitMessageType | Message type ID to send when player is outside
+0x58 | 4 | uint | ExitMessageParam1 | Message-specific data
+0x5C | 4 | uint | ExitMessageParam2 | Message-specific data
 0x60 | 4 | uint | Flags | Same as file struct
 0x64 | 2 |  |  | 
 0x66 | 2 |  |  | 
@@ -95,13 +95,13 @@ Runtime class
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
 
-### Entry Event Types
+### Entry Message Types
 
 * 0?
 * 5, 7, 15, 18, 21, 23, 25, 35, 44, 46, 56, 57, 58
 * 22?
 
-### Entry Type 0 - Nonea
+### Entry Type 0 - None
 <img src="https://user-images.githubusercontent.com/2163967/90986112-82a0af80-e54e-11ea-96de-57332989d153.png" height="400" alt="00-01"> <img src="https://user-images.githubusercontent.com/2163967/90986113-83394600-e54e-11ea-9168-e63becd803b1.png" height="400" alt="00-02">
 
 ### Entry Type 5 - SetActive
