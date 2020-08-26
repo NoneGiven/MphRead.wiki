@@ -14,12 +14,12 @@ File struct
 0x6C | 1 |  |  | Boolean
 0x6D | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
 0x6E | 2 |  |  | 0 or 1
-0x70 | 4 | uint | EntryEventId | Event ID to send when player is inside
+0x70 | 4 | uint | EntryEventType | Event type ID to send when player is inside
 0x74 | 4 | uint | EntryEventParam1 | Event-specific data
 0x78 | 4 | uint | EntryEventParam2 | Event-specific data
 0x7C | 2 | ushort | ParentId | Entity ID or 65535
 0x7E | 2 | --- | --- | Padding
-0x80 | 4 | uint | ExitEventId | Event ID to send when player is outside
+0x80 | 4 | uint | ExitEventType | Event type ID to send when player is outside
 0x84 | 4 | uint | ExitEventParam1 | Event-specific data
 0x88 | 4 | uint | ExitEventParam2 | Event-specific data
 0x8C | 2 | ushort | ChildId | Same as `ParentId`
@@ -43,10 +43,10 @@ Runtime class
 0x3F | 4 | byte[4] | ??? | Indexed by player slot
 0x43 | 4 | byte[4] | ??? | Indexed by player slot
 0x47 | 1 | --- | --- | Padding
-0x48 | 4 | uint | EntryEventId | Event ID to send when player is inside
+0x48 | 4 | uint | EntryEventType | Event type ID to send when player is inside
 0x4C | 4 | uint | EntryEventParam1 | Event-specific data
 0x50 | 4 | uint | EntryEventParam2 | Event-specific data
-0x54 | 4 | uint | ExitEventId | Event ID to send when player is outside
+0x54 | 4 | uint | ExitEventType | Event type ID to send when player is outside
 0x58 | 4 | uint | ExitEventParam1 | Event-specific data
 0x5C | 4 | uint | ExitEventParam2 | Event-specific data
 0x60 | 4 | uint | Flags | Same as file struct
