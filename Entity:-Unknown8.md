@@ -97,7 +97,7 @@ Runtime class
 
 ### Entry Message Types
 
-* 0?
+* 0
 * 5, 7, 15, 18, 21, 23, 25, 35, 44, 46, 56, 57, 58
 * 22?
 
