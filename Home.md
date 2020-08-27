@@ -1,2 +1,1 @@
-* [[List of room metadata|Rooms]]
-* [[List of model metadata|Models]]
+Just look at the sidebar for links.
