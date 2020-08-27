@@ -28,8 +28,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 9 |  | Unk7
 12 |  | 
 15 | Gravity | Unk8
-16 |  | 
-17 |  | 
+16 |  | Unlock door?
+17 |  | Lock door?
 18 | [Activate](#Activate) | Activates the target
 21 | Death | Unk8
 22 |  | 
@@ -40,8 +40,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 28 |  | 
 31 |  | 
 32 |  | 
-33 |  | 
-34 |  | 
+33 |  | Unlock all ("non-ID") doors?
+34 |  | Lock all ("non-ID") doors?
 35 |  | Unk8, morph constraint?
 36 |  | 
 42 |  | 
