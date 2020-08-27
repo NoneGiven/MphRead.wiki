@@ -11,7 +11,7 @@ File struct
 0x68 | 2 |  |  | 
 0x6A | 1 | byte | Active | Boolean
 0x6B | 1 |  |  | Boolean
-0x6C | 1 |  |  | Boolean
+0x6C | 1 | byte | AllowOverlap | Boolean; whether to trigger if player is in more than one
 0x6D | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
 0x6E | 2 |  |  | 0 or 1
 0x70 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
@@ -38,9 +38,9 @@ Runtime class
 0x24 | 12 | vec3 | Right | Unit right vector
 0x30 | 12 | vec3 | Up | Unit up vector
 0x3C | 1 | byte | Active | Boolean
-0x3D | 1 |  |  | 
+0x3D | 1 | byte | AllowOverlap | Boolean; whether to trigger if player is in more than one
 0x3E | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
-0x3F | 4 | byte[4] | ??? | Indexed by player slot
+0x3F | 4 | byte[4] | TriggeredBy | Which players have triggered this, indexed by player slot
 0x43 | 4 | byte[4] | ??? | Indexed by player slot
 0x47 | 1 | --- | --- | Padding
 0x48 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
