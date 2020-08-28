@@ -99,14 +99,14 @@ Judicator | 5 | 25 | 119
 Magmaul | 10 | 20 | 59
 Shock Coil | 10 | - | 59
 
-Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
-
 | Pickup | Value |
 :- | :-
 Small UA | 
 Big UA | 100
 Small missile | 
 Big missile | 
+
+Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
 
 Note: When acquiring Prime Hunter status while not playing as Weavel, the displayed ammo value for the Battlehammer will continue to use a scale of 4, but the ammo cost will be 5. This makes it appear as though shots sometimes consume 1 ammo and sometimes consume 2.
 
