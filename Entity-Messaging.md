@@ -24,7 +24,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 :- | :- | :-
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
-6 |  | Active/cooldown-related for spawner?
+6 |  | Active/cooldown-related for enemy spawner
 7 | Damage | Unk8
 9 |  | Unk7
 12 |  | 
