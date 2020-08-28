@@ -88,16 +88,16 @@ In single-player mode, UA and missile ammo values have a scale of 10; that is, t
 
 In multiplayer mode, ammo values have varying scales. The maximum missile value and UA values are 599 (59 missiles, varying UA).
 
-| Weapon | Uncharged Scale | Charged Scale | Effective Max Ammo | 
-:- | :- | :- | :-
-Volt Driver | 5 | 25 | 119
-Missile | 10 | 15 | 59
-Battlehammer | 4 | - | 149
-Battlehammer<br>(Affinity) | 5 | - | 119
-Imperialist | 20 | - | 29
-Judicator | 5 | 25 | 119
-Magmaul | 10 | 20 | 59
-Shock Coil | 10 | - | 59
+| Weapon | Uncharged Scale | Charged Scale | Effective Max Ammo | Effective Charge Cost |
+:- | :- | :- | :- | :-
+Volt Driver | 5 | 25 | 119 | 5
+Missile | 10 | 15 | 59 | 1.5
+Battlehammer | 4 | - | 149 | -
+Battlehammer<br>(Affinity) | 5 | - | 119 | -
+Imperialist | 20 | - | 29 | -
+Judicator | 5 | 25 | 119 | 5
+Magmaul | 10 | 20 | 59 | 2
+Shock Coil | 10 | - | 59 | -
 
 | Pickup | Value |
 :- | :-
@@ -108,7 +108,7 @@ Big missile |
 
 Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
 
-Note: When acquiring Prime Hunter status while not playing as Weavel, the displayed ammo value for the Battlehammer will continue to use a scale of 4, but the ammo cost will be 5. This makes it appear as though shots sometimes consume 1 ammo and sometimes consume 2.
+Note: When acquiring Prime Hunter status while not playing as Weavel, the displayed ammo value for the Battlehammer will continue to use a scale of 4, but the ammo cost will be 5. This makes it appear as though shots sometimes consume 1 ammo and sometimes consume 2. A similar effect occurs with charged missiles since the charge cost is not a multiple of the ammo scale.
 
 In single-player, the Omega Cannon has unlimited ammo. In multiplayer, it is always unequipped/removed after being fired once.
 
