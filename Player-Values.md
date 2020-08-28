@@ -86,9 +86,9 @@ If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to e
 
 In single-player mode, UA and missile ammo values have a scale of 10; that is, the actual missile ammo values at `0x14E` and `0x152` and the actual UA values at `0x14C` and `0x150` are 10 times the displayed amount. Uncharged shots consume 10 ammo (displayed as 1) and charged shots consume 30 (displayed as 3). The maximum missile value is 950 (95 missiles) and maximum UA value is 4000 (400 UA) with all expansions.
 
-In multiplayer mode, ammo values have varying scales. The maximum missile value and UA values are 599 (59 missiles, varying UA). UA pickups have a value of 100.
+In multiplayer mode, ammo values have varying scales. The maximum missile value and UA values are 599 (59 missiles, varying UA).
 
-| Weapon | Uncharged Scale | Charged Scale | Max Ammo | 
+| Weapon | Uncharged Scale | Charged Scale | Effective Max Ammo | 
 :- | :- | :- | :-
 Volt Driver | 5 | 25 | 119
 Missile | 10 | 15 | 59
@@ -100,6 +100,13 @@ Magmaul | 10 | 20 | 59
 Shock Coil | 10 | - | 59
 
 Displayed ammo values are the integer result of dividing the ammo value by the ammo scale.
+
+| Pickup | Value |
+:- | :-
+Small UA | 
+Big UA | 100
+Small missile | 
+Big missile | 
 
 Note: When acquiring Prime Hunter status while not playing as Weavel, the displayed ammo value for the Battlehammer will continue to use a scale of 4, but the ammo cost will be 5. This makes it appear as though shots sometimes consume 1 ammo and sometimes consume 2.
 
