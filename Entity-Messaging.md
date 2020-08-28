@@ -32,6 +32,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 16 |  | Unlock door?
 17 |  | Lock door?
 18 | [Activate](#Activate) | Activates the target
+19 |  | 
 21 | Death | Unk8
 22 |  | 
 23 | Ship hatch | Unk8
