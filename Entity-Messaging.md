@@ -47,11 +47,13 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 34 |  | Lock all ("non-ID") doors?
 35 |  | Unk8, morph constraint?
 36 |  | 
+41 |  | 
 42 |  | 
 43 |  | 
 44 |  |
 45 |  |  
 46 |  | Unk8, only in Drip Moat
+50 |  |  
 52 |  | 
 53 |  | 
 54 |  | 
