@@ -318,7 +318,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 8 | 0x100 |  | 
 9 | 0x200 |  | 
 10 | 0x400 |  | Set while in alt form?
-11 | 0x800 |  | 
+11 | 0x800 | LOD 1 | Set when player is drawn in lower level of detail
 12 | 0x1000 |  | Set while biped form is hidden?
 13 | 0x2000 |  | 
 14 | 0x4000 |  | 
