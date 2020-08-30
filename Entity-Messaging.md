@@ -29,8 +29,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 9 |  | Unk7
 12 |  | 
 15 | Gravity | Unk8
-16 |  | Unlock door?
-17 |  | Lock door?
+16 |  | Unlock door/force field?
+17 |  | Lock door/force field?
 18 | [Activate](#Activate) | Activates the target
 19 |  | 
 21 | Death | Unk8
