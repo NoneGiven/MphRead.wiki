@@ -319,7 +319,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 9 | 0x200 |  | 
 10 | 0x400 |  | Set while in alt form?
 11 | 0x800 | LOD 1 | Set when player is drawn in lower level of detail
-12 | 0x1000 |  | Cleared before drawing, set if alt form has been drawn
+12 | 0x1000 |  | Cleared if player is drawn first-person, set if in third-person
 13 | 0x2000 |  | 
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
