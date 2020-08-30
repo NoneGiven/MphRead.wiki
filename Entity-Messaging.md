@@ -33,6 +33,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 17 |  | Lock door/force field?
 18 | [Activate](#Activate) | Activates the target
 19 |  | 
+20 |  | 
 21 | Death | Unk8
 22 |  | 
 23 | Ship hatch | Unk8
@@ -41,6 +42,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 27 |  | 
 28 |  | 
 29 |  | Spawn item here? (moves spawner/item)
+30 |  | 
 31 |  | 
 32 |  | 
 33 |  | Unlock all ("non-ID") doors?
