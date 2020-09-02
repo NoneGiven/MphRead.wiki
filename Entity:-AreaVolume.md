@@ -1,6 +1,6 @@
 Entity type: 8
 
-File struct
+### File struct
 
 - Size: 0x98 (152)
 
@@ -27,7 +27,7 @@ File struct
 0x90 | 4 |  |  | 0 or 1
 0x94 | 4 | uint | Flags | 
 
-Runtime class
+### Runtime class
 
 - Size: 0xBC (188)
 
