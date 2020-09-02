@@ -61,7 +61,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 54 |  | 
 55 |  | 
 56 |  | Unk8, only in Alimbic Cannon Control Room
-57 |  | Unk8, event trigger?
+57 | Checkpoint | Sets self as location for player to respawn in 1P
 58 | Escape trigger | Unk8, only in boss teleporter rooms
 59 |  | 
 60 |  | 
