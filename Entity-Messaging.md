@@ -20,7 +20,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 
 ## Message types
 
-| ID | Type | Description
+| ID | Type | Notes
 :- | :- | :-
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
