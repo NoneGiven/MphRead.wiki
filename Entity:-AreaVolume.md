@@ -152,7 +152,7 @@ Entity type: 8
 
 <img src="https://user-images.githubusercontent.com/2163967/90986152-9a783380-e54e-11ea-9b1c-67ed4428ca80.png" height="400" alt="56-01">
 
-### Entry Type 57
+### Entry Type 57 - Checkpoint
 
 <img src="https://user-images.githubusercontent.com/2163967/90986153-9b10ca00-e54e-11ea-9594-4524a0e3d1d0.png" height="400" alt="57-01"> <img src="https://user-images.githubusercontent.com/2163967/90986154-9ba96080-e54e-11ea-81a4-0b9e55bb52ac.png" height="400" alt="57-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986159-9ea45100-e54e-11ea-936e-254a97e26ca4.png" height="400" alt="57-03">
