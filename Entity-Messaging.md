@@ -65,7 +65,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 58 | Escape trigger | Unk8, only in boss teleporter rooms
 59 |  | 
 60 |  | 
-61 |  | 
+61 |  | Also starts escape sequence? (param1 = frames instead of seconds)
 
 ## None
 
