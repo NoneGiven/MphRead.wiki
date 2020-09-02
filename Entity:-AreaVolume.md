@@ -1,4 +1,4 @@
-## Area Volume (8)
+Entity type: 8
 
 File struct
 
