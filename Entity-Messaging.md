@@ -71,6 +71,11 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 
 Type: 0
 
+| | Type | Description
+:- | :- | :-
+Param1 | N/A | Unused
+Param2 | N/A | Unused
+
 If an entity has this message ID in its metadata, it will often skip sending a message altogether. If a message with ID 0 is sent, no receiving entity will actually do anything with it. `Param1` and `Param2` are unused.
 
 ## SetActive
