@@ -23,7 +23,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 :- | :- | :-
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
-6 |  | Died? (active/cooldown-related for spawner, unlinks beam, etc.)
+6 | [Destroyed](#Destroyed) | Active/cooldown-related for spawners, unlinks beam, etc.
 7 | Damage | Unk8
 9 |  | Unk7
 12 |  | 
@@ -87,6 +87,17 @@ Param1 | bool | Target should activate if `true`, deactivate if `false`
 Param2 |  | 
 
 Instructs the target entity to change its active state.
+
+## Destroyed
+
+Type: 6
+
+| | Type | Description
+:- | :- | :-
+Param1 |  | Unused?
+Param2 |  | Unused?
+
+Generated when an entity is destroyed/despawned, often by returning 0 from its process function.
 
 ## Activate
 
