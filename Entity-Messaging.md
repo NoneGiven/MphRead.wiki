@@ -37,9 +37,9 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 22 |  | 
 23 | Ship hatch | Unk8
 25 |  | Unk8, only in test level
-26 |  | 
-27 |  | 
-28 |  | 
+26 |  | UI message-related?
+27 |  | UI message-related?
+28 |  | UI message-related?
 29 |  | Spawn item here? (moves spawner/item)
 30 |  | 
 31 |  | 
