@@ -42,7 +42,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 28 |  | UI message-related?
 29 |  | Spawn item here? (moves spawner/item)
 30 |  | 
-31 |  | 
+31 |  | Sent to objects/platforms when player collides, param 2 = standing on
 32 |  | 
 33 |  | Unlock all ("non-ID") doors?
 34 |  | Lock all ("non-ID") doors?
