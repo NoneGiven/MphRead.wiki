@@ -81,10 +81,20 @@ This message type is used in entity metadata to indicate that no message should 
 
 Type: 5
 
-`Param1` is a boolean indicating whether the target should be deactivated (false) or activated (true). `Param2` is unused?
+| | Type | Description
+:- | :- | :-
+Param1 | bool | Target should activate if `true`, deactivate if `false`
+Param2 |  | 
+
+Instructs the target entity to change its active state.
 
 ## Activate
 
 Type: 18
 
-The target entity should be activated. `Param1` and `Param2` are unused?
+| | Type | Description
+:- | :- | :-
+Param1 |  | Unused?
+Param2 |  | Unused?
+
+Instructs the target entity to activate.
