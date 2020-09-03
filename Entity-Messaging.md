@@ -1,5 +1,4 @@
-Messages (or events) are passed between entities. Messages can either be dispatched on the frame they are created, or queued to be dispatched a certain number of frames later. The message queue has a capacity of 40 elements. When a message is dispatched, it is processed by the target entity's `handle_message` function.
-
+Messages (or events) are passed between entities. Messages can either be dispatched on the frame they are created, or queued to be dispatched a certain number of frames later. The message queue has a capacity of 40 elements. When a message is dispatched, it is processed by the target entity's `handle_message` function. Some functions also iterate the queue to search for messages of certain types.
 ## Message struct
 
 * Size: 0x24 (36)
@@ -73,10 +72,10 @@ Type: 0
 
 | | Type | Description
 :- | :- | :-
-Param1 | N/A | Unused
-Param2 | N/A | Unused
+Param1 | --- | Unused
+Param2 | --- | Unused
 
-If an entity has this message ID in its metadata, it will often skip sending a message altogether. If a message with ID 0 is sent, no receiving entity will actually do anything with it. `Param1` and `Param2` are unused.
+This message type is used in entity metadata to indicate that no message should be created. There are no entities which attempt to handle `None` messages.
 
 ## SetActive
 
