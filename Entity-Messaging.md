@@ -51,10 +51,10 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 41 |  | 
 42 |  | 
 43 |  | 
-44 |  |
-45 |  |  
+44 |  | Sent to ship on entry
+45 |  | Sent to ship on exit
 46 |  | Unk8, only in Drip Moat
-50 |  |  
+50 |  | 
 52 |  | 
 53 |  | 
 54 |  | 
