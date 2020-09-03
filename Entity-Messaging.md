@@ -51,8 +51,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 41 |  | 
 42 |  | 
 43 |  | 
-44 |  | Sent to ship on entry, sets bit 3 of `anim_flags`
-45 |  | Sent to ship on exit, clears bit 3 of `anim_flags`
+44 |  | Sent to ship/platforms to start animation/movement?
+45 |  | Sent to ship/platforms to stop animation/movement?
 46 |  | Unk8, only in Drip Moat
 50 |  | 
 52 |  | 
