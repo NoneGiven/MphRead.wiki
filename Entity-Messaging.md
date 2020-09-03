@@ -94,7 +94,7 @@ Type: 6
 
 | | Type | Description
 :- | :- | :-
-Param1 |  | Unused?
+Param1 |  | 
 Param2 |  | Unused?
 
 Generated when an entity is destroyed/despawned, often by returning 0 from its process function.
