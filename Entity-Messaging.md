@@ -32,7 +32,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 17 |  | Lock door/force field?
 18 | [Activate](#Activate) | Activates the target
 19 |  | Sets battle timers to zero?
-20 |  | Sent to beam owner when beam splash damages something
+20 | Impact | Sent when a beam or bomb hits something or detonates
 21 | Death | Unk8
 22 |  | 
 23 | Ship hatch | Unk8
