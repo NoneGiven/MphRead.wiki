@@ -97,4 +97,4 @@ Type: 18
 Param1 |  | Unused?
 Param2 |  | Unused?
 
-Instructs the target entity to activate.
+Instructs the target entity to activate. Entities will do the same thing when receiving this message as when receiving a `SetActive` message with `Param1` set to `true`.
