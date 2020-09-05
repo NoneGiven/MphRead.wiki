@@ -57,7 +57,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 33 |  | Unlock all ("non-ID") doors?
 34 |  | Lock all ("non-ID") doors?
 35 |  | Unk8, morph constraint?
-36 |  | 
+36 |  | Updates Gorea's phase 2 spawn location?
 41 |  | 
 42 |  | 
 43 |  | 
