@@ -59,8 +59,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 35 |  | Unk8, morph constraint?
 36 |  | Updates Gorea's phase 2 spawn location?
 41 |  | 
-42 |  | 
-43 |  | 
+42 |  | "Global" handling
+43 |  | "Global" handling
 44 |  | Sent to ship/platforms to start animation/movement?
 45 |  | Sent to ship/platforms to stop animation/movement?
 46 |  | Unk8, only in Drip Moat
