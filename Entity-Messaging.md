@@ -17,9 +17,19 @@ Messages (or events) are passed between entities. Messages can either be dispatc
 
 Messages creation involves passing a smaller struct containing only the `Sender`, `Target`, `Param1`, and `Param2` fields.
 
+## Trigger volume types
+
+| ID | Description |
+:- | :-
+0 | Triggered by player or beam collision
+1 | Triggered by a threshold of event type 9s
+2 | Can't be triggered; passes received events to parent/child
+3 | Triggers automatically (after delay, if any)
+4 | 
+
 ## Message types
 
-| ID | Type | Notes
+| ID | Type | Notes |
 :- | :- | :-
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
