@@ -73,8 +73,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 57 | Checkpoint | Sets self as location for player to respawn in 1P
 58 | Escape trigger | Unk8, only in boss teleporter rooms
 59 |  | 
-60 |  | 
-61 |  | Also starts escape sequence? (param1 = frames instead of seconds)
+60 |  | Unk7, only in Gorea_Land
+61 | Escape cancel | Only used in Fuel Stack
 
 ## None
 
