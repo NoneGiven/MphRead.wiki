@@ -9,8 +9,8 @@ Messages (or events) are passed between entities. Messages can either be dispatc
 0x04 | 4 |  |  | Unused?
 0x08 | 4 | uint | Sender | Pointer to sending entity
 0x0C | 4 | uint | Target | Pointer to target entity
-0x10 | 4 | uint | Param1 | Event-specific data
-0x14 | 4 | uint | Param2 | Event-specific data
+0x10 | 4 | uint | Param1 | Message-specific data
+0x14 | 4 | uint | Param2 | Message-specific data
 0x18 | 4 | uint | DispatchFrame | Frame to dispatch on
 0x1C | 4 | uint | CreatedFrame | Frame created on
 0x20 | 4 |  |  | Unused?
@@ -22,8 +22,8 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 | ID | Description |
 :- | :-
 0 | Triggered by player or beam collision
-1 | Triggered by a threshold of event type 9s
-2 | Can't be triggered; passes received events to parent/child
+1 | Triggered by a threshold of message type 9s
+2 | Can't be triggered; passes received messages to parent/child
 3 | Triggers automatically (after delay, if any)
 4 | 
 
