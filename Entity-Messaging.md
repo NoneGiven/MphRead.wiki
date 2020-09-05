@@ -66,7 +66,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 46 |  | Unk8, only in Drip Moat
 50 |  | 
 52 |  | 
-53 |  | 
+53 |  | Update/reset for the Drip Moat platform?
 54 |  | 
 55 |  | 
 56 |  | Unk8, only in Alimbic Cannon Control Room
