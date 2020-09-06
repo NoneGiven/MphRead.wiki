@@ -315,8 +315,8 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 5 | 0x20 | Halfturret turret | Set while turret is active
 6 | 0x40 |  | 
 7 | 0x80 |  | Gravity-related?
-8 | 0x100 |  | 
-9 | 0x200 |  | 
+8 | 0x100 |  | Set by message type 35
+9 | 0x200 |  | Set or cleared by message type 46
 10 | 0x400 |  | Set while in alt form?
 11 | 0x800 | LOD 1 | Set when player is drawn in lower level of detail
 12 | 0x1000 |  | Cleared if player is drawn first-person, set if in third-person
