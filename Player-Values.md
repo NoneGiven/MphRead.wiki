@@ -268,7 +268,7 @@ The Imperialist does half damage when not scoped.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 |  | 
+0 | 0x1 |  | Gravity-related?
 1 | 0x2 |  | 
 2 | 0x4 |  | 
 3 | 0x8 |  | 
@@ -314,7 +314,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 4 | 0x10 |  | 
 5 | 0x20 | Halfturret turret | Set while turret is active
 6 | 0x40 |  | 
-7 | 0x80 |  | 
+7 | 0x80 |  | Gravity-related?
 8 | 0x100 |  | 
 9 | 0x200 |  | 
 10 | 0x400 |  | Set while in alt form?
