@@ -14,8 +14,10 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x34 | 0x020DB068 | 4 | fx32 | X speed
 0x38 | 0x020DB06C | 4 | fx32 | Y speed
 0x3C | 0x020DB070 | 4 | fx32 | Z speed
+0x98 | 0x020DB0CC | 4 |  | Gravity-related?
 0xDA | 0x020DB10E | 2 | ushort | Health
 0xDC | 0x020DB110 | 2 | ushort | Health max
+0xF8 | 0x020DB12C | 2 |  | Gravity-related?
 0x148 | 0x020DB17C | 1 | byte | Boost Ball charge level
 0x14A | 0x020DB17E | 1 | byte | Boost Ball cooldown timer
 0x14C | 0x020DB180 | 2 | ushort | UA
