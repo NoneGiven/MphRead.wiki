@@ -34,18 +34,18 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
 6 | [Destroyed](#Destroyed) | Active/cooldown-related for spawners, unlinks beam, etc.
-7 | Damage | Unk8
+7 | Damage | 
 9 |  | Sent to trigger volumes of subtype 1, decrements their counter to activation
 12 |  | 
-15 | Gravity | Unk8
+15 | Gravity | 
 16 |  | Unlock door/force field?
 17 |  | Lock door/force field?
 18 | [Activate](#Activate) | Activates the target
 19 |  | Sets battle timers to zero?
 20 | Impact | Sent when a beam or bomb hits something or detonates
-21 | Death | Unk8
+21 | Death | 
 22 |  | 
-23 | Ship hatch | Unk8
+23 | Ship hatch | Save point
 25 |  | Unk8, only in test level
 26 |  | UI message-related?
 27 |  | UI message-related?
