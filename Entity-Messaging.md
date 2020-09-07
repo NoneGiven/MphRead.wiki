@@ -47,9 +47,9 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 22 |  | 
 23 | Ship hatch | Save point
 25 |  | Unk8, only in test level
-26 | Message prompt | Show game message with OK or YES/NO prompt
-27 | Warning overlay | Show game message overlay with orange palette
-28 | Message overlay | Show game message overlay with normal palette
+26 | [ShowPrompt](#ShowPrompt) | Show game message with OK or YES/NO prompt
+27 | [ShowWarning](#ShowWarning) | Show game message overlay with orange palette
+28 | [ShowOverlay](#ShowOverlay) | Show game message overlay with normal palette
 29 |  | Spawn item here? (moves spawner/item)
 30 |  | 
 31 |  | Sent to objects/platforms when player collides, param 2 = standing on
@@ -119,3 +119,36 @@ Param1 |  | Unused?
 Param2 |  | Unused?
 
 Instructs the target entity to activate. Entities should do the same thing when receiving this message as when receiving a `SetActive` message with `Param1` set to `true`.
+
+## ShowPrompt
+
+Type: 26
+
+| | Type | Description
+:- | :- | :-
+Param1 | uint | Game message ID
+Param2 | bool | Shows a "yes/no" prompt if `true`, "ok" prompt if `false`
+
+Shows a dialog prompt with the specified game message ID. The prefix character of the game message is used to determine the message's appearance and sound effects.
+
+## ShowWarning
+
+Type: 27
+
+| | Type | Description
+:- | :- | :-
+Param1 | uint | Game message ID
+Param2 | uint | Duration in frames
+
+Shows a dialog overlay with the specified game message ID using the warning color palette. The prefix character of the game message is ignored. If `Param2` is 0, it is set to a default value of 15.
+
+## ShowOverlay
+
+Type: 28
+
+| | Type | Description
+:- | :- | :-
+Param1 | uint | Game message ID
+Param2 | uint | Duration in frames
+
+Shows a dialog overlay with the specified game message ID using the normal color palette. The prefix character of the game message is ignored.
