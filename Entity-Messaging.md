@@ -47,9 +47,9 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 22 |  | 
 23 | Ship hatch | Save point
 25 |  | Unk8, only in test level
-26 |  | Show game message using prefix
-27 |  | Show game message without using prefix
-28 |  | Show game message without using prefix, alternate palette
+26 | Message prompt | Show game message with OK or YES/NO prompt
+27 | Warning overlay | Show game message overlay with orange palette
+28 | Message overlay | Show game message overlay with normal palette
 29 |  | Spawn item here? (moves spawner/item)
 30 |  | 
 31 |  | Sent to objects/platforms when player collides, param 2 = standing on
