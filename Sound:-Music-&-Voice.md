@@ -2,66 +2,66 @@
 
 | ID | Name | Description
 :- | :- | :-
-00 | SEQ_BRINSTAR | Bubbling ambience
-01 | SEQ_MP1 | 
-02 | SEQ_MP2 | 
-03 | SEQ_PARASITE | 
-04 | SEQ_SHIP | 
-05 | SEQ_YELLOW | 
-06 | SEQ_RESULTS | 
-07 | SEQ_TIMEOUT | 
-08 | SEQ_WIN | 
-09 | SEQ_GARLIC | 
-10 | SEQ_MP2_X | 
-11 | SEQ_PARASITE_X | 
-12 | SEQ_RED | 
-13 | SEQ_BLUE | 
-14 | SEQ_AMBIENT_1 | 
-15 | SEQ_TELEPORT | 
-16 | SEQ_DRONE | 
-17 | SEQ_MENU1 | 
-18 | SEQ_GREY | 
-19 | SEQ_SAFFRON | 
-20 | SEQ_GUMBO | 
-21 | SEQ_INTRO_SYLUX | 
-22 | SEQ_INTRO_TRACE | 
-23 | SEQ_INTRO_NOXUS | 
-24 | SEQ_INTRO_WEAVEL | 
-25 | SEQ_INTRO_KANDEN | 
-26 | SEQ_INTRO_SPIRE | 
-27 | SEQ_FLY_IN_2 | 
-28 | SEQ_FLY_IN_1 | 
-29 | SEQ_FLY_IN_3 | 
-30 | SEQ_FLY_IN_4 | 
-31 | SEQ_SHIP_LAND1 | 
-32 | SEQ_SHIP_LAND2 | 
-33 | SEQ_SHIP_LAND3 | 
-34 | SEQ_SHIP_LAND4 | 
-35 | SEQ_GET_WEAPON | 
-36 | SEQ_GET_OCTOLITH | 
-37 | SEQ_NEW_GAME | 
-38 | SEQ_BEAT_HUNTER1 | 
-39 | SEQ_INTRO_GUARDIAN | 
-40 | SEQ_GUARDIAN | 
-41 | SEQ_BEAT_CYLBOSS1 | 
-42 | SEQ_GREEN | 
-43 | SEQ_CHUTNEY | 
-44 | SEQ_DILL | 
-45 | SEQ_GOREA_1 | 
-46 | SEQ_ENEMY_1 | 
-47 | SEQ_GOREA_2 | 
-48 | SEQ_PEPPER | 
-49 | SEQ_SINGLE_CART_MENU | 
-50 | SEQ_SINGLE_CART_INGAME | 
-51 | SEQ_SINGLE_CART_TIMEOUT | 
-52 | SEQ_OREGANO | 
-53 | SEQ_ENEMY_2 | 
-54 | SEQ_WHITE | 
-55 | SEQ_ENERGY_TIMER | 
-56 | SEQ_BLACK | 
-57 | SEQ_INDIGO | 
-58 | SEQ_CREDITS | 
-59 | SEQ_FLY_IN_GOREA | 
+00 | SEQ_BRINSTAR | Bubbling ambiance
+01 | SEQ_MP1 | Multiplayer theme 1
+02 | SEQ_MP2 | Multiplayer theme 2
+03 | SEQ_PARASITE | Magma/Ice Spawn battle
+04 | SEQ_SHIP | Ship in space
+05 | SEQ_YELLOW | Celestial Archives
+06 | SEQ_RESULTS | Mission results
+07 | SEQ_TIMEOUT | Match over sound
+08 | SEQ_WIN | Empty?
+09 | SEQ_GARLIC | Boss battle 1
+10 | SEQ_MP2_X | Multiplayer theme 2 X
+11 | SEQ_PARASITE_X | Magma/Ice Spawn battle X
+12 | SEQ_RED | Alinos
+13 | SEQ_BLUE | Arcterra
+14 | SEQ_AMBIENT_1 | Stronghold Void
+15 | SEQ_TELEPORT | After boss
+16 | SEQ_DRONE | Studio titles music
+17 | SEQ_MENU1 | Unused menu theme
+18 | SEQ_GREY | Celestial Archives intro
+19 | SEQ_SAFFRON | Boss battle 2
+20 | SEQ_GUMBO | Sylux battle
+21 | SEQ_INTRO_SYLUX | Unused Sylux intro
+22 | SEQ_INTRO_TRACE | Unused Trace intro
+23 | SEQ_INTRO_NOXUS | Unused Noxus intro
+24 | SEQ_INTRO_WEAVEL | Unused Weavel intro
+25 | SEQ_INTRO_KANDEN | Kanden intro
+26 | SEQ_INTRO_SPIRE | Spire intro
+27 | SEQ_FLY_IN_2 | Celestial Archives landing
+28 | SEQ_FLY_IN_1 | Alinos landing
+29 | SEQ_FLY_IN_3 | VDO landing
+30 | SEQ_FLY_IN_4 | Arcterra landing
+31 | SEQ_SHIP_LAND1 | Alinos cockpit
+32 | SEQ_SHIP_LAND2 | Celestial Archives cockpit
+33 | SEQ_SHIP_LAND3 | VDO cockpit
+34 | SEQ_SHIP_LAND4 | Arcterra cockpit
+35 | SEQ_GET_WEAPON | Weapon get jingle
+36 | SEQ_GET_OCTOLITH | Octolith get jingle
+37 | SEQ_NEW_GAME | Intro theme
+38 | SEQ_BEAT_HUNTER1 | Empty?
+39 | SEQ_INTRO_GUARDIAN | Unused Guardian intro
+40 | SEQ_GUARDIAN | Guardian battle
+41 | SEQ_BEAT_CYLBOSS1 | Brief ambience
+42 | SEQ_GREEN | VDO
+43 | SEQ_CHUTNEY | Main menu
+44 | SEQ_DILL | Multiplayer 3
+45 | SEQ_GOREA_1 | Gorea phase 1
+46 | SEQ_ENEMY_1 | Enemy battle 1
+47 | SEQ_GOREA_2 | Gorea phase 2
+48 | SEQ_PEPPER | Multiplayer 4
+49 | SEQ_SINGLE_CART_MENU | Main menu (download play)
+50 | SEQ_SINGLE_CART_INGAME | Multiplayer (download play)
+51 | SEQ_SINGLE_CART_TIMEOUT | Match over sound (download play)
+52 | SEQ_OREGANO | Escape theme
+53 | SEQ_ENEMY_2 | Empty?
+54 | SEQ_WHITE | Arcterra
+55 | SEQ_ENERGY_TIMER | Empty?
+56 | SEQ_BLACK | Oubliette ambience
+57 | SEQ_INDIGO | Space ambience
+58 | SEQ_CREDITS | Credits theme
+59 | SEQ_FLY_IN_GOREA | Oubliette landing
 
 ### STRM
 
