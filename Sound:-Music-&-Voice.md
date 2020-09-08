@@ -1,4 +1,4 @@
-### Music
+### SSEQ
 
 | ID | Name | Description
 :- | :- | :-
@@ -63,7 +63,7 @@
 58 | SEQ_CREDITS | 
 59 | SEQ_FLY_IN_GOREA | 
 
-### Voice
+### STRM
 
 | ID | Name | Description | Transcript |
 :- | :- | :- | :-
