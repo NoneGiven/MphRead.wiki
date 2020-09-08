@@ -1,3 +1,5 @@
+SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
+
 ### SSEQ
 
 | ID | Name | Description
