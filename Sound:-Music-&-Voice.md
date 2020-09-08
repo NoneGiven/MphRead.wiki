@@ -78,4 +78,4 @@
 08 | VOICE_OCTO_RESET | Played when Octolith resets | "Octolith dropped"
 09 | VOICE_MULTI_NODE | Played when controlling multiple Nodes | "Multi-Node bonus"
 10 | VOICE_EVACUATE | Played when escape sequence begins | "Octolith taken"
-11 | BGM_TITLE_MUSIC | Music played on "touch to start" screen | 
+11 | BGM_TITLE_MUSIC | Music played on the title screen before tapping | 
