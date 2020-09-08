@@ -1,3 +1,5 @@
+There are 8 arrays of 17 shorts located at `0x0212092C`.
+
 |  | Samus | Kanden | Trace | Sylux | Noxus | Spire | Weavel | Guardian |
 :- | :- | :- | :- | :- | :- | :- | :- | :-
 00 | DAMAGE1 | KANDEN_DAMAGE | TRACE_DAMAGE | SYLUX_DAMAGE | NOX_DAMAGE1 | SPIRE_DAMAGE | WEAVEL_DAMAGE | GUARDIAN_DAMAGE
