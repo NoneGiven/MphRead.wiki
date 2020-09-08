@@ -1,3 +1,5 @@
+SFX metadata is in `data/sound/SNDTBLS.DAT`.
+
 | ID | Name
 :- | :-
 000 | LID_CLOSE
