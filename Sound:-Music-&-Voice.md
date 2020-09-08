@@ -76,6 +76,6 @@
 06 | VOICE_OCTO_PICKUP | Played when picking up Octolith | "Octolith taken"
 07 | VOICE_OCTO_SCORE | Played when delivering Capture Octolith | "Octolith captured"
 08 | VOICE_OCTO_RESET | Played when Octolith resets | "Octolith dropped"
-09 | VOICE_MULTI_NODE | Played when controlling multiple nodes | "Multi-node bonus"
+09 | VOICE_MULTI_NODE | Played when controlling multiple Nodes | "Multi-Node bonus"
 10 | VOICE_EVACUATE | Played when escape sequence begins | "Octolith taken"
 11 | BGM_TITLE_MUSIC | Music played on "touch to start" screen | 
