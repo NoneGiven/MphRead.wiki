@@ -1,4 +1,4 @@
-SFX metadata is in `data/sound/SNDTBLS.DAT`.
+SFX metadata is contained in `data/sound/SNDTBLS.DAT`.
 
 | ID | Name
 :- | :-
