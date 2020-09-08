@@ -5,17 +5,17 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 | ID | Name | Description
 :- | :- | :-
 00 | SEQ_BRINSTAR | Bubbling ambiance
-01 | SEQ_MP1 | Multiplayer theme 1
-02 | SEQ_MP2 | Multiplayer theme 2
+01 | SEQ_MP1 | Multiplayer Alinos
+02 | SEQ_MP2 | Multiplayer Celestial Archives
 03 | SEQ_PARASITE | Magma/Ice Spawn battle
 04 | SEQ_SHIP | Ship in space
 05 | SEQ_YELLOW | Celestial Archives
 06 | SEQ_RESULTS | Mission results
 07 | SEQ_TIMEOUT | Match over sound
 08 | SEQ_WIN | Empty?
-09 | SEQ_GARLIC | Boss battle 1
-10 | SEQ_MP2_X | Multiplayer theme 2 X
-11 | SEQ_PARASITE_X | Magma/Ice Spawn battle X
+09 | SEQ_GARLIC | Cretaphid boss battle
+10 | SEQ_MP2_X | Multiplayer Celestial Archives (alternate)
+11 | SEQ_PARASITE_X | Magma/Ice Spawn battle (alternate)
 12 | SEQ_RED | Alinos
 13 | SEQ_BLUE | Arcterra
 14 | SEQ_AMBIENT_1 | Stronghold Void
@@ -23,8 +23,8 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 16 | SEQ_DRONE | Studio titles music
 17 | SEQ_MENU1 | Unused menu theme
 18 | SEQ_GREY | Celestial Archives intro
-19 | SEQ_SAFFRON | Boss battle 2
-20 | SEQ_GUMBO | Sylux battle
+19 | SEQ_SAFFRON | Slench boss battle
+20 | SEQ_GUMBO | Hunter battle
 21 | SEQ_INTRO_SYLUX | Unused Sylux intro
 22 | SEQ_INTRO_TRACE | Unused Trace intro
 23 | SEQ_INTRO_NOXUS | Unused Noxus intro
@@ -48,17 +48,17 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 41 | SEQ_BEAT_CYLBOSS1 | Brief ambience
 42 | SEQ_GREEN | VDO
 43 | SEQ_CHUTNEY | Main menu
-44 | SEQ_DILL | Multiplayer 3
+44 | SEQ_DILL | Multiplayer VDO
 45 | SEQ_GOREA_1 | Gorea phase 1
 46 | SEQ_ENEMY_1 | Enemy battle 1
 47 | SEQ_GOREA_2 | Gorea phase 2
-48 | SEQ_PEPPER | Multiplayer 4
+48 | SEQ_PEPPER | Multiplayer Arcterra
 49 | SEQ_SINGLE_CART_MENU | Main menu (download play)
 50 | SEQ_SINGLE_CART_INGAME | Multiplayer (download play)
 51 | SEQ_SINGLE_CART_TIMEOUT | Match over sound (download play)
 52 | SEQ_OREGANO | Escape theme
 53 | SEQ_ENEMY_2 | Empty?
-54 | SEQ_WHITE | Arcterra
+54 | SEQ_WHITE | Arcterra intro
 55 | SEQ_ENERGY_TIMER | Empty?
 56 | SEQ_BLACK | Oubliette ambience
 57 | SEQ_INDIGO | Space ambience
