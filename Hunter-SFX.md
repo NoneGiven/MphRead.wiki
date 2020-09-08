@@ -18,6 +18,8 @@
 15 | MISSILE_CLOSE | N/A | MISSILE_CLOSE | MISSILE_CLOSE | N/A | N/A | MISSILE_CLOSE | MISSILE_CLOSE
 16 | MISSILE_CHARGE1 | MISSILE_CHARGE1A | MISSILE_CHARGE1A | MISSILE_CHARGE1A | MISSILE_CHARGE1A | MISSILE_CHARGE1A | MISSILE_CHARGE1A | MISSILE_CHARGE1A
 
+\* Sound effect to use is determined using this value -- probably alt/biped movement sounds for different terrain types
+
 |  | Samus | Kanden | Trace | Sylux | Noxus | Spire | Weavel | Guardian |
 :- | :- | :- | :- | :- | :- | :- | :- | :-
 00 | 368 | 421 | 449 | 441 | 406 | 436 | 457 | 255
