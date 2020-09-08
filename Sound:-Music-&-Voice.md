@@ -71,7 +71,7 @@
 01 | VOICE_ONE_KILL_TO_WIN | Played when one point or life is remaining | "Victory is imminent"
 02 | VOICE_ELIMINATED | Played when hunter loses last life | "Hunter eliminated"
 03 | VOICE_CAMPING | Played when hunter is revealed on radar for idling | "Hunter is hiding"
-04 | VOICE_PRIME | Played when becoming Prime Hunter | "Prime hunter"
+04 | VOICE_PRIME | Played when becoming Prime Hunter | "Prime Hunter"
 05 | VOICE_BOUNTY | Played when delivering Bounty Octolith | "Bounty rewarded"
 06 | VOICE_OCTO_PICKUP | Played when picking up Octolith | "Octolith taken"
 07 | VOICE_OCTO_SCORE | Played when delivering Capture Octolith | "Octolith captured"
