@@ -14,16 +14,3 @@ There are 9 arrays of 10 shorts located at `0x0212087A`.
 09 | BEAM_CHARGE2 | LOB_GUN_CHARGE2_KANDEN | MISSILE_CHARGE2 | JACKHAMMER | SNIPER | SHOTGUN_CHARGE2_NOX | MORTAR_CHARGE2_SPIRE | * | N/A
 
 \* TODO: More masking stuff with 0x4000 and 0x8000
-
-|  | Power Beam | Volt Driver | Missile | Battlehammer | Imperialist | Judicator | Magmaul | Shock Coil | Omega Cannon | 
-:- | :- | :- | :- | :- | :- | :- | :- | :- | :-
-00 | 137 | 151 | 154 | 180 | 151 | 180 | 169 | 169 | -1
-01 | 135 | 146 | 140 | 159 | 162 | 184 | 168 | 32815 | 16473
-02 | -1 | -1 | -1 | -1 | -1 | 32812 | 32811 | -1 | -1
-03 | 138 | 152 | 155 | 311 | 162 | 182 | 170 | 32815 | 16473
-04 | 136 | 147 | 141 | 160 | 164 | 185 | 173 | -1 | -1
-05 | 136 | 148 | 141 | 160 | 164 | 185 | 172 | -1 | -1
-06 | -1 | 219 | 218 | -1 | -1 | -1 | -1 | -1 | -1
-07 | 139 | 139 | -1 | 139 | 139 | 139 | 139 | 139 | -1
-08 | -1 | -1 | 156 | -1 | -1 | -1 | 220 | -1 | -1
-09 | 138 | 153 | 155 | 158 | 162 | 183 | 171 | 32815 | -1
