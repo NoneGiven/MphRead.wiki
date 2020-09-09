@@ -67,7 +67,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 50 |  | 
 52 |  | 
 53 |  | Update/reset for the Drip Moat platform?
-54 |  | 
+54 |  | SFX-related?
 55 |  | 
 56 | Unlock Oubliette | Triggers the cutscene which unlocks Oubliette
 57 | Checkpoint | Sets self as location for player to respawn in 1P
