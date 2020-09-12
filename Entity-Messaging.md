@@ -63,7 +63,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 43 |  | "Global" handling
 44 |  | Sent to ship/platforms to start animation/movement?
 45 |  | Sent to ship/platforms to stop animation/movement?
-46 |  | Unk8, only in Drip Moat
+46 |  | Sent to play, Unk8 only in Drip Moat, also sent by platforms
 50 |  | 
 52 |  | 
 53 |  | Update/reset for the Drip Moat platform?
