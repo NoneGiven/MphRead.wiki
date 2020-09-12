@@ -75,14 +75,14 @@ Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because 
 78 | unit4_RM1 | UNIT4_RM1 | Arcterra | Ice Hive
 79 | mp12 | UNIT4_RM3 | Arcterra | Sic Transit
 80 | unit4_C0 | UNIT4_C0 | Arcterra | Frost Labyrinth
-81 | TeleportRoom | UNIT4_TP1 | Arcterra | Cretaphid boss entry
-82 | bigeyeroom | UNIT4_B1 | Arcterra | Cretaphid boss room
+81 | TeleportRoom | UNIT4_TP1 | Arcterra | Slench boss entry
+82 | bigeyeroom | UNIT4_B1 | Arcterra | Slench boss room
 83 | unit4_c1 | UNIT4_C1 | Arcterra | Drip Moat
 84 | unit4_rm2 | UNIT4_RM2 | Arcterra | Subterranean
 85 | mp11 | UNIT4_RM4 | Arcterra | Sanctorus
 86 | unit4_rm5 | UNIT4_RM5 | Arcterra | Fault Line
-87 | TeleportRoom | UNIT4_TP2 | Arcterra | Slench boss entry
-88 | cylinderroom | UNIT4_B2 | Arcterra | Slench boss room
+87 | TeleportRoom | UNIT4_TP2 | Arcterra | Cretaphid boss entry
+88 | cylinderroom | UNIT4_B2 | Arcterra | Cretaphid boss room
 89 | Gorea_Land | Gorea_Land | Oubliette | Oubliette entrance
 90 | Gorea_b2 | Gorea_Peek | Oubliette | Room with green windows
 91 | Gorea_b1 | Gorea_b1 | Oubliette | Gorea first phase boss room
