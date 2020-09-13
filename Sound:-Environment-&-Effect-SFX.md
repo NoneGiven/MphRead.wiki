@@ -17,7 +17,7 @@ An array of 10 existing SFX IDs can be found at `0x02120A3C`. When one is refere
 
 ### Effect SFX
 
-Several particle effect have corresponding SFX. When an object begins creating one of those affects, it also plays the SFX. This metadata is located at `0x02123090`. Only entries with an associated SFX are listed here.
+Several particle effect have corresponding SFX. When an object begins creating one of those effects, it also plays the SFX. This metadata is located at `0x02123090`. Only entries with an associated SFX are listed here.
 
 | Effect ID | Effect Name | SFX Name |
 :- | :- | :-
