@@ -2,7 +2,7 @@
 
 An array of 10 existing SFX IDs can be found at `0x02120A3C`. When one is referenced to begin playing, one of 10 corresponding structs at `0x02123A60` is updated.
 
-| ID | Name |
+| Index | Name |
 :- | :-
 0 | `ELECTRO_WAVE2`
 1 | `ELECTRICITY`
