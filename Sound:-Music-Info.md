@@ -2,7 +2,77 @@
 
 Address `0x020FB32C` holds a pointer to a count an array of 69 structs containing music info.
 
-| ID | Music ID | Description |
+| ID | Music ID | Name | Description |
+-: | :- | :- | :-
+0 | N/A | --- | ---
+1 | 05 | `SEQ_YELLOW` | Celestial Archives
+2 | 14 | `SEQ_AMBIENT_1` | Stronghold Void
+3 | 20 | `SEQ_GUMBO` | Hunter battle
+4 | 09 | `SEQ_GARLIC` | Cretaphid boss battle
+5 | 15 | `SEQ_TELEPORT` | After boss
+6 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
+7 | 20 | `SEQ_GUMBO` | Hunter battle
+8 | 11 | `SEQ_PARASITE_X` | Magma/Ice Spawn battle (alternate)
+9 | 26 | `SEQ_INTRO_SPIRE` | Spire intro
+10 | 20 | `SEQ_GUMBO` | Hunter battle
+11 | 01 | `SEQ_MP1` | Multiplayer Alinos
+12 | 01 | `SEQ_MP1` | Multiplayer Alinos
+13 | 12 | `SEQ_RED` | Alinos
+14 | 13 | `SEQ_BLUE` | Arcterra
+15 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
+16 | 03 | `SEQ_PARASITE` | Magma/Ice Spawn battle
+17 | 18 | `SEQ_GREY` | Celestial Archives intro
+18 | 40 | `SEQ_GUARDIAN` | Guardian battle
+19 | 42 | `SEQ_GREEN` | VDO
+20 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+21 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+22 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+23 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+24 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+25 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+26 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+27 | 45 | `SEQ_GOREA_1` | Gorea phase 1
+28 | 46 | `SEQ_ENEMY_1` | Enemy battle 1
+29 | 19 | `SEQ_SAFFRON` | Slench boss battle
+30 | 25 | `SEQ_INTRO_KANDEN` | Kanden intro
+31 | 43 | `SEQ_CHUTNEY` | Main menu
+32 | 47 | `SEQ_GOREA_2` | Gorea phase 2
+33 | 44 | `SEQ_DILL` | Multiplayer VDO
+34 | 47 | `SEQ_GOREA_2` | Gorea phase 2
+35 | 47 | `SEQ_GOREA_2` | Gorea phase 2
+36 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra
+37 | 20 | `SEQ_GUMBO` | Hunter battle
+38 | 48 | `SEQ_PEPPER` |  Multiplayer Arcterra
+39 | 20 | `SEQ_GUMBO` | Hunter battle
+40 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
+41 | 20 | `SEQ_GUMBO` | Hunter battle
+42 | 44 | `SEQ_DILL` | 	Multiplayer VDO
+43 | 01 | `SEQ_MP1` | Multiplayer Alinos
+44 | 13 | `SEQ_BLUE` | Arcterra
+45 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra
+46 | 53 | `SEQ_ENEMY_2` | Empty?
+47 | 44 | `SEQ_DILL` | Multiplayer VDO
+48 | 54 | `SEQ_WHITE` | Arcterra intro
+49 | 20 | `SEQ_GUMBO` | Hunter battle
+50 | 42 | `SEQ_GREEN` | VDO
+51 | 55 | `SEQ_ENERGY_TIMER` | Empty?
+52 | 18 | `SEQ_GREY` | Celestial Archives intro
+53 | 56 | `SEQ_BLACK` | Oubliette ambience
+54 | 54 | `SEQ_WHITE` | Arcterra intro
+55 | 52 | `SEQ_OREGANO` | Escape theme
+56 | 52 | `SEQ_OREGANO` | Escape theme
+57 | 55 | `SEQ_ENERGY_TIMER` | Empty?
+58 | 18 | `SEQ_GREY` | Celestial Archives intro
+59 | 57 | `SEQ_INDIGO` | Space ambience
+60 | 12 | `SEQ_RED` | Alinos
+61 | 18 | `SEQ_GREY` | Celestial Archives intro
+62 | 12 | `SEQ_RED` | Alinos
+63 | 54 | `SEQ_WHITE` | Arcterra intro
+64 | 56 | `SEQ_BLACK` | Oubliette ambience
+65 | 58 | `SEQ_CREDITS` | Credits theme
+66 | 58 | `SEQ_CREDITS` | Credits theme
+67 | 00 | `SEQ_BRINSTAR` | Bubbling ambiance
+68 | 43 | `SEQ_CHUTNEY` | Main menu
 
 ## Room Music
 
