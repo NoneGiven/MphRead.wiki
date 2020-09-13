@@ -20,4 +20,4 @@ There are 8 arrays of 17 shorts located at `0x0212092C`.
 15 | `MISSILE_CLOSE` | N/A | `MISSILE_CLOSE` | `MISSILE_CLOSE` | N/A | N/A | `MISSILE_CLOSE` | `MISSILE_CLOSE`
 16 | `MISSILE_CHARGE1` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A`
 
-<sup>D</sup> Indicates sound effect data from `DGNFILES.DAT`.
+<sup>D</sup> Indicates SFX data from `DGNFILES.DAT`.
