@@ -76,9 +76,9 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 ## Room Music
 
-Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values for the music "layers."
+Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values concerning the music "layers" given the same room ID.
 
-| Room ID | Name | Description | Music 1 | Music 2 | Music 3 |
+| ID | Name | Description | Music 1 | Music 2 | Music 3 |
 :- | :- | :- | :- | :- | :-
 27 | UNIT1_LAND | Alinos Gateway | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
 28 | UNIT1_C0 | Echo Hall | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
