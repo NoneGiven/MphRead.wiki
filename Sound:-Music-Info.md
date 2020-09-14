@@ -76,78 +76,78 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 ## Room Music
 
-Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array.
+Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values for the music "layers."
 
 | Room ID | Name | Description | Music 1 | Music 2 | Music 3 |
 :- | :- | :- | :- | :- | :-
-27 | UNIT1_LAND | Alinos Gateway | 13 | 13 | 0
-28 | UNIT1_C0 | Echo Hall | 13 | 13 | 0
-29 | UNIT1_RM1 | High Ground | 13 | 13 | 0
-30 | UNIT1_C4 | Magma Drop | 67 | 67 | 0
-31 | UNIT1_RM6 | Elder Passage | 13 | 13 | 0
-33 | UNIT1_RM4 | Combat Hall | 13 | 13 | 0
-36 | UNIT1_C1 | Alimbic Gardens | 60 | 13 | 0
-37 | UNIT1_C2 | Thermal Vast | 60 | 13 | 0
-38 | UNIT1_C5 | Piston Cave | 60 | 13 | 0
-39 | UNIT1_RM2 | Alinos Perch | 60 | 13 | 0
-40 | UNIT1_RM3 | Council Chamber | 60 | 13 | 0
-41 | UNIT1_RM5 | Processor Core | 60 | 13 | 0
-42 | UNIT1_C3 | Crash Site | 60 | 13 | 0
-45 | UNIT2_LAND | Celestial Gateway | 17 | 17 | 0
-46 | UNIT2_C0 | Helm Room | 17 | 17 | 0
-47 | UNIT2_C1 | Meditation Room | 17 | 17 | 0
-48 | UNIT2_RM1 | Data Shrine 01 | 17 | 17 | 0
-49 | UNIT2_C2 | Fan Room Alpha | 1 | 17 | 0
-53 | UNIT2_C4 | Synergy Core | 1 | 17 | 0
-56 | UNIT2_C6 | Tetra Vista | 59 | 1 | 0
-57 | UNIT2_C7 | New Arrival Registration | 59 | 1 | 0
-58 | UNIT2_RM4 | Transfer Lock | 58 | 1 | 0
-59 | UNIT2_RM5 | Incubation Vault 01 | 58 | 1 | 0
-60 | UNIT2_RM6 | Incubation Vault 02 | 58 | 1 | 0
-61 | UNIT2_RM7 | Incubation Vault 03 | 58 | 1 | 0
-62 | UNIT2_RM8 | Docking Bay | 59 | 1 | 0
-65 | UNIT3_LAND | VDO Gateway | 19 | 19 | 0
-66 | UNIT3_C0 | Bioweaponry Lab | 19 | 19 | 0
-67 | UNIT3_C2 | Cortex CPU | 19 | 19 | 0
-68 | UNIT3_RM1 | Weapons Complex | 19 | 19 | 0
-69 | UNIT3_RM4 | Compression Chamber | 19 | 19 | 0
-72 | UNIT3_C1 | Ascension | 53 | 19 | 0
-74 | UNIT3_RM3 | Stasis Bunker | 53 | 19 | 0
-77 | UNIT4_LAND | Arcterra Gateway | 48 | 48 | 0
-78 | UNIT4_RM1 | Ice Hive | 14 | 48 | 0
-79 | UNIT4_RM3 | Sic Transit | 48 | 48 | 0
-80 | UNIT4_C0 | Frost Labyrinth | 48 | 48 | 0
-83 | UNIT4_C1 | Drip Moat | 14 | 14 | 0
-84 | UNIT4_RM2 | Subterranean | 54 | 14 | 0
-85 | UNIT4_RM4 | Sanctorus | 14 | 14 | 0
-86 | UNIT4_RM5 | Fault Line | 14 | 14 | 0
-89 | Gorea_Land | Oubliette entrance | 2 | 0 | 0
-91 | Gorea_b1 | Gorea first phase | 20 | 0 | 0
-92 | Gorea_b2 | Gorea second phase | 34 | 0 | 0
-93 | MP1 SANCTORUS | Data Shrine | 15 | 40 | 6
-94 | MP2 HARVESTER | Harvester | 36 | 38 | 45
-95 | MP3 PROVING GROUND | Combat Hall | 12 | 11 | 43
-96 | MP4 HIGHGROUND - EXPANDED | Elder Passage | 12 | 11 | 43
-97 | MP4 HIGHGROUND | High Ground | 12 | 11 | 43
-98 | MP5 FUEL SLUICE | Compression Chamber | 33 | 42 | 47
-99 | MP6 HEADSHOT | Head Shot | 33 | 42 | 47
-100 | MP7 PROCESSOR CORE | Processor Core | 12 | 11 | 43
-101 | MP8 FIRE CONTROL | Weapons Complex | 33 | 42 | 47
-102 | MP9 CRYOCHASM | Ice Hive | 36 | 38 | 45
-103 | MP10 OVERLOAD | Incubation Vault | 15 | 40 | 6
-104 | MP11 BREAKTHROUGH | Sanctorus | 36 | 38 | 45
-105 | MP12 SIC TRANSIT | Sic Transit | 36 | 38 | 45
-106 | MP13 ACCELERATOR | Fuel Stack | 33 | 42 | 47
-107 | MP14 OUTER REACH | Outer Reach | 33 | 42 | 47
-108 | CTF1 FAULT LINE - EXPANDED | Fault Line | 36 | 38 | 45
-109 | CTF1_FAULT LINE | Subterranean | 36 | 38 | 45
-110 | AD1 TRANSFER LOCK BT | Transfer Lock (Expanded) | 15 | 40 | 6
-111 | AD1 TRANSFER LOCK DM | TTransfer Lock | 15 | 40 | 6
-112 | AD2 MAGMA VENTS | Council Chamber | 12 | 11 | 43
-113 | AD2 ALINOS PERCH | Alinos Perch | 12 | 11 | 43
-114 | UNIT1 ALINOS LANDFALL | Alinos Gateway | 12 | 11 | 43
-115 | UNIT2 LANDING BAY | Celestial Gateway | 15 | 40 | 6
-116 | UNIT 3 VESPER STARPORT | VDO Gateway | 33 | 42 | 47
-117 | UNIT 4 ARCTERRA BASE | Arcterra Gateway | 36 | 38 | 45
-118 | Gorea Prison | Oubliette | 34 | 34 | 35
-119 | E3 FIRST HUNT | Stasis Bunker | 15 | 40 | 6
+27 | UNIT1_LAND | Alinos Gateway | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
+28 | UNIT1_C0 | Echo Hall | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
+29 | UNIT1_RM1 | High Ground | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
+30 | UNIT1_C4 | Magma Drop | `SEQ_BRINSTAR` (67) | `SEQ_BRINSTAR` (67) | N/A
+31 | UNIT1_RM6 | Elder Passage | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
+33 | UNIT1_RM4 | Combat Hall | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
+36 | UNIT1_C1 | Alimbic Gardens | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+37 | UNIT1_C2 | Thermal Vast | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+38 | UNIT1_C5 | Piston Cave | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+39 | UNIT1_RM2 | Alinos Perch | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+40 | UNIT1_RM3 | Council Chamber | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+41 | UNIT1_RM5 | Processor Core | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+42 | UNIT1_C3 | Crash Site | `SEQ_RED` (60) | `SEQ_RED` (13) | N/A
+45 | UNIT2_LAND | Celestial Gateway | `SEQ_GREY` (17) | `SEQ_GREY` (17) | N/A
+46 | UNIT2_C0 | Helm Room | `SEQ_GREY` (17) | `SEQ_GREY` (17) | N/A
+47 | UNIT2_C1 | Meditation Room | `SEQ_GREY` (17) | `SEQ_GREY` (17) | N/A
+48 | UNIT2_RM1 | Data Shrine 01 | `SEQ_GREY` (17) | `SEQ_GREY` (17) | N/A
+49 | UNIT2_C2 | Fan Room Alpha | `SEQ_YELLOW` (1) | `SEQ_GREY` (17) | N/A
+53 | UNIT2_C4 | Synergy Core | `SEQ_YELLOW` (1) | `SEQ_GREY` (17) | N/A
+56 | UNIT2_C6 | Tetra Vista | `SEQ_INDIGO` (59) | `SEQ_YELLOW` (1) | N/A
+57 | UNIT2_C7 | New Arrival Registration | `SEQ_INDIGO` (59) | `SEQ_YELLOW` (1) | N/A
+58 | UNIT2_RM4 | Transfer Lock | `SEQ_GREY` (58) | `SEQ_YELLOW` (1) | N/A
+59 | UNIT2_RM5 | Incubation Vault 01 | `SEQ_GREY` (58) | `SEQ_YELLOW` (1) | N/A
+60 | UNIT2_RM6 | Incubation Vault 02 | `SEQ_GREY` (58) | `SEQ_YELLOW` (1) | N/A
+61 | UNIT2_RM7 | Incubation Vault 03 | `SEQ_GREY` (58) | `SEQ_YELLOW` (1) | N/A
+62 | UNIT2_RM8 | Docking Bay | `SEQ_INDIGO` (59) | `SEQ_YELLOW` (1) | N/A
+65 | UNIT3_LAND | VDO Gateway | `SEQ_GREEN` (19) | `SEQ_GREEN` (19) | N/A
+66 | UNIT3_C0 | Bioweaponry Lab | `SEQ_GREEN` (19) | `SEQ_GREEN` (19) | N/A
+67 | UNIT3_C2 | Cortex CPU | `SEQ_GREEN` (19) | `SEQ_GREEN` (19) | N/A
+68 | UNIT3_RM1 | Weapons Complex | `SEQ_GREEN` (19) | `SEQ_GREEN` (19) | N/A
+69 | UNIT3_RM4 | Compression Chamber | `SEQ_GREEN` (19) | `SEQ_GREEN` (19) | N/A
+72 | UNIT3_C1 | Ascension | `SEQ_BLACK` (53) | `SEQ_GREEN` (19) | N/A
+74 | UNIT3_RM3 | Stasis Bunker | `SEQ_BLACK` (53) | `SEQ_GREEN` (19) | N/A
+77 | UNIT4_LAND | Arcterra Gateway | `SEQ_WHITE` (48) | `SEQ_WHITE` (48) | N/A
+78 | UNIT4_RM1 | Ice Hive | `SEQ_BLUE` (14) | `SEQ_WHITE` (48) | N/A
+79 | UNIT4_RM3 | Sic Transit | `SEQ_WHITE` (48) | `SEQ_WHITE` (48) | N/A
+80 | UNIT4_C0 | Frost Labyrinth | `SEQ_WHITE` (48) | `SEQ_WHITE` (48) | N/A
+83 | UNIT4_C1 | Drip Moat | `SEQ_BLUE` (14) | `SEQ_BLUE` (14) | N/A
+84 | UNIT4_RM2 | Subterranean | `SEQ_WHITE` (54) | `SEQ_BLUE` (14) | N/A
+85 | UNIT4_RM4 | Sanctorus | `SEQ_BLUE` (14) | `SEQ_BLUE` (14) | N/A
+86 | UNIT4_RM5 | Fault Line | `SEQ_BLUE` (14) | `SEQ_BLUE` (14) | N/A
+89 | Gorea_Land | Oubliette entrance | `SEQ_AMBIENT_1` (2) | N/A | N/A
+91 | Gorea_b1 | Gorea first phase | `SEQ_GOREA_1` (20) | N/A | N/A
+92 | Gorea_b2 | Gorea second phase | `SEQ_GOREA_2` (34) | N/A | N/A
+93 | MP1 SANCTORUS | Data Shrine | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
+94 | MP2 HARVESTER | Harvester | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+95 | MP3 PROVING GROUND | Combat Hall | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+96 | MP4 HIGHGROUND<br>- EXPANDED | Elder Passage | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+97 | MP4 HIGHGROUND | High Ground | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+98 | MP5 FUEL SLUICE | Compression Chamber | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+99 | MP6 HEADSHOT | Head Shot | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+100 | MP7 PROCESSOR CORE | Processor Core | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+101 | MP8 FIRE CONTROL | Weapons Complex | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+102 | MP9 CRYOCHASM | Ice Hive | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+103 | MP10 OVERLOAD | Incubation Vault | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
+104 | MP11 BREAKTHROUGH | Sanctorus | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+105 | MP12 SIC TRANSIT | Sic Transit | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+106 | MP13 ACCELERATOR | Fuel Stack | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+107 | MP14 OUTER REACH | Outer Reach | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+108 | CTF1 FAULT LINE<br>- EXPANDED | Fault Line | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+109 | CTF1_FAULT LINE | Subterranean | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+110 | AD1 TRANSFER LOCK BT | Transfer Lock (Expanded) | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
+111 | AD1 TRANSFER LOCK DM | TTransfer Lock | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
+112 | AD2 MAGMA VENTS | Council Chamber | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+113 | AD2 ALINOS PERCH | Alinos Perch | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+114 | UNIT1 ALINOS LANDFALL | Alinos Gateway | `SEQ_MP1` (12) | `SEQ_MP1` (11) | `SEQ_MP1` (43)
+115 | UNIT2 LANDING BAY | Celestial Gateway | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
+116 | UNIT 3 VESPER STARPORT | VDO Gateway | `SEQ_DILL` (33) | `SEQ_DILL` (42) | `SEQ_DILL` (47)
+117 | UNIT 4 ARCTERRA BASE | Arcterra Gateway | `SEQ_PEPPER` (36) | `SEQ_PEPPER` (38) | `SEQ_PEPPER` (45)
+118 | Gorea Prison | Oubliette | `SEQ_GOREA_2` (34) | `SEQ_GOREA_2` (34) | `SEQ_GOREA_2` (35)
+119 | E3 FIRST HUNT | Stasis Bunker | `SEQ_MP2` (15) | `SEQ_MP2` (40) | `SEQ_MP2` (6)
