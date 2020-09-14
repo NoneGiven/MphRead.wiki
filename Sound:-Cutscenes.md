@@ -186,10 +186,10 @@ Note: Cutscenes which do not allow SFX always stop long-running SFX. Whether env
 
 | ID | Music ID | Name | Description | Type | Boss flag | Escape flag |
 -: | :- | :- | :- | :- | :- | :-
-0 | 28 | `SEQ_ENEMY_1` | Enemy battle 1 | Play |   |
-1 | 27 | `SEQ_GOREA_1` | Gorea phase 1 | Play |   |
-2 | 29 | `SEQ_SAFFRON` | Slench boss battle | Play |   |
-3 | 30 | `SEQ_INTRO_KANDEN` | Kanden intro | Play |   |
+0 | 28 | `SEQ_FLY_IN_1` | Alinos landing | Play |   |
+1 | 27 | `SEQ_FLY_IN_2` | Celestial Archives landing | Play |   |
+2 | 29 | `SEQ_FLY_IN_3` | VDO landing | Play |   |
+3 | 30 | `SEQ_FLY_IN_4` | Arcterra landing | Play |   |
 4 | N/A | --- | --- | --- |   |
 5 | N/A | --- | --- | --- |   |
 6 | N/A | --- | --- | --- |   |
@@ -208,7 +208,7 @@ Note: Cutscenes which do not allow SFX always stop long-running SFX. Whether env
 19 | N/A | --- | --- | --- |   |
 20 | 05 | `SEQ_TELEPORT` | After boss | Queue |   |
 21 | N/A | --- | --- | --- |   |
-22 | 38 | `SEQ_PEPPER` |  Multiplayer Arcterra | Play |   |
+22 | 38 | `SEQ_BEAT_HUNTER1` |  Empty? | Play |   |
 23 | N/A | --- | --- | --- |   |
 24 | N/A | --- | --- | --- |   |
 25 | N/A | --- | --- | --- |   |
@@ -232,7 +232,7 @@ Note: Cutscenes which do not allow SFX always stop long-running SFX. Whether env
 43 | N/A | --- | --- | --- |   |
 44 | N/A | --- | --- | --- |   |
 45 | N/A | --- | --- | --- |   |
-46 | 53 | `SEQ_BLACK` | Oubliette ambience | Play |   |
+46 | 53 | `SEQ_ENEMY_2` | Empty? | Play |   |
 47 | 09 | `SEQ_INTRO_SPIRE` | Spire intro | Queue |   |
 48 | 37 | `SEQ_GUMBO` | Hunter battle | Queue |   |
 49 | 13 | `SEQ_RED` | Alinos | Queue |   |
@@ -353,7 +353,7 @@ Note: Cutscenes which do not allow SFX always stop long-running SFX. Whether env
 164 | N/A | --- | --- | --- |   |
 165 | N/A | --- | --- | --- |   |
 166 | N/A | --- | --- | --- |   |
-167 | 59 | `SEQ_INDIGO` | Space ambience | Play |   |
+167 | 59 | `SEQ_FLY_IN_GOREA` | Oubliette landing | Play |   |
 168 | N/A | --- | --- | --- |   |
 169 | N/A | --- | --- | --- |   |
 170 | N/A | --- | --- | --- |   |
