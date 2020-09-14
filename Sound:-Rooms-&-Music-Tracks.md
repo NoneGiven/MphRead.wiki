@@ -1,6 +1,8 @@
-## Music Info Structs
+## Music Track
 
-Address `0x020FB32C` holds a pointer to a count an array of 69 structs containing music info. This data is loaded from `data/sound/INTERMUSICINFO.DAT`.
+Address `0x020FB32C` holds a pointer to a count an array of 69 structs containing music track info. This data is loaded from `data/sound/INTERMUSICINFO.DAT`.
+
+TODO: Document how music tracks work and what the additional parameters are besides the sequence ID.
 
 | ID | Music ID | Name | Description |
 -: | :- | :- | :-
@@ -78,7 +80,9 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values concerning the music "layers" given the same room ID. This data is loaded from `data/sound/ASSIGNMUSIC.DAT`.
 
-| ID | Name | Description | Music 1 | Music 2 | Music 3 |
+In 1P mode, the first track is used initially, and the second track is used once the area's boss has been defeated. TODO: What determines the tracks used in multiplayer mode?
+
+| ID | Name | Description | Track 1 | Track 2 | Track 3 |
 :- | :- | :- | :- | :- | :-
 27 | UNIT1_LAND | Alinos Gateway | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
 28 | UNIT1_C0 | Echo Hall | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
