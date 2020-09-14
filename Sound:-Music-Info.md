@@ -1,6 +1,6 @@
 ## Music Info Structs
 
-Address `0x020FB32C` holds a pointer to a count an array of 69 structs containing music info.
+Address `0x020FB32C` holds a pointer to a count an array of 69 structs containing music info. This data is loaded from `data/sound/INTERMUSICINFO.DAT`.
 
 | ID | Music ID | Name | Description |
 -: | :- | :- | :-
@@ -76,7 +76,7 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 ## Room Music
 
-Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values concerning the music "layers" given the same room ID.
+Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values concerning the music "layers" given the same room ID. This data is loaded from `data/sound/ASSIGNMUSIC.DAT`.
 
 | ID | Name | Description | Music 1 | Music 2 | Music 3 |
 :- | :- | :- | :- | :- | :-
