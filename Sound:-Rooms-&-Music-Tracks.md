@@ -52,18 +52,18 @@ TODO: Document how music tracks work and what the additional parameters are besi
 43 | 01 | `SEQ_MP1` | Multiplayer Alinos
 44 | 13 | `SEQ_BLUE` | Arcterra
 45 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra
-46 | 53 | `SEQ_ENEMY_2` | Empty?
+46 | 53 | `SEQ_ENEMY_2` | Enemy battle 2
 47 | 44 | `SEQ_DILL` | Multiplayer VDO
 48 | 54 | `SEQ_WHITE` | Arcterra intro
 49 | 20 | `SEQ_GUMBO` | Hunter battle
 50 | 42 | `SEQ_GREEN` | VDO
-51 | 55 | `SEQ_ENERGY_TIMER` | Empty?
+51 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
 52 | 18 | `SEQ_GREY` | Celestial Archives intro
 53 | 56 | `SEQ_BLACK` | Oubliette ambience
 54 | 54 | `SEQ_WHITE` | Arcterra intro
 55 | 52 | `SEQ_OREGANO` | Escape theme
 56 | 52 | `SEQ_OREGANO` | Escape theme
-57 | 55 | `SEQ_ENERGY_TIMER` | Empty?
+57 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
 58 | 18 | `SEQ_GREY` | Celestial Archives intro
 59 | 57 | `SEQ_INDIGO` | Space ambience
 60 | 12 | `SEQ_RED` | Alinos
