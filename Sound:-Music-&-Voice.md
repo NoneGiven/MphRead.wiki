@@ -57,9 +57,9 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 50 | `SEQ_SINGLE_CART_INGAME` | Multiplayer (download play)
 51 | `SEQ_SINGLE_CART_TIMEOUT` | Match over sound (download play)
 52 | `SEQ_OREGANO` | Escape theme
-53 | `SEQ_ENEMY_2` | Empty?
+53 | `SEQ_ENEMY_2` | Enemy battle 2
 54 | `SEQ_WHITE` | Arcterra intro
-55 | `SEQ_ENERGY_TIMER` | Empty?
+55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
 56 | `SEQ_BLACK` | Oubliette ambience
 57 | `SEQ_INDIGO` | Space ambience
 58 | `SEQ_CREDITS` | Credits theme
