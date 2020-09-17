@@ -27,7 +27,7 @@ AlimbicStationShieldControl | <img src="https://user-images.githubusercontent.co
 AlimbicStatue_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87832737-a63c5000-c854-11ea-8240-368a62f46b88.png" height="400" alt="AlimbicStatue_lod0">
 AlimbicThinDoor | <img src="https://user-images.githubusercontent.com/2163967/87832738-a6d4e680-c854-11ea-845c-6a779d601d95.png" height="400" alt="AlimbicThinDoor"><br><a href="https://user-images.githubusercontent.com/2163967/87858030-33d17b80-c8f9-11ea-8738-d63c853e973e.png"><img src="https://user-images.githubusercontent.com/2163967/87858030-33d17b80-c8f9-11ea-8738-d63c853e973e.png" height="150" alt="AlimbicThinDoor recolors"></a>
 alt_ice | <img src="https://user-images.githubusercontent.com/2163967/87832739-a6d4e680-c854-11ea-85a3-4ca0a4500eb2.png" height="400" alt="alt_ice">
-arcWelder* | <img src="https://user-images.githubusercontent.com/2163967/87832747-a9374080-c854-11ea-9e97-2dddf4e4e8a7.png" height="400" alt="arcWelder">
+arcWelder | <img src="https://user-images.githubusercontent.com/2163967/93539515-04ea7c80-f91f-11ea-8ed9-b7fcf8ae4561.png" height="400" alt="arcWelder">
 arcWelder1 | <img src="https://user-images.githubusercontent.com/2163967/87836507-56fb1d00-c85e-11ea-86ed-1e92c54cb1e9.png" height="400" alt="arcWelder1">
 arcWelder2 | <img src="https://user-images.githubusercontent.com/2163967/87836509-56fb1d00-c85e-11ea-98e5-7721eb14adb9.png" height="400" alt="arcWelder2">
 arcWelder3 | <img src="https://user-images.githubusercontent.com/2163967/87836510-5793b380-c85e-11ea-8e7d-65c43109f407.png" height="400" alt="arcWelder3">
