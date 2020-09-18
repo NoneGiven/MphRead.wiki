@@ -1,7 +1,5 @@
 ## Models
 
-An asterisk (*) indicates a model which is not currently visible when rendered.
-
 | Name | Image |
 :- | :-
 ballDeath | <img src="https://user-images.githubusercontent.com/2163967/87835882-7729dc80-c85c-11ea-8700-f25238aed4f8.png" height="400" alt="ballDeath">
