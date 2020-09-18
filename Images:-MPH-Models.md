@@ -12,7 +12,7 @@ Alimbic_Switch | <img src="https://user-images.githubusercontent.com/2163967/878
 Alimbic_Turret | <img src="https://user-images.githubusercontent.com/2163967/87832706-9b81bb00-c854-11ea-995a-185f64830e15.png" height="400" alt="Alimbic_Turret"><br><a href="https://user-images.githubusercontent.com/2163967/87858028-3338e500-c8f9-11ea-930f-5031d2a86f33.png"><img src="https://user-images.githubusercontent.com/2163967/87858028-3338e500-c8f9-11ea-930f-5031d2a86f33.png" height="150" alt="Alimbic_Turret recolors"></a>
 AlimbicBossDoor | <img src="https://user-images.githubusercontent.com/2163967/87832708-9b81bb00-c854-11ea-873a-2c187a1e42a5.png" height="400" alt="AlimbicBossDoor">
 AlimbicBossDoorLock | <img src="https://user-images.githubusercontent.com/2163967/87832710-9b81bb00-c854-11ea-878b-13f3ba252a4f.png" height="400" alt="AlimbicBossDoorLock">
-AlimbicCapsule | <img src="https://user-images.githubusercontent.com/2163967/87832715-9e7cab80-c854-11ea-896c-ae4e444801e9.png" height="400" alt="AlimbicCapsule">
+AlimbicCapsule | <img src="https://user-images.githubusercontent.com/2163967/93549002-72ee6e00-f936-11ea-939b-5a63ffce7a36.png" height="400" alt="AlimbicCapsule">
 AlimbicComputerStationControl | <img src="https://user-images.githubusercontent.com/2163967/87832716-9e7cab80-c854-11ea-86d1-5a1fbed8a5a1.png" height="400" alt="AlimbicComputerStationControl">
 AlimbicComputerStationControl02 | <img src="https://user-images.githubusercontent.com/2163967/87832717-9e7cab80-c854-11ea-88ef-12ed9bc76d87.png" height="400" alt="AlimbicComputerStationControl02">
 AlimbicDoor | <img src="https://user-images.githubusercontent.com/2163967/87832718-9f154200-c854-11ea-9148-14d98d107af0.png" height="400" alt="AlimbicDoor"><br><a href="https://user-images.githubusercontent.com/2163967/87858029-33d17b80-c8f9-11ea-812c-3b2b9f26c20b.png"><img src="https://user-images.githubusercontent.com/2163967/87858029-33d17b80-c8f9-11ea-812c-3b2b9f26c20b.png" height="150" alt="AlimbicDoor recolors"></a>
@@ -23,17 +23,17 @@ AlimbicLightPole | <img src="https://user-images.githubusercontent.com/2163967/8
 AlimbicLightPole02 | <img src="https://user-images.githubusercontent.com/2163967/87832728-a3415f80-c854-11ea-95c4-9b0b3c6fabe9.png" height="400" alt="AlimbicLightPole02">
 AlimbicMorphBallDoor | <img src="https://user-images.githubusercontent.com/2163967/87832729-a3415f80-c854-11ea-9410-7159ec0f7871.png" height="400" alt="AlimbicMorphBallDoor">
 AlimbicMorphBallDoorLock | <img src="https://user-images.githubusercontent.com/2163967/87832734-a63c5000-c854-11ea-8af7-b8f8cd54e1ed.png" height="400" alt="AlimbicMorphBallDoorLock">
-AlimbicStationShieldControl | <img src="https://user-images.githubusercontent.com/2163967/87832735-a63c5000-c854-11ea-8f8f-4df54956faaa.png" height="400" alt="AlimbicStationShieldControl">
+AlimbicStationShieldControl | <img src="https://user-images.githubusercontent.com/2163967/93549004-73870480-f936-11ea-8c48-c72b0bf546cd.png" height="400" alt="AlimbicStationShieldControl">
 AlimbicStatue_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87832737-a63c5000-c854-11ea-8240-368a62f46b88.png" height="400" alt="AlimbicStatue_lod0">
 AlimbicThinDoor | <img src="https://user-images.githubusercontent.com/2163967/87832738-a6d4e680-c854-11ea-845c-6a779d601d95.png" height="400" alt="AlimbicThinDoor"><br><a href="https://user-images.githubusercontent.com/2163967/87858030-33d17b80-c8f9-11ea-8738-d63c853e973e.png"><img src="https://user-images.githubusercontent.com/2163967/87858030-33d17b80-c8f9-11ea-8738-d63c853e973e.png" height="150" alt="AlimbicThinDoor recolors"></a>
-alt_ice | <img src="https://user-images.githubusercontent.com/2163967/87832739-a6d4e680-c854-11ea-85a3-4ca0a4500eb2.png" height="400" alt="alt_ice">
+alt_ice | <img src="https://user-images.githubusercontent.com/2163967/93549001-72ee6e00-f936-11ea-82fe-92438740a78c.png" height="400" alt="alt_ice">
 arcWelder | <img src="https://user-images.githubusercontent.com/2163967/93539515-04ea7c80-f91f-11ea-8ed9-b7fcf8ae4561.png" height="400" alt="arcWelder">
 arcWelder1 | <img src="https://user-images.githubusercontent.com/2163967/87836507-56fb1d00-c85e-11ea-86ed-1e92c54cb1e9.png" height="400" alt="arcWelder1">
 arcWelder2 | <img src="https://user-images.githubusercontent.com/2163967/87836509-56fb1d00-c85e-11ea-98e5-7721eb14adb9.png" height="400" alt="arcWelder2">
 arcWelder3 | <img src="https://user-images.githubusercontent.com/2163967/87836510-5793b380-c85e-11ea-8e7d-65c43109f407.png" height="400" alt="arcWelder3">
 arcWelder4 | <img src="https://user-images.githubusercontent.com/2163967/87836511-5793b380-c85e-11ea-8199-217b32046177.png" height="400" alt="arcWelder4">
 arcWelder5 | <img src="https://user-images.githubusercontent.com/2163967/87836512-5793b380-c85e-11ea-983a-812cdf09f929.png" height="400" alt="arcWelder5">
-Artifact_Key | <img src="https://user-images.githubusercontent.com/2163967/87832749-a9cfd700-c854-11ea-8cda-396b013e3bee.png" height="400" alt="Artifact_Key">
+Artifact_Key | <img src="https://user-images.githubusercontent.com/2163967/93549005-73870480-f936-11ea-8af5-26b3e93bdf0e.png" height="400" alt="Artifact_Key">
 Artifact01 | <img src="https://user-images.githubusercontent.com/2163967/88138198-3531cb00-cbbb-11ea-9c95-a20905228e32.png" height="400" alt="Artifact01">
 Artifact02 | <img src="https://user-images.githubusercontent.com/2163967/88138199-35ca6180-cbbb-11ea-8533-96770d730851.png" height="400" alt="Artifact02">
 Artifact03 | <img src="https://user-images.githubusercontent.com/2163967/88138200-35ca6180-cbbb-11ea-84eb-95995b0358db.png" height="400" alt="Artifact03">
@@ -42,13 +42,13 @@ Artifact05 | <img src="https://user-images.githubusercontent.com/2163967/8813820
 Artifact06 | <img src="https://user-images.githubusercontent.com/2163967/88138203-35ca6180-cbbb-11ea-909c-ff6152ebdcbc.png" height="400" alt="Artifact06">
 Artifact07 | <img src="https://user-images.githubusercontent.com/2163967/88138204-3662f800-cbbb-11ea-926a-9923e5299111.png" height="400" alt="Artifact07">
 Artifact08 | <img src="https://user-images.githubusercontent.com/2163967/88138205-3662f800-cbbb-11ea-8f5e-577e9528342b.png" height="400" alt="Artifact08">
-ArtifactBase | <img src="https://user-images.githubusercontent.com/2163967/87832768-afc5b800-c854-11ea-92f8-8b8cb94c862d.png" height="400" alt="ArtifactBase">
+ArtifactBase | <img src="https://user-images.githubusercontent.com/2163967/93549007-73870480-f936-11ea-844c-f212a82447a3.png" height="400" alt="ArtifactBase">
 balljump | <img src="https://user-images.githubusercontent.com/2163967/87832769-afc5b800-c854-11ea-9c26-d1b21e895043.png" height="400" alt="balljump">
 balljump_ray | <img src="https://user-images.githubusercontent.com/2163967/87832770-afc5b800-c854-11ea-9423-25e70b46768c.png" height="400" alt="balljump_ray">
 BarbedWarWasp | <img src="https://user-images.githubusercontent.com/2163967/87832771-afc5b800-c854-11ea-91ff-7386ecc52035.png" height="400" alt="BarbedWarWasp"><br><a href="https://user-images.githubusercontent.com/2163967/87858031-33d17b80-c8f9-11ea-87f3-040a26edb4e1.png"><img src="https://user-images.githubusercontent.com/2163967/87858031-33d17b80-c8f9-11ea-87f3-040a26edb4e1.png" height="150" alt="BarbedWarWasp recolors"></a>
 BigEyeBall | <img src="https://user-images.githubusercontent.com/2163967/87832955-2cf12d00-c855-11ea-8b2d-c1fbb8d36147.png" height="400" alt="BigEyeBall">
 BigEyeNest | <img src="https://user-images.githubusercontent.com/2163967/87832956-2cf12d00-c855-11ea-867f-83c8a04c2a60.png" height="400" alt="BigEyeNest">
-BigEyeShield* | <img src="https://user-images.githubusercontent.com/2163967/87832957-2cf12d00-c855-11ea-8055-bb03ab139ce4.png" height="400" alt="BigEyeShield">
+BigEyeShield | <img src="https://user-images.githubusercontent.com/2163967/93549008-73870480-f936-11ea-911c-e770f7949eb0.png" height="400" alt="BigEyeShield">
 BigEyeSynapse_01 | <img src="https://user-images.githubusercontent.com/2163967/87836521-59f60d80-c85e-11ea-9caa-9285e6ede34f.png" height="400" alt="BigEyeSynapse_01">
 BigEyeSynapse_02 | <img src="https://user-images.githubusercontent.com/2163967/87836522-59f60d80-c85e-11ea-8ffa-d3f9273235b0.png" height="400" alt="BigEyeSynapse_02">
 BigEyeSynapse_03 | <img src="https://user-images.githubusercontent.com/2163967/87836524-59f60d80-c85e-11ea-983e-a14d4ae9af28.png" height="400" alt="BigEyeSynapse_03">
@@ -65,23 +65,23 @@ cylBossLaserG | <img src="https://user-images.githubusercontent.com/2163967/8783
 cylBossLaserY | <img src="https://user-images.githubusercontent.com/2163967/87836528-5a8ea400-c85e-11ea-9616-edee4fe3eb36.png" height="400" alt="cylBossLaserY">
 cylinderbase | <img src="https://user-images.githubusercontent.com/2163967/87832981-34b0d180-c855-11ea-9c3c-dadcd05e71a0.png" height="400" alt="cylinderbase">
 CylinderBoss | <img src="https://user-images.githubusercontent.com/2163967/87832982-34b0d180-c855-11ea-89fc-684aa564c812.png" height="400" alt="CylinderBoss">
-CylinderBossEye* | <img src="https://user-images.githubusercontent.com/2163967/87832986-37abc200-c855-11ea-8077-83eaaa3b8bf9.png" height="400" alt="CylinderBossEye">
+CylinderBossEye | <img src="https://user-images.githubusercontent.com/2163967/93549009-741f9b00-f936-11ea-85ee-3e19077ddefe.png" height="400" alt="CylinderBossEye">
 deathParticle | <img src="https://user-images.githubusercontent.com/2163967/87832987-37abc200-c855-11ea-9f3a-80a4166b7925.png" height="400" alt="deathParticle">
 deepspace | <img src="https://user-images.githubusercontent.com/2163967/87832988-37abc200-c855-11ea-9c4a-1c5a5bc5f271.png" height="400" alt="deepspace">
 Door_Unit4_RM1 | <img src="https://user-images.githubusercontent.com/2163967/87832989-37abc200-c855-11ea-8d0c-c27fea660af5.png" height="400" alt="Door_Unit4_RM1">
 DripStank_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87832992-3b3f4900-c855-11ea-825d-158b21a6ca67.png" height="400" alt="DripStank_lod0">
 ElectroField1 | <img src="https://user-images.githubusercontent.com/2163967/87832993-3b3f4900-c855-11ea-98b1-7ad7e5bb7e8f.png" height="400" alt="ElectroField1">
-electroTrail* | <img src="https://user-images.githubusercontent.com/2163967/87832994-3bd7df80-c855-11ea-9097-ab7e5d33cb6c.png" height="400" alt="electroTrail">
+electroTrail | <img src="https://user-images.githubusercontent.com/2163967/93549010-741f9b00-f936-11ea-8a9e-4d0f0335d053.png" height="400" alt="electroTrail">
 Elevator | <img src="https://user-images.githubusercontent.com/2163967/87832995-3bd7df80-c855-11ea-88d1-a9d5144c09a1.png" height="400" alt="Elevator">
-EnemySpawner | <img src="https://user-images.githubusercontent.com/2163967/87832996-3c707600-c855-11ea-840f-b54e210163bc.png" height="400" alt="EnemySpawner">
+EnemySpawner | <img src="https://user-images.githubusercontent.com/2163967/93549011-741f9b00-f936-11ea-991f-c4fe65884dd7.png" height="400" alt="EnemySpawner">
 energyBeam | <img src="https://user-images.githubusercontent.com/2163967/88707292-0e562600-d0e0-11ea-86ec-4b0dff4964dd.png" height="400" alt="energyBeam">
-filter* | <img src="https://user-images.githubusercontent.com/2163967/87833006-409c9380-c855-11ea-8eb1-6ff2b7906c56.png" height="400" alt="filter">
+filter | <img src="https://user-images.githubusercontent.com/2163967/93549012-741f9b00-f936-11ea-800d-1b02ad49e36c.png" height="400" alt="filter">
 flagbase_bounty | <img src="https://user-images.githubusercontent.com/2163967/87885122-6a82c100-c9e1-11ea-8708-aecb5779d764.png" height="400" alt="flagbase_bounty">
 flagbase_cap | <img src="https://user-images.githubusercontent.com/2163967/87885121-69ea2a80-c9e1-11ea-8766-7c69a471bc6f.png" height="400" alt="flagbase_cap">
 flagbase_ctf | <img src="https://user-images.githubusercontent.com/2163967/87833009-409c9380-c855-11ea-918a-afc206c1b1d6.png" height="400" alt="flagbase_ctf"><br><a href="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png"><img src="https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png" height="150" alt="flagbase_ctf recolors"></a>
 ForceField | <img src="https://user-images.githubusercontent.com/2163967/87833015-44301a80-c855-11ea-984c-0508e14620ff.png" height="400" alt="ForceField"><br><a href="https://user-images.githubusercontent.com/2163967/88138460-b4270380-cbbb-11ea-8ea8-72d2d347b3c5.png"><img src="https://user-images.githubusercontent.com/2163967/88138460-b4270380-cbbb-11ea-8ea8-72d2d347b3c5.png" height="150" alt="ForceField recolors"></a>
 ForceFieldLock | <img src="https://user-images.githubusercontent.com/2163967/87833016-44301a80-c855-11ea-83c7-d65abd6c21bd.png" height="400" alt="ForceFieldLock">
-furlEffect* | <img src="https://user-images.githubusercontent.com/2163967/87833018-44301a80-c855-11ea-8872-15c7a3298912.png" height="400" alt="furlEffect">
+furlEffect | <img src="https://user-images.githubusercontent.com/2163967/93549013-74b83180-f936-11ea-97e7-de9c5bebbc93.png" height="400" alt="furlEffect">
 geemer | <img src="https://user-images.githubusercontent.com/2163967/87833019-44301a80-c855-11ea-849a-82fc38fdd0a7.png" height="400" alt="geemer">
 Generic_Console | <img src="https://user-images.githubusercontent.com/2163967/87833021-44c8b100-c855-11ea-80ac-a3a59e408e54.png" height="400" alt="Generic_Console">
 Generic_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87833050-514d0980-c855-11ea-9fcd-afde4e2a77ca.png" height="400" alt="Generic_Monitor">
@@ -113,10 +113,10 @@ gunSmoke | <img src="https://user-images.githubusercontent.com/2163967/87833121-
 Ice_Console | <img src="https://user-images.githubusercontent.com/2163967/87833122-67f36080-c855-11ea-8268-56ec7ab15a0e.png" height="400" alt="Ice_Console">
 Ice_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87833123-67f36080-c855-11ea-9d4e-964f685504de.png" height="400" alt="Ice_Monitor">
 Ice_Power | <img src="https://user-images.githubusercontent.com/2163967/87833124-688bf700-c855-11ea-9223-0f2db808a0a9.png" height="400" alt="Ice_Power">
-Ice_Scanner | <img src="https://user-images.githubusercontent.com/2163967/87833125-688bf700-c855-11ea-98a2-248fc04cd8bf.png" height="400" alt="Ice_Scanner">
+Ice_Scanner | <img src="https://user-images.githubusercontent.com/2163967/93549023-75e95e80-f936-11ea-92b8-f66025777692.png" height="400" alt="Ice_Scanner">
 Ice_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833131-6aee5100-c855-11ea-8453-2e33c16c7995.png" height="400" alt="Ice_Switch">
 iceShard | <img src="https://user-images.githubusercontent.com/2163967/87833132-6aee5100-c855-11ea-9f9f-ce89f90260bd.png" height="400" alt="iceShard">
-iceWave* | <img src="https://user-images.githubusercontent.com/2163967/87833134-6b86e780-c855-11ea-964e-c80dc70b8d77.png" height="400" alt="iceWave">
+iceWave | <img src="https://user-images.githubusercontent.com/2163967/93549014-74b83180-f936-11ea-9ace-0fcfbbf00d17.png" height="400" alt="iceWave">
 items_base | <img src="https://user-images.githubusercontent.com/2163967/87885123-6a82c100-c9e1-11ea-84e6-7a93b80b5e44.png" height="400" alt="items_base">
 JumpPad | <img src="https://user-images.githubusercontent.com/2163967/87833136-6b86e780-c855-11ea-9482-ab54d0cb363d.png" height="400" alt="JumpPad">
 JumpPad_Alimbic | <img src="https://user-images.githubusercontent.com/2163967/87833146-6e81d800-c855-11ea-8c3b-000096a79f48.png" height="400" alt="JumpPad_Alimbic">
@@ -135,17 +135,17 @@ koth_terminal | <img src="https://user-images.githubusercontent.com/2163967/8783
 Lava_Console | <img src="https://user-images.githubusercontent.com/2163967/87833169-75a8e600-c855-11ea-9999-c8af49cb1470.png" height="400" alt="Lava_Console">
 Lava_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87833170-75a8e600-c855-11ea-9251-dfd1c8523170.png" height="400" alt="Lava_Monitor">
 Lava_Power | <img src="https://user-images.githubusercontent.com/2163967/87833177-78a3d680-c855-11ea-9955-c5bd4eab4436.png" height="400" alt="Lava_Power">
-Lava_Scanner | <img src="https://user-images.githubusercontent.com/2163967/87833178-78a3d680-c855-11ea-8013-819daea637aa.png" height="400" alt="Lava_Scanner">
+Lava_Scanner | <img src="https://user-images.githubusercontent.com/2163967/93549015-74b83180-f936-11ea-812e-2aaf3b5976af.png" height="400" alt="Lava_Scanner">
 Lava_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833180-793c6d00-c855-11ea-9969-e7bac8e38e96.png" height="400" alt="Lava_Switch">
 LavaDemon | <img src="https://user-images.githubusercontent.com/2163967/87833181-793c6d00-c855-11ea-8361-9b4305e83739.png" height="400" alt="LavaDemon"><br><a href="https://user-images.githubusercontent.com/2163967/87858045-3633d580-c8f9-11ea-9371-2033fa6ed9eb.png"><img src="https://user-images.githubusercontent.com/2163967/87858045-3633d580-c8f9-11ea-9371-2033fa6ed9eb.png" height="150" alt="LavaDemon recolors"></a>
 lines | <img src="https://user-images.githubusercontent.com/2163967/87833182-793c6d00-c855-11ea-9c1f-b3131edff934.png" height="400" alt="lines">
 MoverTest | <img src="https://user-images.githubusercontent.com/2163967/87833188-7c375d80-c855-11ea-9729-61e7ed597a65.png" height="400" alt="MoverTest">
-nox_ice | <img src="https://user-images.githubusercontent.com/2163967/87833189-7ccff400-c855-11ea-9592-510bdea44df7.png" height="400" alt="nox_ice">
+nox_ice | <img src="https://user-images.githubusercontent.com/2163967/93549016-74b83180-f936-11ea-810a-479c218e5763.png" height="400" alt="nox_ice">
 Nox_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833190-7ccff400-c855-11ea-8345-e684e8732587.png" height="400" alt="Nox_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858046-36cc6c00-c8f9-11ea-9e9f-d2556c4320ab.png"><img src="https://user-images.githubusercontent.com/2163967/87858046-36cc6c00-c8f9-11ea-9e9f-d2556c4320ab.png" height="150" alt="Nox_lod0 recolors"></a>
 Nox_lod1 | <img src="https://user-images.githubusercontent.com/2163967/87833191-7ccff400-c855-11ea-9613-c94c4a652768.png" height="400" alt="Nox_lod1"><br><a href="https://user-images.githubusercontent.com/2163967/87858047-36cc6c00-c8f9-11ea-98e4-b1495dd72309.png"><img src="https://user-images.githubusercontent.com/2163967/87858047-36cc6c00-c8f9-11ea-98e4-b1495dd72309.png" height="150" alt="Nox_lod1 recolors"></a>
 NoxAlt_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833192-7ccff400-c855-11ea-98b3-23d08882036d.png" height="400" alt="NoxAlt_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858048-36cc6c00-c8f9-11ea-899a-6783260a31a3.png"><img src="https://user-images.githubusercontent.com/2163967/87858048-36cc6c00-c8f9-11ea-899a-6783260a31a3.png" height="150" alt="NoxAlt_lod0 recolors"></a>
 NoxGun | <img src="https://user-images.githubusercontent.com/2163967/87833194-7f324e00-c855-11ea-8f38-a507d5f5b96c.png" height="400" alt="NoxGun"><br><a href="https://user-images.githubusercontent.com/2163967/87858049-36cc6c00-c8f9-11ea-96d3-b1ae85f1c178.png"><img src="https://user-images.githubusercontent.com/2163967/87858049-36cc6c00-c8f9-11ea-96d3-b1ae85f1c178.png" height="150" alt="NoxGun recolors"></a>
-Octolith | <img src="https://user-images.githubusercontent.com/2163967/87833195-7f324e00-c855-11ea-9329-39b1512b638f.png" height="400" alt="Octolith">
+Octolith | <img src="https://user-images.githubusercontent.com/2163967/93549017-7550c800-f936-11ea-85a3-0a4da18674ac.png" height="400" alt="Octolith">
 octolith_ctf | <img src="https://user-images.githubusercontent.com/2163967/88448889-4a536780-ce10-11ea-8003-f05fb0d3a99b.png" height="400" alt="octolith_ctf"><br><a href="https://user-images.githubusercontent.com/2163967/88448890-4c1d2b00-ce10-11ea-85cd-624fc7b7040f.png"><img src="https://user-images.githubusercontent.com/2163967/88448890-4c1d2b00-ce10-11ea-85cd-624fc7b7040f.png" height="150" alt="octolith_ctf recolors"></a>
 octolith_simple | <img src="https://user-images.githubusercontent.com/2163967/87833198-7fcae480-c855-11ea-8217-91bf704e0fd5.png" height="400" alt="octolith_simple">
 particles | <img src="https://user-images.githubusercontent.com/2163967/87833201-822d3e80-c855-11ea-92d5-9ebb8abbfb34.png" height="400" alt="particles">
@@ -153,7 +153,7 @@ particles2 | <img src="https://user-images.githubusercontent.com/2163967/8783320
 pick_ammo_green | <img src="https://user-images.githubusercontent.com/2163967/87833203-82c5d500-c855-11ea-8464-753dc8bb2d69.png" height="400" alt="pick_ammo_green">
 pick_ammo_orange | <img src="https://user-images.githubusercontent.com/2163967/87833204-82c5d500-c855-11ea-8a5c-78efe3273d7f.png" height="400" alt="pick_ammo_orange">
 pick_dblDamage | <img src="https://user-images.githubusercontent.com/2163967/87833206-82c5d500-c855-11ea-9f18-5b694fb83788.png" height="400" alt="pick_dblDamage">
-pick_deathball | <img src="https://user-images.githubusercontent.com/2163967/87833211-848f9880-c855-11ea-9b03-27579a0a576c.png" height="400" alt="pick_deathball">
+pick_deathball | <img src="https://user-images.githubusercontent.com/2163967/93549018-7550c800-f936-11ea-938b-3dac90eaabb4.png" height="400" alt="pick_deathball">
 pick_health_A | <img src="https://user-images.githubusercontent.com/2163967/87833212-848f9880-c855-11ea-9179-0a8324242bed.png" height="400" alt="pick_health_A">
 pick_health_B | <img src="https://user-images.githubusercontent.com/2163967/87833214-85282f00-c855-11ea-8c5f-ad8ff2c98d9a.png" height="400" alt="pick_health_B">
 pick_health_C | <img src="https://user-images.githubusercontent.com/2163967/87833216-85282f00-c855-11ea-875d-6b817d8cfefe.png" height="400" alt="pick_health_C">
@@ -163,12 +163,12 @@ pick_wpn_electro | <img src="https://user-images.githubusercontent.com/2163967/8
 pick_wpn_ghostbuster | <img src="https://user-images.githubusercontent.com/2163967/88138859-82fb0300-cbbc-11ea-8f17-4e05310fb329.png" height="400" alt="pick_wpn_ghostbuster">
 pick_wpn_gorea | <img src="https://user-images.githubusercontent.com/2163967/88138860-82fb0300-cbbc-11ea-8d51-bfbbf672e77c.png" height="400" alt="pick_wpn_gorea">
 pick_wpn_jackhammer | <img src="https://user-images.githubusercontent.com/2163967/87833226-88231f80-c855-11ea-9f61-051840baea87.png" height="400" alt="pick_wpn_jackhammer">
-pick_wpn_missile | <img src="https://user-images.githubusercontent.com/2163967/87833231-8a857980-c855-11ea-987c-3c5279da9b84.png" height="400" alt="pick_wpn_missile">
+pick_wpn_missile | <img src="https://user-images.githubusercontent.com/2163967/93549020-7550c800-f936-11ea-80d4-6b944e62d6ef.png" height="400" alt="pick_wpn_missile">
 pick_wpn_mortar | <img src="https://user-images.githubusercontent.com/2163967/88138854-82626c80-cbbc-11ea-9e23-32dc1915203d.png" height="400" alt="pick_wpn_mortar">
 pick_wpn_shotgun | <img src="https://user-images.githubusercontent.com/2163967/87833234-8b1e1000-c855-11ea-919e-9db060b7ec01.png" height="400" alt="pick_wpn_shotgun">
 pick_wpn_snipergun | <img src="https://user-images.githubusercontent.com/2163967/87833235-8b1e1000-c855-11ea-97c2-0e1816d8e007.png" height="400" alt="pick_wpn_snipergun">
 PickUp_AmmoExp | <img src="https://user-images.githubusercontent.com/2163967/87833236-8b1e1000-c855-11ea-92a9-62cd645920eb.png" height="400" alt="PickUp_AmmoExp">
-PickUp_EnergyExp | <img src="https://user-images.githubusercontent.com/2163967/87833237-8b1e1000-c855-11ea-9be6-f6300e46b37b.png" height="400" alt="PickUp_EnergyExp">
+PickUp_EnergyExp | <img src="https://user-images.githubusercontent.com/2163967/93549021-7550c800-f936-11ea-9573-5ddc9bb723f6.png" height="400" alt="PickUp_EnergyExp">
 PickUp_MissileExp | <img src="https://user-images.githubusercontent.com/2163967/87833240-8bb6a680-c855-11ea-83c9-ff671eec2b94.png" height="400" alt="PickUp_MissileExp">
 pillar | <img src="https://user-images.githubusercontent.com/2163967/87833241-8bb6a680-c855-11ea-8410-ed9591fe42e4.png" height="400" alt="pillar">
 piston_gorealand | <img src="https://user-images.githubusercontent.com/2163967/87833242-8bb6a680-c855-11ea-8535-b90f3da6e725.png" height="400" alt="piston_gorealand">
@@ -186,12 +186,12 @@ quads | <img src="https://user-images.githubusercontent.com/2163967/87833261-8fe
 Ruins_Console | <img src="https://user-images.githubusercontent.com/2163967/87833267-91ac8780-c855-11ea-89df-d8331a8d9648.png" height="400" alt="Ruins_Console">
 Ruins_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87833268-91ac8780-c855-11ea-887e-2220c90463ad.png" height="400" alt="Ruins_Monitor">
 Ruins_Power | <img src="https://user-images.githubusercontent.com/2163967/87833269-92451e00-c855-11ea-8d23-a0e2cbb98201.png" height="400" alt="Ruins_Power">
-Ruins_Scanner | <img src="https://user-images.githubusercontent.com/2163967/87833271-92451e00-c855-11ea-93b4-913baba2c6e9.png" height="400" alt="Ruins_Scanner">
+Ruins_Scanner | <img src="https://user-images.githubusercontent.com/2163967/93549022-75e95e80-f936-11ea-8ae2-8ed0e853c906.png" height="400" alt="Ruins_Scanner">
 Ruins_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833272-92451e00-c855-11ea-8db4-b3ecb1a2c57a.png" height="400" alt="Ruins_Switch">
-samus_ice | <img src="https://user-images.githubusercontent.com/2163967/87833273-92ddb480-c855-11ea-8f93-21327087ad08.png" height="400" alt="samus_ice">
+samus_ice | <img src="https://user-images.githubusercontent.com/2163967/93549024-75e95e80-f936-11ea-92ec-b6e6ef6853db.png" height="400" alt="samus_ice">
 Samus_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833274-92ddb480-c855-11ea-96dc-2792fbc1b54e.png" height="400" alt="Samus_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858052-38962f80-c8f9-11ea-8490-569e6f11d68b.png"><img src="https://user-images.githubusercontent.com/2163967/87858052-38962f80-c8f9-11ea-8490-569e6f11d68b.png" height="150" alt="Samus_lod0 recolors"></a>
 Samus_lod1 | <img src="https://user-images.githubusercontent.com/2163967/87833276-92ddb480-c855-11ea-8ac3-c4b8f715e835.png" height="400" alt="Samus_lod1"><br><a href="https://user-images.githubusercontent.com/2163967/87858053-38962f80-c8f9-11ea-8bfa-42f67e1a165a.png"><img src="https://user-images.githubusercontent.com/2163967/87858053-38962f80-c8f9-11ea-8bfa-42f67e1a165a.png" height="150" alt="Samus_lod1 recolors"></a>
-SamusAlt_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833277-92ddb480-c855-11ea-8c09-27ecb7698065.png" height="400" alt="SamusAlt_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858054-392ec600-c8f9-11ea-82da-492768353860.png"><img src="https://user-images.githubusercontent.com/2163967/87858054-392ec600-c8f9-11ea-82da-492768353860.png" height="150" alt="SamusAlt_lod0 recolors"></a>
+SamusAlt_lod0 | <img src="https://user-images.githubusercontent.com/2163967/93549026-7681f500-f936-11ea-920b-19646da06311.png" height="400" alt="SamusAlt_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858054-392ec600-c8f9-11ea-82da-492768353860.png"><img src="https://user-images.githubusercontent.com/2163967/93549027-7681f500-f936-11ea-8a54-c20ac2cf4ae6.png" height="150" alt="SamusAlt_lod0 recolors"></a>
 SamusGun | <img src="https://user-images.githubusercontent.com/2163967/87833278-92ddb480-c855-11ea-9892-2fd5df76a75d.png" height="400" alt="SamusGun"><br><a href="https://user-images.githubusercontent.com/2163967/87858055-392ec600-c8f9-11ea-90cb-ec76fc7e8779.png"><img src="https://user-images.githubusercontent.com/2163967/87858055-392ec600-c8f9-11ea-90cb-ec76fc7e8779.png" height="150" alt="SamusGun recolors"></a>
 SamusShip | <img src="https://user-images.githubusercontent.com/2163967/87833280-95400e80-c855-11ea-80de-dd9be2591ef9.png" height="400" alt="SamusShip">
 SecretSwitch | <img src="https://user-images.githubusercontent.com/2163967/87833281-95400e80-c855-11ea-87be-56cc1f16b270.png" height="400" alt="SecretSwitch"><br><a href="https://user-images.githubusercontent.com/2163967/87858056-392ec600-c8f9-11ea-850e-aec5d7b22e8f.png"><img src="https://user-images.githubusercontent.com/2163967/87858056-392ec600-c8f9-11ea-850e-aec5d7b22e8f.png" height="150" alt="SecretSwitch recolors"></a>
@@ -199,11 +199,11 @@ shriekbat | <img src="https://user-images.githubusercontent.com/2163967/87833282
 slots* | <img src="https://user-images.githubusercontent.com/2163967/87833283-95400e80-c855-11ea-9f13-4c713e71a424.png" height="400" alt="slots">
 smasher | <img src="https://user-images.githubusercontent.com/2163967/87833284-95d8a500-c855-11ea-83c4-3a0a5ad4357d.png" height="400" alt="smasher">
 sniperBeam | <img src="https://user-images.githubusercontent.com/2163967/87833285-95d8a500-c855-11ea-8c0b-b344331951ed.png" height="400" alt="sniperBeam">
-SniperTarget | <img src="https://user-images.githubusercontent.com/2163967/87833286-95d8a500-c855-11ea-947d-a117a8d6062a.png" height="400" alt="SniperTarget">
+SniperTarget | <img src="https://user-images.githubusercontent.com/2163967/93549028-7681f500-f936-11ea-9cce-fc9fc28b5d47.png" height="400" alt="SniperTarget">
 SphinkTick_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833289-96713b80-c855-11ea-8d40-93dbd8b702fd.png" height="400" alt="SphinkTick_lod0">
 Spire_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833290-96713b80-c855-11ea-879b-90cee4330391.png" height="400" alt="Spire_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858057-392ec600-c8f9-11ea-94a6-b381af35af50.png"><img src="https://user-images.githubusercontent.com/2163967/87858057-392ec600-c8f9-11ea-94a6-b381af35af50.png" height="150" alt="Spire_lod0 recolors"></a>
 Spire_lod1 | <img src="https://user-images.githubusercontent.com/2163967/87833292-96713b80-c855-11ea-8599-be6c4f42d817.png" height="400" alt="Spire_lod1"><br><a href="https://user-images.githubusercontent.com/2163967/87858059-39c75c80-c8f9-11ea-986b-96d44cf76fe6.png"><img src="https://user-images.githubusercontent.com/2163967/87858059-39c75c80-c8f9-11ea-986b-96d44cf76fe6.png" height="150" alt="Spire_lod1 recolors"></a>
-SpireAlt_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833294-98d39580-c855-11ea-88d4-058230a464c3.png" height="400" alt="SpireAlt_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858060-39c75c80-c8f9-11ea-9c29-314fd4270506.png"><img src="https://user-images.githubusercontent.com/2163967/87858060-39c75c80-c8f9-11ea-9c29-314fd4270506.png" height="150" alt="SpireAlt_lod0 recolors"></a>
+SpireAlt_lod0 | <img src="https://user-images.githubusercontent.com/2163967/93549029-7681f500-f936-11ea-97cf-1a21cda8db70.png" height="400" alt="SpireAlt_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858060-39c75c80-c8f9-11ea-9c29-314fd4270506.png"><img src="https://user-images.githubusercontent.com/2163967/93549030-771a8b80-f936-11ea-9bb9-60ea4bc7ab21.png" height="150" alt="SpireAlt_lod0 recolors"></a>
 SpireGun | <img src="https://user-images.githubusercontent.com/2163967/87833295-98d39580-c855-11ea-96e4-dd70489ce395.png" height="400" alt="SpireGun"><br><a href="https://user-images.githubusercontent.com/2163967/87858061-3af88980-c8f9-11ea-95c8-70f1e10286d7.png"><img src="https://user-images.githubusercontent.com/2163967/87858061-3af88980-c8f9-11ea-95c8-70f1e10286d7.png" height="150" alt="SpireGun recolors"></a>
 splashRing | <img src="https://user-images.githubusercontent.com/2163967/87833296-98d39580-c855-11ea-933d-36f07e446cd3.png" height="400" alt="splashRing">
 Switch | <img src="https://user-images.githubusercontent.com/2163967/87833297-98d39580-c855-11ea-8e1c-3b60095c02b8.png" height="400" alt="Switch">
@@ -215,7 +215,7 @@ SyluxShip | <img src="https://user-images.githubusercontent.com/2163967/87833303
 SyluxTurret | <img src="https://user-images.githubusercontent.com/2163967/87833304-9a04c280-c855-11ea-89df-683d70f33bdf.png" height="400" alt="SyluxTurret">
 TearParticle | <img src="https://user-images.githubusercontent.com/2163967/87833311-9bce8600-c855-11ea-99d4-35955b5488a7.png" height="400" alt="TearParticle">
 Teleporter | <img src="https://user-images.githubusercontent.com/2163967/87833312-9c671c80-c855-11ea-9d04-7672a5a65ec7.png" height="400" alt="Teleporter"><br><a href="https://user-images.githubusercontent.com/2163967/87858066-3b912000-c8f9-11ea-98ff-eef87ee34adc.png"><img src="https://user-images.githubusercontent.com/2163967/87858066-3b912000-c8f9-11ea-98ff-eef87ee34adc.png" height="150" alt="Teleporter recolors"></a>
-TeleporterMP | <img src="https://user-images.githubusercontent.com/2163967/87833313-9c671c80-c855-11ea-88b6-58fe63707085.png" height="400" alt="TeleporterMP">
+TeleporterMP | <img src="https://user-images.githubusercontent.com/2163967/93549031-771a8b80-f936-11ea-8c56-f7bc6091d479.png" height="400" alt="TeleporterMP">
 TeleporterSmall | <img src="https://user-images.githubusercontent.com/2163967/87833315-9c671c80-c855-11ea-9aa1-b5f490ceec13.png" height="400" alt="TeleporterSmall"><br><a href="https://user-images.githubusercontent.com/2163967/87858067-3c29b680-c8f9-11ea-8b29-fab1e32e26db.png"><img src="https://user-images.githubusercontent.com/2163967/87858067-3c29b680-c8f9-11ea-8b29-fab1e32e26db.png" height="150" alt="TeleporterSmall recolors"></a>
 Temroid_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833316-9c671c80-c855-11ea-8aa0-ec4fd66b69e4.png" height="400" alt="Temroid_lod0">
 ThinDoorLock | <img src="https://user-images.githubusercontent.com/2163967/87833317-9cffb300-c855-11ea-8e3e-cc814cdb760f.png" height="400" alt="ThinDoorLock">
@@ -252,7 +252,7 @@ unit4_mover4 | <img src="https://user-images.githubusercontent.com/2163967/87833
 unit4_platform1 | <img src="https://user-images.githubusercontent.com/2163967/87833359-a5f08480-c855-11ea-8b6d-1e7c85e28424.png" height="400" alt="unit4_platform1">
 unit4_tp1_artifact_wo* | <img src="https://user-images.githubusercontent.com/2163967/87833360-a5f08480-c855-11ea-9202-72401763116d.png" height="400" alt="unit4_tp1_artifact_wo">
 unit4_tp2_artifact_wo* | <img src="https://user-images.githubusercontent.com/2163967/87833361-a5f08480-c855-11ea-9b0f-81e592e6afa3.png" height="400" alt="unit4_tp2_artifact_wo">
-WallSwitch | <img src="https://user-images.githubusercontent.com/2163967/87833362-a5f08480-c855-11ea-9847-cd1bfe584ffc.png" height="400" alt="WallSwitch">
+WallSwitch | <img src="https://user-images.githubusercontent.com/2163967/93549032-771a8b80-f936-11ea-9a05-ccc8c62fda3e.png" height="400" alt="WallSwitch">
 warwasp_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833363-a6891b00-c855-11ea-8521-e80035487fa6.png" height="400" alt="warwasp_lod0">
 Weavel_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833367-a9840b80-c855-11ea-92f4-394729e9d206.png" height="400" alt="Weavel_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858074-3df37a00-c8f9-11ea-8168-5033b95fcf75.png"><img src="https://user-images.githubusercontent.com/2163967/87858074-3df37a00-c8f9-11ea-8168-5033b95fcf75.png" height="150" alt="Weavel_lod0 recolors"></a>
 Weavel_lod1 | <img src="https://user-images.githubusercontent.com/2163967/87833368-aa1ca200-c855-11ea-8a0d-3b2de4a3e61a.png" height="400" alt="Weavel_lod1"><br><a href="https://user-images.githubusercontent.com/2163967/87858075-3df37a00-c8f9-11ea-8c40-14aaf12bfd87.png"><img src="https://user-images.githubusercontent.com/2163967/87858075-3df37a00-c8f9-11ea-8c40-14aaf12bfd87.png" height="150" alt="Weavel_lod1 recolors"></a>
