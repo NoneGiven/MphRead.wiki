@@ -9,7 +9,7 @@ bomb | <img src="https://user-images.githubusercontent.com/2163967/93549033-771a
 bombLite | <img src="https://user-images.githubusercontent.com/2163967/93549035-771a8b80-f936-11ea-96ab-1f2d43063c7c.png" height="400" alt="bombLite">
 bombStart | <img src="https://user-images.githubusercontent.com/2163967/93549037-77b32200-f936-11ea-91b7-2eea7408b7e6.png" height="400" alt="bombStart">
 bombStartLite | <img src="https://user-images.githubusercontent.com/2163967/93549038-77b32200-f936-11ea-8e97-86dad215092f.png" height="400" alt="bombStartLite">
-bombStartLiter | <img src="https://user-images.githubusercontent.com/2163967/93549039-77b32200-f936-11ea-9210-27b21bcbca8d.png" height="400" alt="bombStartLiter">
+bombStartLiter | <img src="https://user-images.githubusercontent.com/2163967/93549775-096f5f00-f938-11ea-9750-587a45c98e0b.png" height="400" alt="bombStartLiter">
 dashEffect | <img src="https://user-images.githubusercontent.com/2163967/87835894-7a24cd00-c85c-11ea-87cd-3bd2f75f415f.png" height="400" alt="dashEffect">
 door | <img src="https://user-images.githubusercontent.com/2163967/87835895-7a24cd00-c85c-11ea-8b93-4e6d858d6394.png" height="400" alt="door">
 door2 | <img src="https://user-images.githubusercontent.com/2163967/87835896-7a24cd00-c85c-11ea-831a-61c2602d2c05.png" height="400" alt="door2">
