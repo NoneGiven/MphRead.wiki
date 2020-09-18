@@ -350,12 +350,12 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 1 | Shooting charged beam
 2 | Charging beam
 3 | Idle
-4 | 
+4 | Transition from shooting to missiles closed?
 5 | Fully charged Missile
 6 | Charging Missile
 7 | Missiles closing
 8 | Missiles opening
-9 | 
+9 | Transition from shooting to missiles open?
 10 | Shooting Missile
 11 | Put away/take out
 12 | Shooting uncharged beam
