@@ -49,7 +49,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
 0x53C | 0x020DB570 | 1 | byte | Bomb refill timer
 0x53D | 0x020DB571 | 1 | byte | Bomb count
-0x55C | 0x020DB590 | 284 | CameraInfo | Camera info struct (maybe)
+0x55C | 0x020DB590 | 284 | CameraInfo | Camera info struct
 0x694 | 0x020DB6C8 | 31 | struct | Light info
 0x6C0 | 0x020DB6F4 | 4 | uint | Last jump pad pointer
 0x708 | 0x020DB73C | 1 | byte | Various alt form values?
