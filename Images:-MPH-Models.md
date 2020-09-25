@@ -250,8 +250,8 @@ unit4_mover2 | <img src="https://user-images.githubusercontent.com/2163967/87833
 unit4_mover3 | <img src="https://user-images.githubusercontent.com/2163967/87833356-a557ee00-c855-11ea-84ac-0128280d0cec.png" height="400" alt="unit4_mover3">
 unit4_mover4 | <img src="https://user-images.githubusercontent.com/2163967/87833358-a557ee00-c855-11ea-8913-475736fb69e6.png" height="400" alt="unit4_mover4">
 unit4_platform1 | <img src="https://user-images.githubusercontent.com/2163967/87833359-a5f08480-c855-11ea-8b6d-1e7c85e28424.png" height="400" alt="unit4_platform1">
-unit4_tp1_artifact_wo* | <img src="https://user-images.githubusercontent.com/2163967/87833360-a5f08480-c855-11ea-9202-72401763116d.png" height="400" alt="unit4_tp1_artifact_wo">
-unit4_tp2_artifact_wo* | <img src="https://user-images.githubusercontent.com/2163967/87833361-a5f08480-c855-11ea-9b0f-81e592e6afa3.png" height="400" alt="unit4_tp2_artifact_wo">
+unit4_tp1_artifact_wo | <img src="https://user-images.githubusercontent.com/2163967/94237896-891f9f80-fedd-11ea-9b0c-d7a352f12aa7.png" height="400" alt="unit4_tp1_artifact_wo">
+unit4_tp2_artifact_wo | <img src="https://user-images.githubusercontent.com/2163967/94237900-8a50cc80-fedd-11ea-9f24-bde2e771f613.png" height="400" alt="unit4_tp2_artifact_wo">
 WallSwitch | <img src="https://user-images.githubusercontent.com/2163967/93549032-771a8b80-f936-11ea-9a05-ccc8c62fda3e.png" height="400" alt="WallSwitch">
 warwasp_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833363-a6891b00-c855-11ea-8521-e80035487fa6.png" height="400" alt="warwasp_lod0">
 Weavel_lod0 | <img src="https://user-images.githubusercontent.com/2163967/87833367-a9840b80-c855-11ea-92f4-394729e9d206.png" height="400" alt="Weavel_lod0"><br><a href="https://user-images.githubusercontent.com/2163967/87858074-3df37a00-c8f9-11ea-8168-5033b95fcf75.png"><img src="https://user-images.githubusercontent.com/2163967/87858074-3df37a00-c8f9-11ea-8168-5033b95fcf75.png" height="150" alt="Weavel_lod0 recolors"></a>
