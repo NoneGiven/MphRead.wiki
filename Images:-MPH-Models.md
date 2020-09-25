@@ -1,7 +1,5 @@
 ## Models
 
-An asterisk (*) indicates a model which is not currently visible when rendered.
-
 | Name | Image |
 :- | :-
 Alimbic_Console | <img src="https://user-images.githubusercontent.com/2163967/87832679-91f85300-c854-11ea-862b-eeb2e3b2d04c.png" height="400" alt="Alimbic_Console">
@@ -196,7 +194,7 @@ SamusGun | <img src="https://user-images.githubusercontent.com/2163967/87833278-
 SamusShip | <img src="https://user-images.githubusercontent.com/2163967/87833280-95400e80-c855-11ea-80de-dd9be2591ef9.png" height="400" alt="SamusShip">
 SecretSwitch | <img src="https://user-images.githubusercontent.com/2163967/87833281-95400e80-c855-11ea-87be-56cc1f16b270.png" height="400" alt="SecretSwitch"><br><a href="https://user-images.githubusercontent.com/2163967/87858056-392ec600-c8f9-11ea-850e-aec5d7b22e8f.png"><img src="https://user-images.githubusercontent.com/2163967/87858056-392ec600-c8f9-11ea-850e-aec5d7b22e8f.png" height="150" alt="SecretSwitch recolors"></a>
 shriekbat | <img src="https://user-images.githubusercontent.com/2163967/87833282-95400e80-c855-11ea-8fd1-4b2ba0c890af.png" height="400" alt="shriekbat">
-slots* | <img src="https://user-images.githubusercontent.com/2163967/87833283-95400e80-c855-11ea-9f13-4c713e71a424.png" height="400" alt="slots">
+slots | <img src="https://user-images.githubusercontent.com/2163967/94238628-a43edf00-fede-11ea-855f-5ae983abbf70.png" height="400" alt="slots">
 smasher | <img src="https://user-images.githubusercontent.com/2163967/87833284-95d8a500-c855-11ea-83c4-3a0a5ad4357d.png" height="400" alt="smasher">
 sniperBeam | <img src="https://user-images.githubusercontent.com/2163967/87833285-95d8a500-c855-11ea-8c0b-b344331951ed.png" height="400" alt="sniperBeam">
 SniperTarget | <img src="https://user-images.githubusercontent.com/2163967/93549028-7681f500-f936-11ea-9cce-fc9fc28b5d47.png" height="400" alt="SniperTarget">
