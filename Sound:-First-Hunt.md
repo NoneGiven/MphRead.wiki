@@ -11,58 +11,58 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 
 | ID | Name
 :- | :-
-00 | 
-01 | 
-02 | 
-03 | 
-04 | 
-05 | 
-06 | 
-07 | 
-08 | 
-09 | 
-10 | 
-11 | 
-12 | 
-13 | 
-14 | 
-15 | 
-16 | 
-17 | 
-18 | 
-19 | 
-20 | 
-21 | 
-22 | 
-23 | 
-24 | 
-25 | 
-26 | 
-27 | 
-28 | 
-29 | 
-30 | 
-31 | 
-32 | 
-33 | 
-34 | 
-35 | 
-36 | 
-37 | 
-38 | 
-39 | 
-40 | 
-41 | 
-42 | 
-43 | 
-44 | 
-45 | 
-46 | 
-47 | 
-48 | 
-49 | 
-50 | 
-51 | 
+00 | `BEAM`
+01 | `BEAM_HIT`
+02 | `MORPH_BALL`
+03 | `MORPH_BALL_BOMB`
+04 | `MORPH_BALL_BOMB_PLACE`
+05 | `ROLL`
+06 | `JUMP`
+07 | `BEAM_SWITCH`
+08 | `MISSILE`
+09 | `MISSILE_HIT`
+10 | `LAND_METAL`
+11 | `MORPH_BALL_BOUNCE_METAL`
+12 | `WALK_METAL_1`
+13 | `WALK_METAL_2`
+14 | Menu cancel
+15 | `MENU_CONFIRM`
+16 | `MENU_CURSOR`
+17 | `QUIT_GAME`
+18 | N/A
+19 | `BOOST_BALL_2`
+20 | `MISSILE_OPEN`
+21 | `MISSILE_CLOSE`
+22 | `BEAM_SWITCH_FAIL`
+23 | `POWER_UP2`
+24 | `ITEM_SPAWN1`
+25 | `DAMAGE1`
+26 | `DIE`
+27 | N/A
+28 | N/A
+29 | `PLAYER_SPAWN`
+30 | `POWER_UP1`
+31 | `LOB_GUN`
+32 | `LOB_GUN_HIT`
+33 | `LOB_GUN_SWITCH`
+34 | `LOB_DISRUPT`
+35 | `LOB_GUN_CHARGE1`
+36 | `AMMO_POWER_UP1`
+37 | `AMMO_POWER_UP2`
+38 | `JUMP_PAD`
+39 | `DOUBLE_DAMAGE_POWER_UP`
+40 | `ZOOMER_DIE`
+41 | `ZOOMER_DAMAGE`
+42 | `ZOOMER_IDLE_LOOP`
+43 | `MOCHTROID_DAMAGE`
+44 | `MOCHTROID_DIE`
+45 | `MOCHTROID_FLY`
+46 | `MOCHTROID_TELEPORT_IN`
+47 | `MOCHTROID_TELEPORT_OUT`
+48 | N/A
+49 | N/A
+50 | N/A
+51 | N/A
 52 | 
 53 | 
 54 | 
@@ -80,15 +80,16 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 66 | 
 67 | 
 68 | 
-69 | 
+69 | N/A
 70 | 
 71 | 
 72 | 
 73 | 
 74 | 
 75 | 
-76 | 
-77 | 
+76 | N/A
+77 | N/A
+78 | N/A
 
 ### MENUSFXDATA
 
