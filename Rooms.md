@@ -1,8 +1,8 @@
 To view or export a room, use the value of the Name column.
 
-Rows with the same Archive value load the same model, animation, and collision files, but may have different texture, node, and entity files.
+Rows with the same Archive value load the same model, animation, and collision files, but may have different texture, node, and entity files. Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because they are duplicates of the preceding index.
 
-Indices 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 23, and 26 have been omitted because they are duplicates of the preceding index.
+Rooms 120 and 121 require First Hunt files to be present.
 
 | Index | Archive | Name | Area | Description
 -: | :- | :- | :- | :-
