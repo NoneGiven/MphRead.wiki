@@ -96,16 +96,16 @@ Menu SFX data is contained in `data/sound/MENUSFXDATA.BIN`.
 
 | ID | Name
 :- | :-
-00 | 
-01 | 
-02 | 
-03 | 
-04 | 
-05 | 
-06 | 
-07 | 
-08 | 
-09 | 
+00 | Touch forward
+01 | Touch back
+02 | Touch neutral
+03 | Main menu in
+04 | Multi menu in
+05 | Options menu in
+06 | Training menu in
+07 | Options menu out
+08 | Touch menu in
+09 | Touch menu out
 
 ### GLOBALSFXDATA
 
