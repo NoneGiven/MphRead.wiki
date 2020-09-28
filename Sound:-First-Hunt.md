@@ -97,16 +97,16 @@ Menu SFX data is contained in `data/sound/MENUSFXDATA.BIN`.
 
 | ID | Name
 :- | :-
-00 | Touch forward
-01 | Touch back
-02 | Touch neutral
-03 | Main menu in
-04 | Multi menu in
-05 | Options menu in
-06 | Training menu in
-07 | Options menu out
-08 | Touch menu in
-09 | Touch menu out
+00 | `TOUCH_FORWARD`
+01 | `TOUCH_BACK`
+02 | `TOUCH_NEUTRAL`
+03 | `MAIN_MENU_IN`
+04 | `MULTI_MENU_IN`
+05 | `OPTIONS_MENU_IN`
+06 | `TRAINING_MENU_IN`
+07 | `OPTIONS_MENU_OUT`
+08 | `TOUCH_MENU_IN`
+09 | `TOUCH_MENU_OUT`
 
 ### GLOBALSFXDATA
 
@@ -114,16 +114,16 @@ Lid SFX data is contained in `data/sound/GLOBALSFXDATA.BIN`.
 
 | ID | Name
 :- | :-
-00 | Lid close
-01 | Lid open
+00 | `LID_CLOSE`
+01 | `LID_OPEN`
 
 ### BGMDATA
 
 Music data is contained in `data/sound/BGMDATA.BIN`. Unlike MPH, this data is all in wave format and not sequenced.
 
-| ID | Name
+| ID | Description
 :- | :-
-00 | Title theme
+00 | Menu theme
 01 | Regulator
 02 | Results
 03 | N/A
