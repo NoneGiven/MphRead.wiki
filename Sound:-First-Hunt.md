@@ -3,7 +3,7 @@
 * [GLOBALSFXDATA](#GLOBALSFXDATA)
 * [BGMDATA](#BGMDATA)
 
-No sound name metadata is available.
+No sound name metadata is available in FH, but most of the sounds can be found with corresponding names in MPH.
 
 ### SFXDATA
 
