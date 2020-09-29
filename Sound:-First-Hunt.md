@@ -80,7 +80,7 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 66 | `MISSILE_SWITCH`
 67 | `MODULE_YES`
 68 | `MODULE_NO`
-69 | N/A
+69 | `DOOR_READY`*
 70 | `LOB_POWER_UP`
 71 | `REGULATOR_START`
 72 | `DBL_DAMAGE_A`
