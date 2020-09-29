@@ -45,8 +45,8 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 31 | `LOB_GUN`
 32 | `LOB_GUN_HIT`
 33 | `LOB_GUN_SWITCH`
-34 | ???
-35 | ???
+34 | `LOB_GUN_DRY`
+35 | `MISSILE_DRY`
 36 | `AMMO_POWER_UP1`
 37 | `AMMO_POWER_UP2`
 38 | `EQUIP`
