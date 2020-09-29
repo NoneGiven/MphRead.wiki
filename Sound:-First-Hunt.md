@@ -62,7 +62,7 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 48 | N/A
 49 | N/A
 50 | N/A
-51 | N/A
+51 | `WAR_WASP_IDLE`*
 52 | `DOOR_CLOSE`
 53 | `DOOR_OPEN`
 54 | `JUMP_PAD`
