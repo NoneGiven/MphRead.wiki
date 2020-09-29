@@ -25,7 +25,7 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 11 | `MORPH_BALL_BOUNCE_METAL`
 12 | `WALK_METAL_1`
 13 | `WALK_METAL_2`
-14 | Menu cancel
+14 | `MENU_CANCEL`
 15 | `MENU_CONFIRM`
 16 | `MENU_CURSOR`
 17 | `QUIT_GAME`
