@@ -88,8 +88,8 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 74 | `DBL_DAMAGE_C`
 75 | `LOB_DISRUPT`
 76 | `LOCKED_ON`*
-77 | N/A
-78 | N/A
+77 | `BEAM_CHARGE1`*
+78 | `BEAM_CHARGE2`*
 
 ### MENUSFXDATA
 
