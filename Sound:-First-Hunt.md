@@ -45,11 +45,11 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 31 | `LOB_GUN`
 32 | `LOB_GUN_HIT`
 33 | `LOB_GUN_SWITCH`
-34 | `LOB_DISRUPT`
-35 | `LOB_GUN_CHARGE1`
+34 | ???
+35 | ???
 36 | `AMMO_POWER_UP1`
 37 | `AMMO_POWER_UP2`
-38 | `JUMP_PAD`
+38 | ???
 39 | `DOUBLE_DAMAGE_POWER_UP`
 40 | `ZOOMER_DIE`
 41 | `ZOOMER_DAMAGE`
@@ -63,30 +63,30 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 49 | N/A
 50 | N/A
 51 | N/A
-52 | 
-53 | 
-54 | 
-55 | 
-56 | 
-57 | 
-58 | 
-59 | 
-60 | 
-61 | 
-62 | 
-63 | 
-64 | 
-65 | 
-66 | 
-67 | 
-68 | 
+52 | `DOOR_CLOSE`
+53 | `DOOR_OPEN`
+54 | `JUMP_PAD`
+55 | `ALARM`
+56 | `DOOR_UNLOCK`
+57 | `SUCCESS`
+58 | `LOB_GUN_CHARGE1`
+59 | `LOB_GUN_CHARGE2`
+60 | `MISSILE_CHARGE1A`
+61 | `MISSILE_CHARGE2`
+62 | `METROID_CHARGE`
+63 | `METROID_DAMAGE`
+64 | `METROID_DIE`
+65 | `METROID_FLY`
+66 | `MISSILE_SWITCH`
+67 | `MODULE_YES`
+68 | `MODULE_NO`
 69 | N/A
 70 | 
 71 | 
-72 | 
-73 | 
-74 | 
-75 | 
+72 | `DBL_DAMAGE_A`
+73 | `DBL_DAMAGE_B`
+74 | `DBL_DAMAGE_C`
+75 | `LOB_DISRUPT`
 76 | N/A
 77 | N/A
 78 | N/A
