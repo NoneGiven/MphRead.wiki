@@ -29,8 +29,8 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 15 | `MENU_CONFIRM`
 16 | `MENU_CURSOR`
 17 | `QUIT_GAME`
-18 | N/A
-19 | `BOOST_BALL_2`
+18 | `BOOST_BALL1`*
+19 | `BOOST_BALL2`
 20 | `MISSILE_OPEN`
 21 | `MISSILE_CLOSE`
 22 | `BEAM_SWITCH_FAIL`
