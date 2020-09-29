@@ -49,7 +49,7 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 35 | ???
 36 | `AMMO_POWER_UP1`
 37 | `AMMO_POWER_UP2`
-38 | ???
+38 | `EQUIP`
 39 | `DOUBLE_DAMAGE_POWER_UP`
 40 | `ZOOMER_DIE`
 41 | `ZOOMER_DAMAGE`
@@ -81,7 +81,7 @@ Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
 67 | `MODULE_YES`
 68 | `MODULE_NO`
 69 | `DOOR_READY`*
-70 | `AMMO_POWER_UP`
+70 | `EQUIP_POWER_UP`
 71 | `REGULATOR_START`
 72 | `DBL_DAMAGE_A`
 73 | `DBL_DAMAGE_B`
