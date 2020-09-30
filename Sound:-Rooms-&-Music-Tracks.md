@@ -82,6 +82,8 @@ Address `0x020FB328` holds a pointer to a count and an array of 71 structs descr
 
 In 1P mode, the first track is used initially, and the second track is used once the area's boss has been defeated. TODO: What determines the tracks used in multiplayer mode?
 
+* Bounty/Capture modes switch to index 1 when the flag is picked up, and switch back to index 0 when it is dropped.
+
 | ID | Name | Description | Track 1 | Track 2 | Track 3 |
 :- | :- | :- | :- | :- | :-
 27 | UNIT1_LAND | Alinos Gateway | `SEQ_RED` (13) | `SEQ_RED` (13) | N/A
