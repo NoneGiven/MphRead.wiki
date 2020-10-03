@@ -19,7 +19,7 @@ Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, no
 
 | ID | Code | Arity | Description
 :- | :- | :- | :-
-0x450 | MTX_RESTORE | 1 | ?
+0x450 | MTX_RESTORE | 1 | Set the current matrix to the one at the given stack index.
 
 **Argument 0**
 
@@ -29,6 +29,8 @@ Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, no
 :- | :- | :-
 0 - 4 | 5 | Matrix stack index (0 to 30)
 5 - 31 | 27 | Unused
+
+This is used to apply node transforms to different vertices within a display list. See the section on [[model rendering]] for more information.
 
 ## COLOR
 
