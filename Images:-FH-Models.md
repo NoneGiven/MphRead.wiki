@@ -40,10 +40,10 @@ missileColLiter | <img src="https://user-images.githubusercontent.com/2163967/93
 missileColLiterER | <img src="https://user-images.githubusercontent.com/2163967/87835930-814bdb00-c85c-11ea-8402-9f40abb1c149.png" height="400" alt="missileColLiterER">
 Mochtroid | <img src="https://user-images.githubusercontent.com/2163967/94983007-1467e900-050d-11eb-9d25-cfd21be72bc4.png" height="400" alt="Mochtroid">
 Mochtroid_Lo | <img src="https://user-images.githubusercontent.com/2163967/94983008-1467e900-050d-11eb-8ccc-21625f6f8231.png" height="400" alt="Mochtroid_Lo">
-morphBall | <img src="https://user-images.githubusercontent.com/2163967/87835935-8446cb80-c85c-11ea-94b3-51c046f375fd.png" height="400" alt="morphBall">
-morphBall_Blue | <img src="https://user-images.githubusercontent.com/2163967/87835936-8446cb80-c85c-11ea-9518-1e236f0db394.png" height="400" alt="morphBall_Blue">
-morphBall_Green | <img src="https://user-images.githubusercontent.com/2163967/87835937-8446cb80-c85c-11ea-8d74-61f8d3c87196.png" height="400" alt="morphBall_Green">
-morphBall_White | <img src="https://user-images.githubusercontent.com/2163967/87835938-8446cb80-c85c-11ea-88fa-34286ee22cc2.png" height="400" alt="morphBall_White">
+morphBall | <img src="https://user-images.githubusercontent.com/2163967/94984189-77f71400-0517-11eb-9df0-0881610dd62f.png" height="400" alt="morphBall">
+morphBall_Blue | <img src="https://user-images.githubusercontent.com/2163967/94984192-788faa80-0517-11eb-97e6-3c9b1d21730f.png" height="400" alt="morphBall_Blue">
+morphBall_Green | <img src="https://user-images.githubusercontent.com/2163967/94984190-77f71400-0517-11eb-9061-d9fa9115c02d.png" height="400" alt="morphBall_Green">
+morphBall_White | <img src="https://user-images.githubusercontent.com/2163967/94984191-77f71400-0517-11eb-8fcb-5eb5ce4cdf1c.png" height="400" alt="morphBall_White">
 pb_charged | <img src="https://user-images.githubusercontent.com/2163967/93549048-78e44f00-f936-11ea-8a5f-48d924b86df0.png" height="400" alt="pb_charged">
 pb_normal | <img src="https://user-images.githubusercontent.com/2163967/93549049-797ce580-f936-11ea-9a7f-a10b64e53c55.png" height="400" alt="pb_normal">
 pick_ammo_A | <img src="https://user-images.githubusercontent.com/2163967/87835941-84df6200-c85c-11ea-96d1-951ec614ef29.png" height="400" alt="pick_ammo_A">
