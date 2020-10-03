@@ -63,4 +63,4 @@ samus_low_yellow | <img src="https://user-images.githubusercontent.com/2163967/9
 spawnEffect | <img src="https://user-images.githubusercontent.com/2163967/93549050-797ce580-f936-11ea-8a97-0d3fe8ab506f.png" height="400" alt="spawnEffect">
 trail | <img src="https://user-images.githubusercontent.com/2163967/87835965-8ad54300-c85c-11ea-8724-ccdb84d0f4ef.png" height="400" alt="trail">
 warWasp | <img src="https://user-images.githubusercontent.com/2163967/94983014-15991600-050d-11eb-9bda-e7eea9de4198.png" height="400" alt="warWasp">
-zoomer | <img src="https://user-images.githubusercontent.com/2163967/87835968-8b6dd980-c85c-11ea-9886-72a0731e455c.png" height="400" alt="zoomer">
+zoomer | <img src="https://user-images.githubusercontent.com/2163967/94983309-8a6d4f80-050f-11eb-9f71-7db85cf1446d.png" height="400" alt="zoomer">
