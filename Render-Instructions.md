@@ -19,7 +19,7 @@ Color and alpha values are [[5-bit|Types#ColorRgb]] (0 to 31) values. Vertex, no
 
 | ID | Code | Arity | Description
 :- | :- | :- | :-
-0x450 | MTX_RESTORE | 1 | Set the current matrix to the one at the given stack index.
+0x450 | MTX_RESTORE | 1 | Set the current matrix to the one at the given stack index
 
 **Argument 0**
 
