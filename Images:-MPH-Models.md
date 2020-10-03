@@ -97,8 +97,8 @@ goreaGeo | <img src="https://user-images.githubusercontent.com/2163967/94983272-
 goreaGrappleBeam | <img src="https://user-images.githubusercontent.com/2163967/87833091-5ca03500-c855-11ea-88b0-351d130493e6.png" height="400" alt="goreaGrappleBeam">
 goreaLaser | <img src="https://user-images.githubusercontent.com/2163967/87833092-5d38cb80-c855-11ea-82f6-e679a83ed215.png" height="400" alt="goreaLaser">
 goreaLaserColl | <img src="https://user-images.githubusercontent.com/2163967/87833093-5d38cb80-c855-11ea-8a74-c1e7e80cb1d3.png" height="400" alt="goreaLaserColl">
-goreaMeteor | <img src="https://user-images.githubusercontent.com/2163967/87833100-60cc5280-c855-11ea-8d45-79102858004b.png" height="400" alt="goreaMeteor">
-goreaMindTrick | <img src="https://user-images.githubusercontent.com/2163967/94983274-4aa66800-050f-11eb-8083-103478d25446.png" height="400" alt="goreaMindTrick">
+goreaMeteor | <img src="https://user-images.githubusercontent.com/2163967/94983274-4aa66800-050f-11eb-8083-103478d25446.png" height="400" alt="goreaMeteor">
+goreaMindTrick | <img src="https://user-images.githubusercontent.com/2163967/87833103-6164e900-c855-11ea-9917-8cae2d4cc403.png" height="400" alt="goreaMindTrick">
 Guardbot01_Dead | <img src="https://user-images.githubusercontent.com/2163967/87833105-6164e900-c855-11ea-9253-583006dd5551.png" height="400" alt="Guardbot01_Dead">
 Guardbot02_Dead | <img src="https://user-images.githubusercontent.com/2163967/87833108-61fd7f80-c855-11ea-817e-f6bf2b0f142f.png" height="400" alt="Guardbot02_Dead">
 GuardBot1 | <img src="https://user-images.githubusercontent.com/2163967/94982721-eed9e000-050a-11eb-89ed-39fa538d0dfc.png" height="400" alt="GuardBot1"><br><a href="https://user-images.githubusercontent.com/2163967/87858034-346a1200-c8f9-11ea-9ff6-749597a7ad83.png"><img src="https://user-images.githubusercontent.com/2163967/87858034-346a1200-c8f9-11ea-9ff6-749597a7ad83.png" height="150" alt="GuardBot1 recolors"></a>
