@@ -32,8 +32,8 @@ lightningColLite | <img src="https://user-images.githubusercontent.com/2163967/8
 lightningColLiter | <img src="https://user-images.githubusercontent.com/2163967/87835918-7e50ea80-c85c-11ea-9fad-93889b22cba6.png" height="400" alt="lightningColLiter">
 lightningColLiterER | <img src="https://user-images.githubusercontent.com/2163967/87835921-801aae00-c85c-11ea-8c67-f8a2f2a658a0.png" height="400" alt="lightningColLiterER">
 lightningLob | <img src="https://user-images.githubusercontent.com/2163967/87835923-801aae00-c85c-11ea-8193-dfce43d882ee.png" height="400" alt="lightningLob">
-metroid | <img src="https://user-images.githubusercontent.com/2163967/93550767-26a52d00-f93a-11ea-911e-e9c653b745ed.png" height="400" alt="metroid">
-Metroid_Lo | <img src="https://user-images.githubusercontent.com/2163967/87835925-80b34480-c85c-11ea-88e2-4dfb512b2b94.png" height="400" alt="Metroid_Lo">
+metroid | <img src="https://user-images.githubusercontent.com/2163967/94983346-da4c1680-050f-11eb-8436-73c606b58771.png" height="400" alt="metroid">
+Metroid_Lo | <img src="https://user-images.githubusercontent.com/2163967/94983348-dae4ad00-050f-11eb-9d9d-175a533a4953.png" height="400" alt="Metroid_Lo">
 missileCollide | <img src="https://user-images.githubusercontent.com/2163967/93549044-78e44f00-f936-11ea-8035-0f6471c2f7b6.png" height="400" alt="missileCollide">
 missileColLite | <img src="https://user-images.githubusercontent.com/2163967/93549045-78e44f00-f936-11ea-8553-e73c6d415c8c.png" height="400" alt="missileColLite">
 missileColLiter | <img src="https://user-images.githubusercontent.com/2163967/93549047-78e44f00-f936-11ea-938b-f98797fc5cae.png" height="400" alt="missileColLiter">
