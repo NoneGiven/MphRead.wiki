@@ -221,6 +221,8 @@ The vertex coordinates have 1 sign bit, 0 bits for integral digits, and 9 bits f
 26 - 30 | 5 | Ambient blue color value
 31 | 1 | Unused
 
+When this command is called from display lists, bit 15 of the argument is never set.
+
 ## BEGIN_VTXS
 
 | ID | Code | Arity | Description
