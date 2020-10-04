@@ -59,7 +59,7 @@ samus_hi_blue | <img src="https://user-images.githubusercontent.com/2163967/9498
 samus_hi_green | <img src="https://user-images.githubusercontent.com/2163967/94983010-15007f80-050d-11eb-8fea-fd0c0c096084.png" height="400" alt="samus_hi_green">
 samus_hi_white | <img src="https://user-images.githubusercontent.com/2163967/94983011-15007f80-050d-11eb-960a-542eef40a13a.png" height="400" alt="samus_hi_white">
 samus_hi_yellow | <img src="https://user-images.githubusercontent.com/2163967/94983080-74f72600-050d-11eb-97b2-fdc4b5e130b4.png" height="400" alt="samus_hi_yellow">
-samus_low_yellow | <img src="https://user-images.githubusercontent.com/2163967/94983013-15007f80-050d-11eb-9207-c6c7d60330a6.png" height="400" alt="samus_low_yellow">
+samus_low_yellow | <img src="https://user-images.githubusercontent.com/2163967/94983013-15007f80-050d-11eb-9207-c6c7d60330a6.png" height="400" alt="samus_low_yellow "><br><a href="https://user-images.githubusercontent.com/2163967/95008420-c1af2f80-05e7-11eb-9aa6-a3340876a03e.png"><img src="https://user-images.githubusercontent.com/2163967/95008420-c1af2f80-05e7-11eb-9aa6-a3340876a03e.png" height="150" alt="samus_low_yellow recolors"></a>
 spawnEffect | <img src="https://user-images.githubusercontent.com/2163967/93549050-797ce580-f936-11ea-8a97-0d3fe8ab506f.png" height="400" alt="spawnEffect">
 trail | <img src="https://user-images.githubusercontent.com/2163967/87835965-8ad54300-c85c-11ea-8724-ccdb84d0f4ef.png" height="400" alt="trail">
 warWasp | <img src="https://user-images.githubusercontent.com/2163967/94983014-15991600-050d-11eb-9bda-e7eea9de4198.png" height="400" alt="warWasp">
