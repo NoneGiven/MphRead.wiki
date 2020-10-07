@@ -96,7 +96,9 @@ While the volume display mode is not "None," `Q` will toggle showing volume edge
 
 ### Selection
 
-There are three selection modes in a descending hierarchy: model, node, and mesh. `M` will cycle from no selection (the default) through each of these modes in turn. When a model is selected, entering node selection mode will constrain the selection to nodes of that model. When entering mesh selection mode, it is possible to cycle through all the meshes of the model, not just the ones belonging to the selected node (although the initially selected mesh will be the first one of the selected node).
+There are three selection modes in a descending hierarchy: model, node, and mesh. `M` will cycle from no selection (the default) through each of these modes in turn. Information about the selection will be displayed in the console, and various commands are available to manipulate the selected item.
+
+Node selection mode is constrained to the nodes belonging to the selected model. In mesh selection mode, it is possible to cycle through all the meshes of the model, not just the ones belonging to the selected node (though the initially selected mesh will be the first one of the selected node).
 
 Common selection controls:
 
