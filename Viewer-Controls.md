@@ -1,8 +1,12 @@
+* [Camera](#Camera)
+* [Features](#Features)
+* [Selection](#Selection)
+
 ### Camera
 
 There are two camera modes: **pivot** and **roam**. Pivot is the default when viewing individual models, and roam is the default when viewing a room.
 
-* Pivot camera controls:
+Pivot camera controls:
 
 | Control | Description |
 :- | :-
@@ -14,7 +18,7 @@ Hold `Shift` | Fast movement
 `R` | Reset camera
 `P` | Switch camera mode
 
-* Roam camera controls:
+Roam camera controls:
 
 | Control | Description |
 :- | :-
