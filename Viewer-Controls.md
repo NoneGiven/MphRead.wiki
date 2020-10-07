@@ -134,6 +134,8 @@ If the selected model is an entity, then additional controls are available to go
 
 Node selection controls:
 
+| Control | Description |
+:- | :-
 `Shift`+`+` | Select next room node
 `Shift`+`-` | Select previous room node
 
