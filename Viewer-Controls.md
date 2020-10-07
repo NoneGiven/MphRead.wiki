@@ -33,6 +33,7 @@ Click & drag | Free look
 `Left` | Look left
 `Right` | Look right
 Hold `Shift` | Fast movement
+`R` | Reset camera
 `P` | Switch camera mode
 
 - Use `Alt` with any of the camera control keys to move the selected model
