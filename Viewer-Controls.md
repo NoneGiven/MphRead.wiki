@@ -22,9 +22,8 @@ Roam camera controls:
 
 | Control | Description |
 :- | :-
-`W`, `A`, `S`, `D` | Move
-`Space` | Move up
-`V` | Move down
+`W`, `A`, `S`, `D` | Move forward, left, back, right
+`Space`, `V` | Move up, down
 Click & drag | Free look
 `Up`, `Left`,<br>`Down`, `Right` | Look
 Hold `Shift` | Fast movement
@@ -75,12 +74,11 @@ The model load/unload prompts allow you to enter text in the console window. For
 
 | Control | Description |
 :- | :-
-`Z`, `Shift`+`Z` | Cycle volume display
+`Z`, `Shift`+`Z` | Cycle volume display forward/back
 `Q` | Toggle volume edges
 
 Volume display will cycle through the following options (starting with "None" by default):
 
-* None
 * Light sources (color 1)
 * Light sources (color 2)
 * Trigger volumes (parent event)
@@ -96,20 +94,45 @@ Volume display will cycle through the following options (starting with "None" by
 
 While the volume display mode is not "None," `Q` will toggle showing volume edges instead of toggling wireframe display.
 
-- `H`: Toggle selection highlighting
-- `M`: Cycle selection mode
-- `+`: Select next
-- `-`: Select previous
-- `Shift +`: Select next room node
-- `Shift -`: Select previous room node
-- `Alt +`: Select next node animation
-- `Alt -`: Select previous node animation
-- `Ctrl`+`Alt`+`+`: Select next material animation
-- `Ctrl`+`Alt`+`-`: Select previous material animation
-- `X`: Look at selection
-- `Ctrl X`: Look at parent entity of selection
-- `Ctrl Shift X`: Look at child entity of selection
-- `0`: Toggle visibility of selection
-- `2`: Show next recolor of selection
-- `1`: Show previous recolor of selection
-- Use `Alt` with any of the camera control keys to move the selected model
+### Selection
+
+There are three selection modes in a descending hierarchy: model, node, and mesh. `M` will cycle from no selection (the default) through each of these modes in turn. When a model is selected, entering node selection mode will constrain the selection to nodes of that model. When entering mesh selection mode, it is possible to cycle through all the meshes of the model, not just the ones belonging to the selected node (although the initially selected mesh will be the first one of the selected node).
+
+Common selection controls:
+
+| Control | Description |
+:- | :-
+`M` | Cycle selection mode
+`H` | Toggle selection highlighting
+`+` | Select next
+`-` | Select previous
+`0` | Toggle visibility of selection
+
+Selection highlighting (enabled by default) will make the selected item flash white.
+
+Model selection controls:
+
+| Control | Description |
+:- | :-
+`Alt`+`+` | Select next node animation
+`Alt`+`-` | Select previous node animation
+`Ctrl`+`Alt`+`+` | Select next material animation
+`Ctrl`+`Alt`+`-` | Select previous material animation
+`X` | Look at selection
+`Ctrl`+`X` | Look at parent entity of selection
+`Ctrl`+`Shift`+`X` | Look at child entity of selection
+`2` | Show next recolor of selection
+`1` | Show previous recolor of selection
+(Hold `Alt`)+ | 
+`W`, `A`, `S`, `D` | Move model forward, left, back, right
+`Space`, `V` | Move model up, down
+`Up`, `Left`,<br>`Down`, `Right` | Rotate model
+
+If the selected model is an entity, then additional controls are available to go to/look at its parent and child entities, if any. Additionally, if selection highlighting is enabled, the selected entity's parent will be highlighted in red and its child will be highlighted in blue.
+
+Node selection controls:
+
+`Shift`+`+` | Select next room node
+`Shift`+`-` | Select previous room node
+
+These controls only apply if the selected node belongs to a room model.
