@@ -7,10 +7,7 @@ There are two camera modes: **pivot** and **roam**. Pivot is the default when vi
 | Control | Description |
 :- | :-
 Click & drag | Free rotate
-`Up` | Rotate up
-`Down` | Rotate down
-`Left` | Rotate left
-`Right` | Rotate right
+`Up`, `Left`,<br>`Down`, `Right` | Rotate
 Scroll up | Zoom in
 Scroll down | Zoom out
 Hold `Shift` | Fast movement
@@ -21,17 +18,11 @@ Hold `Shift` | Fast movement
 
 | Control | Description |
 :- | :-
-`W` | Move forward
-`S` | Move backward
-`A` | Move left
-`D` | Move right
+`W`, `A`, `S`, `D` | Move
 `Space` | Move up
 `V` | Move down
 Click & drag | Free look
-`Up` | Look up
-`Down` | Look down
-`Left` | Look left
-`Right` | Look right
+`Up`, `Left`,<br>`Down`, `Right` | Look
 Hold `Shift` | Fast movement
 `R` | Reset camera
 `P` | Switch camera mode
