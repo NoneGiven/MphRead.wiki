@@ -21,10 +21,10 @@ Texture and palette data can be found in either the model file or an external [[
 0x10 | 4 | uint | MaterialOffset | Offset to `Material` metadata
 0x14 | 4 | uint | DlistOffset | Offset to `DisplayList` metadata
 0x18 | 4 | uint | NodeOffset | Offset to `Node` metadata
-0x1C | 2 | ushort | NodeAnimationCount | ?
-0x1E | 1 | byte | Flags | ?
+0x1C | 2 | ushort | NodeWeightCount | Number of node IDs in the weight list
+0x1E | 1 | byte | Flags | Set at runtime
 0x1F | 1 |   |   | 
-0x20 | 4 |   |   | 
+0x20 | 4 | uint | NodeWeightOffset | Offset to node weight IDs
 0x24 | 4 | uint | MeshOffset | Offset to `Mesh` metadata
 0x28 | 2 | ushort | TextureCount | Number of `Texture` structs
 0x2A | 2 |   |   | 
@@ -38,7 +38,7 @@ Texture and palette data can be found in either the model file or an external [[
 0x44 | 4 | uint | NodePosition | ?
 0x48 | 2 | ushort | MaterialCount | Number of `Material` structs
 0x4A | 2 | ushort | NodeCount | Number of `Node` structs
-0x4C | 4 | uint | TextureMatrixOffset | Offset to `TextureMatrix` metadata
+0x4C | 4 | uint | TextureMatrixOffset | Set at runtime
 0x50 | 4 | uint | NodeAnimationOffset | Offset to `NodeAnimationGroup` metadata
 0x54 | 4 | uint | TextureCoordinateAnimations | Offset to `TexcoordAnimationGroup` metadata
 0x58 | 4 | uint | MaterialAnimations | Offset to `MaterialAnimationGroup` metadata
@@ -60,6 +60,14 @@ Texture and palette data can be found in either the model file or an external [[
 7 | 0x80 |  | 
 
 The `Flags` field is always 0 in model files.
+
+Weight:
+
+The list found at `NodeWeightOffset`, which contains `NodeWeightCount` elements, holds the node IDs which correspond to matrix stack indices. For example, if the first value (index 0) is 3, that means the transform of the bone at index 3 should be loaded when a dlist calls `MTX_RESTORE` with an index of 0.
+
+Texture matrices:
+
+At runtime, this points to a list of matrices which hold the UV transforms computed from the initial values of material struct properties. Materials have an index into this list for which matrix to use; one matrix can be shared between materials in a model if they have the same UV transform values. Additionally, there is one hard-coded matrix set at runtime for the shield material of the Alimbic Capsule model.
 
 ## Mesh
 
