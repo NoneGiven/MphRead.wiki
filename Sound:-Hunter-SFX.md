@@ -1,3 +1,5 @@
+### Hunter SFX
+
 There are 8 arrays of 17 shorts located at `0x0212092C`.
 
 |  | Samus | Kanden | Trace | Sylux | Noxus | Spire | Weavel | Guardian |
@@ -21,3 +23,16 @@ There are 8 arrays of 17 shorts located at `0x0212092C`.
 16 | `MISSILE_CHARGE1` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A` | `MISSILE_CHARGE1A`
 
 <sup>D</sup> Indicates SFX data from `DGNFILES.DAT`.
+
+### Terrain SFX
+
+There are 12 arrays of 6 shorts located at `0x021207E8`. All of them reference SFX data from `DGNFILES.DAT`.
+
+|  | Metal 1 | Metal 2 | Metal3 | Metal 4 | Ice | Snow | Sand | Rock | Wet | Metal 5 | Metal 6 | Metal 7 |
+:- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :-
+00 | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_ICE1` | `WALK_SNOW1` | `WALK_SAND1` | `WALK_ROCK1` | `WALK_WET1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1`
+01 | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_ICE2` | `WALK_SNOW2` | `WALK_SAND2` | `WALK_ROCK2` | `WALK_WET2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2`
+02 | `LAND_METAL` | `LAND_METAL` | `LAND_METAL` | `LAND_METAL` | `LAND_ICE` | `LAND_SNOW` | `LAND_SAND` | `LAND_ROCK` | `LAND_WET` | `LAND_METAL` | `LAND_METAL` | `LAND_METAL`
+03 | N/A | N/A | N/A | N/A | `ICE_SKATE` | N/A | N/A | N/A | N/A | N/A | N/A | N/A
+04 | `ROLL` | `ROLL` | `ROLL` | `ROLL` | `ROLL_ICE` | `ROLL_SNOW` | `ROLL_SAND` | `ROLL_ROCK` | N/A | `ROLL` | `ROLL` | `ROLL`
+05 | `TRACE_ALT_WALK` | `TRACE_ALT_WALK` | `TRACE_ALT_WALK` | `TRACE_ALT_WALK` | `TRACE_ALT_WALK_ICE` | `TRACE_ALT_WALK_SNOW` | `TRACE_ALT_WALK_SAND` | `TRACE_ALT_WALK_ROCK` | N/A | `TRACE_ALT_WALK` | `TRACE_ALT_WALK` | `TRACE_ALT_WALK`
