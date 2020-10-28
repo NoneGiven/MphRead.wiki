@@ -7,7 +7,7 @@
 
 ## Viewer
 
-To view a model, run MphRead from a command prompt and provide arguments. Examples are provided below.
+To view a model, run MphRead from a command prompt and provide arguments. Examples are provided below. For a guide to viewer controls, see [here](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
 ```
 MphRead -model PickUp_EnergyExp
@@ -59,7 +59,7 @@ Each COLLADA file can be used along with its corresponding textures, but not all
 
 1. Download and install [Blender](https://www.blender.org/).
 2. Download the [mph_common.py](https://github.com/NoneGiven/MphRead/blob/master/src/MphRead/Export/Modules/mph_common.py) script file and place it in a directory for Blender scripts.
-3. In Blender, open Edit > Preferences and change the Data > Scripts path setting so it points to the folder with the Python script.
+3. In Blender, open Edit > Preferences and ensure the Data > Scripts path points to the folder with the Python script.
 
 ### Import
 
