@@ -33,7 +33,7 @@ MphRead -room 27
 MphRead -room "MP3 PROVING GROUND" -model Samus_lod0 2 -model Spire_lod0 3
 ```
 
-* Loads the MP3 PROVING GROUND, as well as with both the Samus_lod0 and Spire_lod0 models with different recolors.
+* Loads the MP3 PROVING GROUND room, as well as with both the Samus_lod0 and Spire_lod0 models with different recolors.
 
 ## Exporter
 
