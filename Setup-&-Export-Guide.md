@@ -62,6 +62,8 @@ Each COLLADA file can be used along with its corresponding textures, but not all
 2. Locate the `Modules\mph_common.py` file in the MphRead directory and copy it to a directory for Blender scripts.
 3. In Blender, open Edit > Preferences and ensure the Data > Scripts path points to the folder with the Python script.
 
+Note: New versions of MphRead will come with new versions of `mph_common.py`. When upgrading to a new version, replace the file in the Blender scripts directory as well.
+
 ### Import
 
 After exporting a model, the output files will include a Python script (e.g. `import_Trace_lod0.py`). Drag this file into Blender's Scripting tab.
