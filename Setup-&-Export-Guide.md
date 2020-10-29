@@ -4,6 +4,7 @@
 2. Obtain a Metroid Prime Hunters ROM.
 3. Use a program such as [Tinke](https://github.com/pleonex/tinke) to start extracting files from the ROM into a directory. The file paths should match those of the ROM. For example, if your root directory is named `root`, then you should have a `root\models` folder. Note: It is recommended to extract the entire file system, which can be done with Tinke by simply extracting the root folder.
 4. Edit the `paths.txt` file in the MphRead folder. The first line should be a path to the root directory of your extracted MPH files, the second line should be a path to the root of your First Hunt files (or blank if you don't have any), and the third line should be a path where you want your exported files to be placed.
+5. Run MphRead once with the command `MphRead -setup`. This will extract all archived files into separate directories so they can be accessed by the viewer and exporter.
 
 ## Viewer
 
@@ -58,7 +59,7 @@ Each COLLADA file can be used along with its corresponding textures, but not all
 ### Setup
 
 1. Download and install [Blender](https://www.blender.org/).
-2. Locate the `mph_common.py` file in the MphRead directory and copy it to a directory for Blender scripts.
+2. Locate the `Modules\mph_common.py` file in the MphRead directory and copy it to a directory for Blender scripts.
 3. In Blender, open Edit > Preferences and ensure the Data > Scripts path points to the folder with the Python script.
 
 ### Import
