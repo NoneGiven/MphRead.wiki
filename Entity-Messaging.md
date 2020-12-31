@@ -46,6 +46,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 21 | Death | 
 22 |  | 
 23 | Ship hatch | Save point
+24 |  | 
 25 |  | Unk8, only in test level
 26 | [ShowPrompt](#ShowPrompt) | Show game message with "ok" or "yes/no" prompt
 27 | [ShowWarning](#ShowWarning) | Show game message overlay with orange palette
