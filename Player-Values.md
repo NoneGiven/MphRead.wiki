@@ -315,7 +315,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 3 | 0x8 | Alt form attack hitbox | Applies to Dialanche, Triskelion, Vhoscythe, and Halfturret
 4 | 0x10 |  | 
 5 | 0x20 | Halfturret turret | Set while turret is active
-6 | 0x40 |  | 
+6 | 0x40 | Cloaking | Set while the cloaking pickup is active
 7 | 0x80 |  | Gravity-related?
 8 | 0x100 |  | Set by message type 35
 9 | 0x200 |  | Set or cleared by message type 46
