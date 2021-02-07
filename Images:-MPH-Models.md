@@ -55,7 +55,7 @@ BigEyeTurret | <img src="https://user-images.githubusercontent.com/2163967/87832
 blastcap | <img src="https://user-images.githubusercontent.com/2163967/94982668-63604f00-050a-11eb-8480-21d2f3339b4f.png" height="400" alt="blastcap">
 brain_unit3_c2 | <img src="https://user-images.githubusercontent.com/2163967/94982669-63604f00-050a-11eb-981f-cfef7233082b.png" height="400" alt="brain_unit3_c2">
 Chomtroid | <img src="https://user-images.githubusercontent.com/2163967/87832966-3084b400-c855-11ea-819b-df6e2aa3ea9a.png" height="400" alt="Chomtroid">
-Crate01 | <img src="https://user-images.githubusercontent.com/2163967/87832967-311d4a80-c855-11ea-9fbd-51ecdf1a1a55.png" height="400" alt="Crate01">
+Crate01 | <img src="https://user-images.githubusercontent.com/2163967/107134232-2e9c4400-68be-11eb-8e24-baa21cf13376.png" height="400" alt="Crate01">
 cylBossLaser | <img src="https://user-images.githubusercontent.com/2163967/87836526-5a8ea400-c85e-11ea-909b-b6ab1f5fda18.png" height="400" alt="cylBossLaser">
 cylBossLaserBurn | <img src="https://user-images.githubusercontent.com/2163967/87832976-34183b00-c855-11ea-99da-048d687fd8ea.png" height="400" alt="cylBossLaserBurn">
 cylBossLaserColl | <img src="https://user-images.githubusercontent.com/2163967/87832977-34183b00-c855-11ea-99b4-099ee1c2997a.png" height="400" alt="cylBossLaserColl">
