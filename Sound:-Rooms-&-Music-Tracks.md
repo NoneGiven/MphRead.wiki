@@ -4,77 +4,77 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 TODO: Document how music tracks work and what the additional parameters are besides the sequence ID.
 
-| ID | Music ID | Name | Description |
--: | :- | :- | :-
-0 | N/A | --- | ---
-1 | 05 | `SEQ_YELLOW` | Celestial Archives
-2 | 14 | `SEQ_AMBIENT_1` | Stronghold Void
-3 | 20 | `SEQ_GUMBO` | Hunter battle
-4 | 09 | `SEQ_GARLIC` | Cretaphid boss battle
-5 | 15 | `SEQ_TELEPORT` | After boss
-6 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
-7 | 20 | `SEQ_GUMBO` | Hunter battle
-8 | 11 | `SEQ_PARASITE_X` | Magma/Ice Spawn battle (alternate)
-9 | 26 | `SEQ_INTRO_SPIRE` | Spire intro
-10 | 20 | `SEQ_GUMBO` | Hunter battle
-11 | 01 | `SEQ_MP1` | Multiplayer Alinos
-12 | 01 | `SEQ_MP1` | Multiplayer Alinos
-13 | 12 | `SEQ_RED` | Alinos
-14 | 13 | `SEQ_BLUE` | Arcterra
-15 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
-16 | 03 | `SEQ_PARASITE` | Magma/Ice Spawn battle
-17 | 18 | `SEQ_GREY` | Celestial Archives intro
-18 | 40 | `SEQ_GUARDIAN` | Guardian battle
-19 | 42 | `SEQ_GREEN` | VDO
-20 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-21 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-22 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-23 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-24 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-25 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-26 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-27 | 45 | `SEQ_GOREA_1` | Gorea phase 1
-28 | 46 | `SEQ_ENEMY_1` | Enemy battle 1
-29 | 19 | `SEQ_SAFFRON` | Slench boss battle
-30 | 25 | `SEQ_INTRO_KANDEN` | Kanden intro
-31 | 43 | `SEQ_CHUTNEY` | Main menu
-32 | 47 | `SEQ_GOREA_2` | Gorea phase 2
-33 | 44 | `SEQ_DILL` | Multiplayer VDO
-34 | 47 | `SEQ_GOREA_2` | Gorea phase 2
-35 | 47 | `SEQ_GOREA_2` | Gorea phase 2
-36 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra
-37 | 20 | `SEQ_GUMBO` | Hunter battle
-38 | 48 | `SEQ_PEPPER` |  Multiplayer Arcterra
-39 | 20 | `SEQ_GUMBO` | Hunter battle
-40 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives
-41 | 20 | `SEQ_GUMBO` | Hunter battle
-42 | 44 | `SEQ_DILL` | 	Multiplayer VDO
-43 | 01 | `SEQ_MP1` | Multiplayer Alinos
-44 | 13 | `SEQ_BLUE` | Arcterra
-45 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra
-46 | 53 | `SEQ_ENEMY_2` | Enemy battle 2
-47 | 44 | `SEQ_DILL` | Multiplayer VDO
-48 | 54 | `SEQ_WHITE` | Arcterra intro
-49 | 20 | `SEQ_GUMBO` | Hunter battle
-50 | 42 | `SEQ_GREEN` | VDO
-51 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
-52 | 18 | `SEQ_GREY` | Celestial Archives intro
-53 | 56 | `SEQ_BLACK` | Oubliette ambience
-54 | 54 | `SEQ_WHITE` | Arcterra intro
-55 | 52 | `SEQ_OREGANO` | Escape theme
-56 | 52 | `SEQ_OREGANO` | Escape theme
-57 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
-58 | 18 | `SEQ_GREY` | Celestial Archives intro
-59 | 57 | `SEQ_INDIGO` | Space ambience
-60 | 12 | `SEQ_RED` | Alinos
-61 | 18 | `SEQ_GREY` | Celestial Archives intro
-62 | 12 | `SEQ_RED` | Alinos
-63 | 54 | `SEQ_WHITE` | Arcterra intro
-64 | 56 | `SEQ_BLACK` | Oubliette ambience
-65 | 58 | `SEQ_CREDITS` | Credits theme
-66 | 58 | `SEQ_CREDITS` | Credits theme
-67 | 00 | `SEQ_BRINSTAR` | Bubbling ambiance
-68 | 43 | `SEQ_CHUTNEY` | Main menu
+| ID | Music ID | Name | Description | Track Bits
+-: | :- | :- | :- | :-
+0 | N/A | --- | --- | ---
+1 | 05 | `SEQ_YELLOW` | Celestial Archives | `1111111111111111`
+2 | 14 | `SEQ_AMBIENT_1` | Stronghold Void | `1111111111111111`
+3 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000010000`
+4 | 09 | `SEQ_GARLIC` | Cretaphid boss battle | `1111111111111111`
+5 | 15 | `SEQ_TELEPORT` | After boss | `1111111111111111`
+6 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives | `0000000010000000`
+7 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000000100`
+8 | 11 | `SEQ_PARASITE_X` | Magma/Ice Spawn battle (alternate) | `0000000000010000`
+9 | 26 | `SEQ_INTRO_SPIRE` | Spire intro | `1111111111111111`
+10 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000001000`
+11 | 01 | `SEQ_MP1` | Multiplayer Alinos | `0000000000001111`
+12 | 01 | `SEQ_MP1` | Multiplayer Alinos | `1111111101111111`
+13 | 12 | `SEQ_RED` | Alinos | `0000000001111111`
+14 | 13 | `SEQ_BLUE` | Arcterra | `0111111111111111`
+15 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives | `1111111101111111`
+16 | 03 | `SEQ_PARASITE` | Magma/Ice Spawn battle | `1111111111111111`
+17 | 18 | `SEQ_GREY` | Celestial Archives intro | `1111111111111111`
+18 | 40 | `SEQ_GUARDIAN` | Guardian battle | `1111111111111111`
+19 | 42 | `SEQ_GREEN` | VDO | `1111001111111111`
+20 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000000000`
+21 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1111100000000000`
+22 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000000001`
+23 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000000010`
+24 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000000100`
+25 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000001000`
+26 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100011000010000`
+27 | 45 | `SEQ_GOREA_1` | Gorea phase 1 | `1100010000100000`
+28 | 46 | `SEQ_ENEMY_1` | Enemy battle 1 | `1111111111111111`
+29 | 19 | `SEQ_SAFFRON` | Slench boss battle | `1111111111111111`
+30 | 25 | `SEQ_INTRO_KANDEN` | Kanden intro | `1111111111111111`
+31 | 43 | `SEQ_CHUTNEY` | Main menu | `1111111111111111`
+32 | 47 | `SEQ_GOREA_2` | Gorea phase 2 | `0000111111111111`
+33 | 44 | `SEQ_DILL` | Multiplayer VDO | `1111111100111111`
+34 | 47 | `SEQ_GOREA_2` | Gorea phase 2 | `0000000001111111`
+35 | 47 | `SEQ_GOREA_2` | Gorea phase 2 | `1111000000000000`
+36 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra | `1111111101111111`
+37 | 20 | `SEQ_GUMBO` | Hunter battle | `1111110000100000`
+38 | 48 | `SEQ_PEPPER` |  Multiplayer Arcterra | `0000000000000111`
+39 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000000001`
+40 | 02 | `SEQ_MP2` | Multiplayer Celestial Archives | `0000000000000111`
+41 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000000010`
+42 | 44 | `SEQ_DILL` | 	Multiplayer VDO | `0000000000000111`
+43 | 01 | `SEQ_MP1` | Multiplayer Alinos | `0000000010000000`
+44 | 13 | `SEQ_BLUE` | Arcterra | `1000000000000000`
+45 | 48 | `SEQ_PEPPER` | Multiplayer Arcterra | `0000000010000000`
+46 | 53 | `SEQ_ENEMY_2` | Enemy battle 2 | `1111111111111111`
+47 | 44 | `SEQ_DILL` | Multiplayer VDO | `0000000010000000`
+48 | 54 | `SEQ_WHITE` | Arcterra intro | `0000000000011100`
+49 | 20 | `SEQ_GUMBO` | Hunter battle | `1111111000000110`
+50 | 42 | `SEQ_GREEN` | VDO | `1000111000000001`
+51 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence | `1111111100111111`
+52 | 18 | `SEQ_GREY` | Celestial Archives intro | `1111111111111111`
+53 | 56 | `SEQ_BLACK` | Oubliette ambience | `0000000000111100`
+54 | 54 | `SEQ_WHITE` | Arcterra intro | `0000000001100011`
+55 | 52 | `SEQ_OREGANO` | Escape theme | `0000000000111111`
+56 | 52 | `SEQ_OREGANO` | Escape theme | `0000000011100111`
+57 | 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence | `0000000000000000`
+58 | 18 | `SEQ_GREY` | Celestial Archives intro | `1111111111111111`
+59 | 57 | `SEQ_INDIGO` | Space ambience | `1111111111111111`
+60 | 12 | `SEQ_RED` | Alinos | `1111000000000000`
+61 | 18 | `SEQ_GREY` | Celestial Archives intro | `1111111111111111`
+62 | 12 | `SEQ_RED` | Alinos | `1111100000000000`
+63 | 54 | `SEQ_WHITE` | Arcterra intro | `0000000000011100`
+64 | 56 | `SEQ_BLACK` | Oubliette ambience | `0000000000111100`
+65 | 58 | `SEQ_CREDITS` | Credits theme | `1111111111111111`
+66 | 58 | `SEQ_CREDITS` | Credits theme | `1111111111111111`
+67 | 00 | `SEQ_BRINSTAR` | Bubbling ambiance | `1110000000000000`
+68 | 43 | `SEQ_CHUTNEY` | Main menu | `0000000000000000`
 
 ## Room Music
 
