@@ -83,6 +83,7 @@ Address `0x020FB328` holds a pointer to a count and an array of 71 structs descr
 In 1P mode, the first track is used initially, and the second track is used once the area's boss has been defeated. TODO: What determines the tracks used in multiplayer mode?
 
 * Bounty/Capture modes switch to track 2 when the flag is picked up by an opponent, and switch back to track 1 when it is dropped.
+* Track 3 seems to be an "accent" that gets turned on or off at some points during the match; usually this has just track bit 7 (except for 35).
 
 | ID | Name | Description | Track 1 | Track 2 | Track 3 |
 :- | :- | :- | :- | :- | :-
