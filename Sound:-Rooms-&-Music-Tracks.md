@@ -84,6 +84,7 @@ In 1P mode, the first track is used initially, and the second track is used once
 
 * Bounty/Capture modes switch to track 2 when the flag is picked up by an opponent, and switch back to track 1 when it is dropped.
 * Track 3 seems to be an "accent" voice that gets turned on or off at some points during the match; usually this has just track bit 7 (except for 35).
+* Not yet sure whether switching tracks works as an "overlay" or replaces all the track bits
 
 | ID | Name | Description | Track 1 | Track 2 | Track 3 |
 :- | :- | :- | :- | :- | :-
