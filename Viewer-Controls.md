@@ -118,6 +118,8 @@ Selection highlighting (enabled by default) will make the selected item flash wh
 
 Entity selection controls:
 
+| Control | Description |
+:- | :-
 `Ctrl`+`X` | Look at parent entity
 `Ctrl`+`Shift`+`X` | Look at child entity
 `2` | Show next recolor
