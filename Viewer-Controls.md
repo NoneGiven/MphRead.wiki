@@ -77,6 +77,7 @@ When enabled, the hidden nodes option will display nodes that are never seen in-
 :- | :-
 `Z`, `Shift`+`Z` | Cycle volume display forward/back
 `Q` | Toggle volume edges
+`Alt`+`H` | Toggle hiding of volumes that don't belong to the currently selected entity
 
 Volume display will cycle through the following options (starting with "None" by default):
 
@@ -104,8 +105,7 @@ Common selection controls:
 
 | Control | Description |
 :- | :-
-`M` | Cycle selection mode forward
-`Shift`+`M` | Cycle selection mode backward
+`M`, `Shift`+`M` | Cycle selection mode forward/back
 `Ctrl`+`Shift`+`M` | Clear selection
 `H` | Toggle selection highlighting
 `+` | Select next item
