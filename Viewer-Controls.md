@@ -111,9 +111,23 @@ Common selection controls:
 `+` | Select next item
 `-` | Select previous item
 `0` | Toggle visibility of selection
+`X` | Look at selection
 `Ctrl`+`U` | Unload selected entity
 
-Selection highlighting (enabled by default) will make the selected item flash white.
+Selection highlighting (enabled by default) will make the selected item flash white (entity), yellow (model), green (node), or pink (mesh).
+
+Entity selection controls:
+
+`Ctrl`+`X` | Look at parent entity
+`Ctrl`+`Shift`+`X` | Look at child entity
+`2` | Show next recolor
+`1` | Show previous recolor
+(Hold `Alt`)+ | 
+`W`, `A`, `S`, `D` | Move forward, left, back, right
+`Space`, `V` | Move up, down
+`Up`, `Left`,<br>`Down`, `Right` | Rotate
+
+If selection highlighting is enabled, the selected entity's parent will be highlighted in red and its child will be highlighted in blue.
 
 Model selection controls:
 
@@ -123,17 +137,6 @@ Model selection controls:
 `Alt`+`-` | Select previous node animation
 `Ctrl`+`Alt`+`+` | Select next material animation
 `Ctrl`+`Alt`+`-` | Select previous material animation
-
-`Ctrl`+`X` | Look at parent entity of selection
-`Ctrl`+`Shift`+`X` | Look at child entity of selection
-`2` | Show next recolor of selection
-`1` | Show previous recolor of selection
-(Hold `Alt`)+ | 
-`W`, `A`, `S`, `D` | Move model forward, left, back, right
-`Space`, `V` | Move model up, down
-`Up`, `Left`,<br>`Down`, `Right` | Rotate model
-
-If the selected model is an entity, then additional controls are available to go to/look at its parent and child entities, if any. Additionally, if selection highlighting is enabled, the selected entity's parent will be highlighted in red and its child will be highlighted in blue.
 
 Node selection controls:
 
