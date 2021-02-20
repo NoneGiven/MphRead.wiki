@@ -56,6 +56,8 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x84D | 0x020DB881 | 1 | byte | Last kill
 0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
 
+* Equip info struct (size = 0x14) starts at 0x850 (0x020DB884)
+
 Various alt form values:
 
 * Lockjaw active bomb count
