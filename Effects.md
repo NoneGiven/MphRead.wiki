@@ -141,7 +141,7 @@ When an effect element spawns a particle, an entry is placed into a linked list 
 
 ### Effect Entry
 
-When an entity spawns an effect and wants to keep a reference to it, it requests an effect entry. The entry holds a pointer to the list of effect element entries belonging to the effect. The entity can use the effect entry in order to update the element transforms when the entity moves, or to destroy the effect when needed. Each element entry also holds a reference to its parent effect entry if any, and may change its behavior when it's present (such as not destroying itself immediately on expiration, so the entity can decide what to do with it).
+When an entity spawns an effect and wants to keep a reference to it, it requests an effect entry. The entry holds a pointer to the list of effect element entries belonging to the effect. The entity can use the effect entry in order to update the element transforms when the entity moves, or to destroy the effect when needed. Each element entry also holds a reference to its parent effect entry if any, and may change its behavior when it's present (such as not destroying itself on expiration, so the entity can decide what to do with it).
 
 ### Single Particle Entry
 
@@ -166,3 +166,8 @@ The order of operations for processing is as follows:
 
 ### Element Lifespan
 
+When an effect is spawned, each element entry records its spawn time as the game's global elapsed time value, and sets an expiration time equal to the spawn time plus the lifespan value. When an element is processed, it checks the current global elapsed time against its expiration time to see if it has been reached. When an element reaches its expiration time, by default is is destroyed. This means detaching its list of particle entries and removing the element entry from the global list, so the element is no longer processed and its particles are no longer processed or drawn.
+
+There are two factors that can prevent element destruction upon expiration: element flags bit 4 (keep alive) or the presence of an effect entry. In both cases, the expired element is still processed and its particles are still processed and drawn, but it cannot spawn any new particles. The keep alive flag will allow the element to stay alive until all its spawned particles have expired, at which point it will be destroyed. The presence of an effect entry will keep the element alive indefinitely, until the entity holding the effect entry reference decides to destroy it.
+
+If an element is not expired, flags bit 19 (extend element) may extend its expiration time. When this flag is set, if the time since creation surpasses the element's buffer time value,  the element's creation and expiration times are both increased by the buffer time value and decreased by the drain time value. This essentially renews the element each time its age reaches the buffer time value, resetting its timers as if it has just been created, but also shortening its renewed lifespan by the drain time value each time this happens.
