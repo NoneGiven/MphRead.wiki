@@ -274,3 +274,26 @@ In practice, this is only used by one effect, `hangingDrip`, which has one parti
 
 ## Drawing
 
+### Functions
+
+Each element sets a pointer to a "set vectors" function and a "draw" function based on its draw type and some flags bits.
+
+* If element flags bit 2 (use mesh) is set:
+  * Use draw func `D0`
+  * If draw type is 3:
+    * Use vecs func `D4`
+  * Else:
+    * Use vecs func `D8`
+
+* Else, if bit 2 is cleared:
+
+<table><tbody>
+<tr><th>Draw Type</th><th>Vecs Func</th><th colspan="2">Draw Func</th></tr>
+<tr><th></th><th></th><th>Bit 0 set</th><th>Bit 0 cleared</th></tr>
+<tr><td>1</td><td><code>B0</code></td><td><code>B4</code></td><td><code>B8</code></td></tr>
+<tr><td>2</td><td><code>BC</code></td><td><code>B4</code></td><td><code>B8</code></td></tr>
+<tr><td>3</td><td><code>C0</code></td><td colspan="2"><code>C4</code></td></tr>
+<tr><td>4</td><td><code>B0</code></td><td><code>C8</code></td><td><code>CC</code></td></tr>
+<tr><td>5</td><td><code>BC</code></td><td><code>C8</code></td><td><code>CC</code></td></tr>
+<tr><td>6</td><td><code>C0</code></td><td colspan="2"><code>D0</code></td></tr>
+</tbody></table>
