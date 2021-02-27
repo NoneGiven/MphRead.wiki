@@ -263,9 +263,12 @@ Effect files which don't appear to have a corresponding entry in the above list:
 * `powerBeamNoSplatMP`
 * `sparksDown`
 
-Related files from the `effectsBase` archive:
-* `deathParticle`
-* `geo1`
-* `particles`
-* `particles2`
-* `TearParticle` (not in archive)
+Related model files:
+* `effectsBase` archive
+  * `deathParticle`
+  * `geo1`
+  * `particles`
+  * `particles2`
+* `models`
+  * `quads`
+  * `TearParticle`
