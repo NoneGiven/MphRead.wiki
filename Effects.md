@@ -316,3 +316,7 @@ Draw:
 With the exception of draw func `DC`, particles are drawn by computing the four vertices of a quad and their associated UVs, and rendering the quad using the material ID from the particle definition. Which particle definition to draw for a given particle entry depends on the particle definition ID, which is set to 0 on spawn and can be updated by a function call during processing.
 
 If element flags bit 0 (use transform) is set, the element transform is multiplied with the modelview transform matrix during the draw step each frame. This flag can also cause a different draw func pointer to be set, which accounts for the different ways the element transform is applied (once on spawn if the flag is cleared, or every frame if the flag is set).
+
+## Functions/Actions
+
+Todo
