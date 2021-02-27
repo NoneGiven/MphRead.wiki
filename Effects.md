@@ -16,7 +16,7 @@ The `PS` files each contain one effect definition, where an effect is defined as
 0x0C | 4 | uint | Unused Count | Also a number of functions, but not used
 0x10 | 4 | uint | Unused Offset | Also an offset to functions, but not used
 0x14 | 4 | uint | Element Count | Number of effect elements
-0x18 | 4 | uint | Element Offset | Offset to effect elements
+0x18 | 4 | uint | Element Offset | Offset to effect element offset list
 
 The unused function count and offsets are processed by the game when loading the file, but they are never used for anything after that.
 
@@ -57,3 +57,23 @@ Example from `blastCapHit_PS.bin`:
 ```
 
 ### Elements
+
+The element offset at `0x18` of the header points to a list of offsets with length equal to the element count at `0x14`. Each of these offsets points to an effect element struct.
+
+* Size: 0x74 (132)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 32 | char[] | Name | Name of the effect element
+0x20 | 32 | char[] | Model Name | Name of the model for this element's particle graphics
+0x40 | 4 | uint | Particle Count | Number of particle definitions
+0x44 | 4 | uint | Particle Offset | Offset to list of particle name offsets
+0x48 | 4 | uint | Flags | Effect element flags
+0x4C | 12 | vec3 | Acceleration | Acceleration value for spawned particles
+0x58 | 4 | uint | Child Effect ID | Effect spawned when this effect expires
+0x5C | 4 | fx32 | Lifespan | Length of time over which the effect will spawn particles
+0x60 | 4 | fx32 | Drain Time | Extra decrease value for lifespan
+0x64 | 4 | fx32 | Buffer Time | Extra increase value for lifespan
+0x68 | 4 | uint | Draw Type | ID for method by which particles will be drawn
+0x6C | 4 | uint | Function Count | Number of functions this element uses
+0x70 | 4 | uint | Function Offset | Offset to list of element function metadata
