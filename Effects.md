@@ -279,7 +279,7 @@ In practice, this is only used by one effect, `hangingDrip`, which has one parti
 Each element sets a pointer to a "set vectors" function and a "draw" function based on its draw type and some flags bits.
 
 * If element flags bit 2 (use mesh) is set:
-  * Use draw func `D0`
+  * Use draw func `DC`
   * If draw type is 3:
     * Use vecs func `D4`
   * Else:
@@ -297,3 +297,23 @@ Each element sets a pointer to a "set vectors" function and a "draw" function ba
 <tr><td>5</td><td><code>BC</code></td><td><code>C8</code></td><td><code>CC</code></td></tr>
 <tr><td>6</td><td><code>C0</code></td><td colspan="2"><code>D0</code></td></tr>
 </tbody></table>
+
+#### Vecs B0
+
+Sets vectors for ordinary spherical billboard rendering of a flat quad.
+
+#### Vecs BC
+
+Sets vectors for rendering a flat quad which always faces the unit Y direction.
+
+#### Vecs C0
+
+Sets vectors for spherical billboard rendering of a flat quad, where the facing direction is perpendicular to the camera direction instead of parallel.
+
+#### Vecs D4
+
+Sets vectors for non-billboard rendering of a model node. Not used by any effects in the game.
+
+#### Vecs D8
+
+Sets vectors for spherical billboard rendering of a model node.
