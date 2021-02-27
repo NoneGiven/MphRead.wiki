@@ -170,6 +170,8 @@ The order of operations for processing is as follows:
 
 When an effect is spawned, each element entry records its spawn time as the game's global elapsed time value, and sets an expiration time equal to the spawn time plus the lifespan value. When an element is processed, it checks the current global elapsed time against its expiration time to see if it has been reached. When an element reaches its expiration time, by default it is destroyed. This means detaching its list of particle entries and removing the element entry from the global list, so the element is no longer processed and its particles are no longer processed or drawn.
 
+An element which is spawned during effect processing (that is, a child effect) has its creation time increased by the elapsed time for one frame.
+
 #### Keep Alive
 
 There are two factors that can prevent element destruction upon expiration: element flags bit 4 (keep alive) or the presence of an effect entry. In both cases, the expired element is still processed and its particles are still processed and drawn, but it cannot spawn any new particles. The keep alive flag will allow the element to stay alive until all its spawned particles have expired, at which point it will be destroyed. The presence of an effect entry will keep the element alive indefinitely, until the entity holding the effect entry reference decides to destroy it.
@@ -198,7 +200,7 @@ If a function is assigned to action 16 (set new particle position), it is called
 
 If a function is assigned to action 15 (set new particle speed), it is called to set the initial speed of the particle. Otherwise, the X/Y/Z speed values are all set to zero.
 
-If element flags bit 0 (use transform) is cleared, the new particle's position and speed vectors are multiplied by the element's transform matrix. If the flag is set, the element transform will be accounted for later in particle processing instead of in this one-time spawn usage.
+If element flags bit 0 (use transform) is cleared, the new particle's position and speed vectors are multiplied by the element's transform matrix. If the flag is set, the element transform will be accounted for later in particle drawing instead of in this one-time spawn usage.
 
 #### Read-Only Fields
 
@@ -266,6 +268,9 @@ If element flags bit 1 (use acceleration) is set, the element's acceleration val
 
 #### Child Effect Spawning
 
-If the particle is expired and about to be destroyed, and element flags bit 7 (spawn child effect) is set, the element's child effect is spawned. The spawn position of the new effect is the particle's current position, and the facing vector is the negation of the particle's current speed.
+If the particle is expired and about to be destroyed, and element flags bit 7 (spawn child effect) is set, the element's child effect is spawned. The spawn position of the new effect is the particle's current position, and the up vector is the negation of the particle's current speed.
 
 In practice, this is only used by one effect, `hangingDrip`, which has one particle that moves downward and spawns its child effect, `hangingSplash`, upon collision with the ground.
+
+## Drawing
+
