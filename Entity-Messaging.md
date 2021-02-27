@@ -35,7 +35,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 5 | [SetActive](#SetActive) | Activates or deactivates the target
 6 | [Destroyed](#Destroyed) | Active/cooldown-related for spawners, unlinks beam, etc.
 7 | Damage | 
-9 |  | Sent to trigger volumes of subtype 1, decrements their counter to activation
+9 | Trigger | Sent to trigger volumes of subtype 1, decrements their counter to activation
 12 |  | Sound/music-related?
 15 | Gravity | 
 16 |  | Unlock door/force field?
