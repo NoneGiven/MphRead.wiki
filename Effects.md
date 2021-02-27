@@ -166,8 +166,68 @@ The order of operations for processing is as follows:
 
 ### Element Lifespan
 
-When an effect is spawned, each element entry records its spawn time as the game's global elapsed time value, and sets an expiration time equal to the spawn time plus the lifespan value. When an element is processed, it checks the current global elapsed time against its expiration time to see if it has been reached. When an element reaches its expiration time, by default is is destroyed. This means detaching its list of particle entries and removing the element entry from the global list, so the element is no longer processed and its particles are no longer processed or drawn.
+#### Expiration
+
+When an effect is spawned, each element entry records its spawn time as the game's global elapsed time value, and sets an expiration time equal to the spawn time plus the lifespan value. When an element is processed, it checks the current global elapsed time against its expiration time to see if it has been reached. When an element reaches its expiration time, by default it is destroyed. This means detaching its list of particle entries and removing the element entry from the global list, so the element is no longer processed and its particles are no longer processed or drawn.
+
+#### Keep Alive
 
 There are two factors that can prevent element destruction upon expiration: element flags bit 4 (keep alive) or the presence of an effect entry. In both cases, the expired element is still processed and its particles are still processed and drawn, but it cannot spawn any new particles. The keep alive flag will allow the element to stay alive until all its spawned particles have expired, at which point it will be destroyed. The presence of an effect entry will keep the element alive indefinitely, until the entity holding the effect entry reference decides to destroy it.
 
+#### Buffer/Drain Time
+
 If an element is not expired, flags bit 19 (extend element) may extend its expiration time. When this flag is set, if the time since creation surpasses the element's buffer time value,  the element's creation and expiration times are both increased by the buffer time value and decreased by the drain time value. This essentially renews the element each time its age reaches the buffer time value, resetting its timers as if it has just been created, but also shortening its renewed lifespan by the drain time value each time this happens.
+
+### Element Transform
+
+By default, an effect element entry keeps the position and rotation it was spawned with. If an entity spawned the effect and obtained an effect entry, it can manually update each element's transforms to match its own. Additionally, a matrix pointer can be passed when spawning the effect, in which case the element will use it during the processing step to multiply its transform by the matrix at the pointer's destination. This only occurs if the element is non-expired.
+
+### Particle Spawning
+
+#### Amount Field
+
+A non-expired element will call the function assigned to action 14 (increase particle amount) in order to increase its particle amount field. After the increase, a number of particles equal to the whole number part of the value will be spawned, and the value will be decreased by that amount. For example, if the value after increase is `2.5`, two particles will be spawned, and the value will be reduced to `0.5`.
+
+#### Entry Creation
+
+New particles are initially created with a particle definition index of 0. Particles are also given a portion value indicating the percentage of this element's particles spawned so far this frame. For example, if an element is spawning four particles, the first will have a portion of 0%, the second will have 25%, the third 50%, and the fourth 75%. This value may be used by the spawn function calls detailed below.
+
+#### Position
+
+If a function is assigned to action 16 (set new particle position), it is called to set the initial position of the particle. Otherwise, the X/Y/Z position values are all set to zero.
+
+#### Speed
+
+If a function is assigned to action 15 (set new particle speed), it is called to set the initial speed of the particle. Otherwise, the X/Y/Z speed values are all set to zero.
+
+#### Transform
+
+If element flags bit 0 (use transform) is cleared, the new particle's position and speed vectors are multiplied by the element's transform matrix. If the flag is set, the element transform will be accounted for later in particle processing instead of in this one-time spawn usage.
+
+#### Read-Only Fields
+
+If functions are assigned to actions 25 (set particle read-only field 1), 26 (set particle read-only field 2), 27 (set particle read-only field 3), or 28 (set particle read-only field 4), they are called to set the corresponding field of the particle. Otherwise, each field is set to the corresponding field of the element entry.
+
+#### Lifespan
+
+Like elements, particle are assigned the current global elapsed time as their creation time value. If a function is assigned to action 17 (set new particle lifespan), it is called to set the lifespan, and the particle's expiration time is based on that value. Otherwise, the lifespan is set to the element's lifespan value, and the particle's expiration time is based on that.
+
+Note: In the case where a function is called here, the element's lifespan value is temporarily treated as `1.0` during the function call instead of its actual value.
+
+#### One-Time Set Functions
+
+For several fields of the new particle, the function assigned to the relevant action is called on spawn if that function is a constant return function (func ID 4 for vectors and func ID 42 for integers). The function is then unassigned from the action so it is not called again during particle processing. See below for more information about function types.
+
+| ID | Action | Type |
+:- | :- | :-
+18 | Update particle speed | Vector
+20 | Set particle red | Integer
+21 | Set particle green | Integer
+22 | Set particle blue | Integer
+19 | Set particle alpha | Integer
+23 | Set particle scale | Integer
+24 | Set particle rotation | Integer
+29 | Set particle read/write field 1 | Integer
+30 | Set particle read/write field 2 | Integer
+31 | Set particle read/write field 3 | Integer
+32 | Set particle read/write field 4 | Integer
