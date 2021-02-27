@@ -190,7 +190,7 @@ A non-expired element will call the function assigned to action 14 (increase par
 
 #### Entry Creation
 
-New particles are initially created with a particle definition index of 0. Particles are also given a portion value indicating the percentage of this element's particles spawned so far this frame. For example, if an element is spawning four particles, the first will have a portion of 0%, the second will have 25%, the third 50%, and the fourth 75%. This value may be used by the spawn function calls detailed below.
+New particles are initially created with a particle definition index of 0. Particles are also given a portion value indicating the percentage of this element's particles spawned so far this frame. For example, if an element is spawning four particles, the first will have a portion of `0.0`, the second will have `0.25`, the third `0.5`, and the fourth `0.75`. This value may be used by function calls during spawning and/or processing.
 
 #### Position
 
@@ -233,3 +233,9 @@ If there is no function assigned, or the function assigned is not a constant ret
 30 | Set particle read/write field 2 | Integer | N/A
 31 | Set particle read/write field 3 | Integer | N/A
 32 | Set particle read/write field 4 | Integer | N/A
+
+### Particle Processing
+
+#### Lifespan
+
+Particles follow similar lifespan rules to elements, checking the global elapsed time against their expiration time field. A particle that reaches its expiration time is always destroyed and removed from processing/drawing. Non-expired particles can have their lifespans renewed using the [Buffer/Drain Time](#BufferDrain-Time) values of the element. For this to apply to particles, both the element flags bits 19 (extend element) and 5 (extend particle) must be set.
