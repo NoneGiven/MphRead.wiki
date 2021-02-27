@@ -96,7 +96,7 @@ The element offset at `0x18` of the header points to a list of offsets with leng
 
 ### Element Functions
 
-The function offset at `0x70` of the element struct points to a list of integer pairs with length equal to the count at `0x6C`. Each pair consists of an action ID and a function metadata offset. The offset follows the same rules as described above in [Effect Functions](#Effect-Functions), pointing to the function ID field of a metadata block.
+The function offset at `0x70` of the element struct points to a list of integer pairs with length equal to the count at `0x6C`. Each pair consists of an action ID and a function metadata offset. The offset follows the same rules as described above in [Effect Functions](#Effect-Functions), pointing to the function ID field of a function metadata block.
 
 | ID | Action |
 :- | :-
@@ -126,3 +126,23 @@ The function offset at `0x70` of the element struct points to a list of integer 
 The particle name offset at `0x44` of the element struct points to a list of offsets with length equal to the count at `0x40`. Each of these offsets points to a name string with a maximum length of 16 characters, each of which represents a particle definition that the element will be able to spawn.
 
 A particle definition is parsed by loading the model referred to by the element's model name string at `0x20` and finding the node with the same name as the particle name. The particle definition then contains a reference to the node and the material ID of the mesh associated with that node.
+
+## Spawning & Management
+
+Effect, element, and particle instances are be spawned and managed in different ways. Each of these parts of an effect has an associated "entry" type which are used to keep track of and process spawned instances.
+
+### Effect Element Entry
+
+When an effect is spawned, each of its elements gets an entry in a linked list of effect elements entries. This is the primary list which the game iterates in order to process and draw effects. Each entry has its own transform, timers, and state, as well as a reference to a linked list of the particles which it has spawned.
+
+### Effect Particle Entry
+
+When an effect element spawns a particle, an entry is placed into a linked list to keep track of its timers, position, and other state. When each element is processed, it iterates its own list of particles in order to process and then draw them.
+
+### Effect Entry
+
+When an entity spawns an effect and wants to keep a reference to it, it requests an effect entry. The entry holds a pointer to the list of effect element entries belonging to the effect. The entity can use the effect entry in order to update the element transforms when the entity moves, or to destroy the effect when needed. Each element entry also holds a reference to its parent effect entry if any, and may change its behavior when it's present (such as not destroying itself immediately on expiration, so the entity can decide what to do with it).
+
+### Single Particle Entry
+
+Separately from the effect system, any entity can specify a standalone particle to be drawn on that frame. These are maintained in a linked list for the duration of the frame, and then cleared after being drawn. They hold a position, a color, and a particle definition reference.
