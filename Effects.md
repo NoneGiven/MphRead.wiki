@@ -20,9 +20,9 @@ The `PS` files each contain one effect definition, where an effect is defined as
 
 The unused function count and offsets are processed by the game when loading the file, but they are never used for anything after that.
 
-### Functions
+### Effect Functions
 
-The function offset at `0x08` of the header points to a list of offsets with length equal to the function count at `0x04`. Each of these offsets points to a function metadata block, but not strictly to the start of the data. The blocks have the following format:
+The function offset at `0x08` of the header points to a list of offsets with length equal to the count at `0x04`. Each of these offsets points to a function metadata block, but not strictly to the start of the data. The blocks have the following format:
 
 ```
 param 0 value
@@ -58,7 +58,7 @@ Example from `blastCapHit_PS.bin`:
 
 ### Elements
 
-The element offset at `0x18` of the header points to a list of offsets with length equal to the element count at `0x14`. Each of these offsets points to an effect element struct.
+The element offset at `0x18` of the header points to a list of offsets with length equal to the count at `0x14`. Each of these offsets points to an effect element struct.
 
 * Size: 0x74 (132)
 
@@ -93,3 +93,36 @@ The element offset at `0x18` of the header points to a list of offsets with leng
 8 | 0x100 | Destroy on detach | When set, detaching an effect element entry will destroy it immediately
 19 | 0x80000 | Extend element | Use drain/buffer times to extend element lifespan
 20 | 0x100000 | Draw enabled | Draw if set, skip drawing if cleared
+
+### Element Functions
+
+The function offset at `0x70` of the element struct points to a list of integer pairs with length equal to the count at `0x6C`. Each pair consists of an action ID and a function metadata offset. The offset follows the same rules as described above in [Effect Functions](#Effect Functions), pointing to the function ID field of a metadata block.
+
+| ID | Action |
+:- | :-
+9 | Set particle ID
+14 | Increase particle amount
+15 | Set new particle speed
+16 | Set new particle position
+17 | Set new particle lifespan
+18 | Update particle speed
+19 | Set particle alpha
+20 | Set particle red
+21 | Set particle green
+22 | Set particle blue
+23 | Set particle scale
+24 | Set particle rotation
+25 | Set particle read-only field 1
+26 | Set particle read-only field 2
+27 | Set particle read-only field 3
+28 | Set particle read-only field 4
+29 | Set particle read/write field 1
+30 | Set particle read/write field 2
+31 | Set particle read/write field 3
+32 | Set particle read/write field 4
+
+### Particle Definitions
+
+The particle name offset at `0x44` of the element struct points to a list of offsets with length equal to the count at `0x40`. Each of these offsets points to a name string with a maximum length of 16 characters, each of which represents a particle definition that the element will be able to spawn.
+
+A particle definition is parsed by loading the model referred to by the element's model name string at `0x20` and finding the node with the same name as the particle name. The particle definition then contains a reference to the node and the material ID of the mesh associated with that node.
