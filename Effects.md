@@ -319,4 +319,10 @@ If element flags bit 0 (use transform) is set, the element transform is multipli
 
 ## Functions/Actions
 
-Todo
+When a function assigned to an action is called, it can do one or more of the following: return a constant, return a value from its parameter list, return a field of the currently processed effect element entry (and/or effect particle entry if the function is being called for a particle), or calculate a value using all of the above. The most common values used in calculation are the lifespan of the element/particle, especially its current age as percentage of its total lifespan.
+
+Functions also often use parameters as offsets (converted to pointers at runtime) into the function metadata blocks to call other functions. For example, func ID 17 calls the functions pointed to by its parameters 0 and 1 to get two vectors, adds the vectors together, and returns the result.
+
+There are two types of functions: vector functions which take a pointer to a `vec3` as input and modify it, and integer functions return a fixed-point integer value. For vector functions, func ID 4 is considered a constant return function because the values it sets on the vector come directly from its parameter list, with no calls to other functions or calculations using the element/particle fields. Likewise, func ID 42 is the constant return integer function.
+
+If a function accesses a field of the currently processed particle, then in practice it is only called for particles and not elements.
