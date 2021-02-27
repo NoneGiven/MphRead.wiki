@@ -298,22 +298,17 @@ Each element sets a pointer to a "set vectors" function and a "draw" function ba
 <tr><td>6</td><td><code>C0</code></td><td colspan="2"><code>D0</code></td></tr>
 </tbody></table>
 
-#### Vecs B0
+Vecs:
 
-Sets vectors for ordinary spherical billboard rendering of a flat quad.
+* `B0`: Sets vectors for ordinary spherical billboard rendering of a flat quad.
+* `BC`: Sets vectors for rendering a flat quad which always faces the unit Y direction.
+* `C0`: Sets vectors for spherical billboard rendering of a flat quad, where the facing direction is perpendicular to the camera direction instead of parallel.
+* `D4`: Sets vectors for non-billboard rendering of a model node. Not used by any effects in the game.
+* `D8`: Sets vectors for spherical billboard rendering of a model node.
 
-#### Vecs BC
+Draw:
 
-Sets vectors for rendering a flat quad which always faces the unit Y direction.
-
-#### Vecs C0
-
-Sets vectors for spherical billboard rendering of a flat quad, where the facing direction is perpendicular to the camera direction instead of parallel.
-
-#### Vecs D4
-
-Sets vectors for non-billboard rendering of a model node. Not used by any effects in the game.
-
-#### Vecs D8
-
-Sets vectors for spherical billboard rendering of a model node.
+* `B8`/`B4`: Draw quad with/without accounting for the element transform.
+* `CC`/`C8`: Draw quad with/without accounting for the element transform, accounting for particle rotation.
+* `C4`/`D0`: Draw quad accounting for particle rotation, if the particle's speed is non-zero.
+* `DC`: Draw the node associated with the particle definition.
