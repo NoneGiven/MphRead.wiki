@@ -218,7 +218,9 @@ Note: In the case where a function is called here, the element's lifespan value 
 
 For several fields of the new particle, the function assigned to the relevant action is called on spawn if that function is a constant return function (func ID 4 for vectors and func ID 42 for integers). The function is then unassigned from the action so it is not called again during particle processing. See below for more information about function types.
 
-| ID | Action | Type | Value if no function assigned
+If there is no function assigned, or the function assigned is not a constant return function, a default value is set for some fields.
+
+| ID | Action | Type | Default
 :- | :- | :- | :-
 18 | Update particle speed | Vector | N/A
 20 | Set particle red | Integer | `1.0`
