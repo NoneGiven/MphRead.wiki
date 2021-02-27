@@ -100,7 +100,7 @@ The function offset at `0x70` of the element struct points to a list of integer 
 
 | ID | Action |
 :- | :-
-9 | Set particle ID
+9 | Set particle definition ID
 14 | Increase particle amount
 15 | Set new particle speed
 16 | Set new particle position
@@ -176,7 +176,7 @@ There are two factors that can prevent element destruction upon expiration: elem
 
 #### Buffer/Drain Time
 
-If an element is not expired, flags bit 19 (extend element) may extend its expiration time. When this flag is set, if the time since creation surpasses the element's buffer time value,  the element's creation and expiration times are both increased by the buffer time value and decreased by the drain time value. This essentially renews the element each time its age reaches the buffer time value, resetting its timers as if it has just been created, but also shortening its renewed lifespan by the drain time value each time this happens.
+If an element is not expired, flags bit 19 (extend element) may extend its expiration time. When this flag is set, if the time since creation exceeds the element's buffer time value,  the element's creation and expiration times are both increased by the buffer time value and decreased by the drain time value. This essentially renews the element each time its age reaches the buffer time value, resetting its timers as if it has just been created, but also shortening its renewed lifespan by the drain time value each time this happens.
 
 ### Element Transform
 
@@ -192,15 +192,11 @@ A non-expired element will call the function assigned to action 14 (increase par
 
 New particles are initially created with a particle definition index of 0. Particles are also given a portion value indicating the percentage of this element's particles spawned so far this frame. For example, if an element is spawning four particles, the first will have a portion of `0.0`, the second will have `0.25`, the third `0.5`, and the fourth `0.75`. This value may be used by function calls during spawning and/or processing.
 
-#### Position
+#### Transform
 
 If a function is assigned to action 16 (set new particle position), it is called to set the initial position of the particle. Otherwise, the X/Y/Z position values are all set to zero.
 
-#### Speed
-
 If a function is assigned to action 15 (set new particle speed), it is called to set the initial speed of the particle. Otherwise, the X/Y/Z speed values are all set to zero.
-
-#### Transform
 
 If element flags bit 0 (use transform) is cleared, the new particle's position and speed vectors are multiplied by the element's transform matrix. If the flag is set, the element transform will be accounted for later in particle processing instead of in this one-time spawn usage.
 
@@ -238,4 +234,28 @@ If there is no function assigned, or the function assigned is not a constant ret
 
 #### Lifespan
 
-Particles follow similar lifespan rules to elements, checking the global elapsed time against their expiration time field. A particle that reaches its expiration time is always destroyed and removed from processing/drawing. Non-expired particles can have their lifespans renewed using the [Buffer/Drain Time](#BufferDrain-Time) values of the element. For this to apply to particles, both the element flags bits 19 (extend element) and 5 (extend particle) must be set.
+Particles follow similar lifespan rules to elements, checking the global elapsed time against their expiration time field. A particle that reaches its expiration time is always destroyed and removed from processing/drawing. Non-expired particles can have their lifespans renewed using the [Buffer/Drain Time](#BufferDrain-Time) values of the element. In order for this to apply to particles, both the element flags bits 19 (extend element) and 5 (extend particle) must be set.
+
+#### Processing Functions
+
+If a function is assigned to one of various actions, it is called every frame during processing to set the corresponding field of the particle. If no function is assigned, the field is not updated during processing.
+
+| ID | Action |
+:- | :-
+29 | Set particle read/write field 1
+30 | Set particle read/write field 2
+31 | Set particle read/write field 3
+32 | Set particle read/write field 4
+9 | Set particle definition ID
+18 | Update particle speed
+20 | Set particle red
+21 | Set particle green
+22 | Set particle blue
+19 | Set particle alpha
+23 | Set particle scale
+24 | Set particle rotation
+
+Notes:
+* The particle definition ID returned from the function call is truncated from fixed-point to a whole number
+* If the particle definition ID is exceeds the element's particle definition count, it is set to the highest valid index
+* If the alpha value is less than zero after the function call, it is set to zero
