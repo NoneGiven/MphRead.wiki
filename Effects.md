@@ -146,3 +146,18 @@ When an entity spawns an effect and wants to keep a reference to it, it requests
 ### Single Particle Entry
 
 Separately from the effect system, any entity can specify a standalone particle to be drawn on that frame. These are maintained in a linked list for the duration of the frame, and then cleared after being drawn. They hold a position, a color, and a particle definition reference.
+
+## Processing
+
+Effect processing is done for every effect element entry on every frame. The order of operations is as follows:
+
+* For each element entry:
+  * If the element expiration time has been reached, and nothing is blocking destruction, destroy the element
+  * Else, if particle spawning is still enabled, increase particle amount
+  * For each particle to be spawned:
+    * Create a particle entry
+    * Call functions to set new particle properties
+  * For each spawned particle:
+    * If the particle expiration time has been reached, and nothing is blocking destruction, destroy the particle
+    * If the particle is destroyed, and child effect spawning is enabled, spawn the child effect
+    * Else, call functions to update particle properties
