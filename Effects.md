@@ -149,15 +149,20 @@ Separately from the effect system, any entity can specify a standalone particle 
 
 ## Processing
 
-Effect processing is done for every effect element entry on every frame. The order of operations is as follows:
+Effect processing is done for every effect element entry on every frame. Note that time amounts in effect processing use fixed-point elapsed time values in seconds rather than frame counts, which allows most processing to work independent of the frame rate. However, there is some logic that relies on one-time events happening "this frame" or "next frame."
+
+The order of operations for processing is as follows:
 
 * For each element entry:
   * If the element expiration time has been reached, and nothing is blocking destruction, destroy the element
   * Else, if particle spawning is still enabled, increase particle amount
   * For each particle to be spawned:
-    * Create a particle entry and add to the list
-    * Call functions to set new particle properties
+    * Create a particle entry and add it to the element's list
+    * Call functions to set the new particle's properties
   * For each particle entry in the list:
     * If the particle expiration time has been reached, and nothing is blocking destruction, destroy the particle
     * If the particle is destroyed, and child effect spawning is enabled, spawn the child effect
-    * Else, call functions to update particle properties
+    * Else, call functions to update the particle's properties
+
+### Element Lifespan
+
