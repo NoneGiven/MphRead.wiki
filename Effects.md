@@ -218,16 +218,16 @@ Note: In the case where a function is called here, the element's lifespan value 
 
 For several fields of the new particle, the function assigned to the relevant action is called on spawn if that function is a constant return function (func ID 4 for vectors and func ID 42 for integers). The function is then unassigned from the action so it is not called again during particle processing. See below for more information about function types.
 
-| ID | Action | Type |
-:- | :- | :-
-18 | Update particle speed | Vector
-20 | Set particle red | Integer
-21 | Set particle green | Integer
-22 | Set particle blue | Integer
-19 | Set particle alpha | Integer
-23 | Set particle scale | Integer
-24 | Set particle rotation | Integer
-29 | Set particle read/write field 1 | Integer
-30 | Set particle read/write field 2 | Integer
-31 | Set particle read/write field 3 | Integer
-32 | Set particle read/write field 4 | Integer
+| ID | Action | Type | Value if no function assigned
+:- | :- | :- | :-
+18 | Update particle speed | Vector | N/A
+20 | Set particle red | Integer | `1.0`
+21 | Set particle green | Integer | `1.0`
+22 | Set particle blue | Integer | `1.0`
+19 | Set particle alpha | Integer | `1.0`
+23 | Set particle scale | Integer | `0.0`
+24 | Set particle rotation | Integer | N/A
+29 | Set particle read/write field 1 | Integer | N/A
+30 | Set particle read/write field 2 | Integer | N/A
+31 | Set particle read/write field 3 | Integer | N/A
+32 | Set particle read/write field 4 | Integer | N/A
