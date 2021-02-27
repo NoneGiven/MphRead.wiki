@@ -70,10 +70,26 @@ The element offset at `0x18` of the header points to a list of offsets with leng
 0x44 | 4 | uint | Particle Offset | Offset to list of particle name offsets
 0x48 | 4 | uint | Flags | Effect element flags
 0x4C | 12 | vec3 | Acceleration | Acceleration value for spawned particles
-0x58 | 4 | uint | Child Effect ID | Effect spawned when this effect expires
+0x58 | 4 | uint | Child Effect ID | Effect spawned when a particle expires
 0x5C | 4 | fx32 | Lifespan | Length of time over which the effect will spawn particles
 0x60 | 4 | fx32 | Drain Time | Extra decrease value for lifespan
 0x64 | 4 | fx32 | Buffer Time | Extra increase value for lifespan
 0x68 | 4 | uint | Draw Type | ID for method by which particles will be drawn
 0x6C | 4 | uint | Function Count | Number of functions this element uses
 0x70 | 4 | uint | Function Offset | Offset to list of element function metadata
+
+* Effect element flags
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 | Use transform | Particles will update with the element's transform (e.g. rotation) each frame
+1 | 0x2 | Use acceleration | The element acceleration value will be added to particle speed each frame
+2 | 0x4 | Use mesh | Particles will draw a mesh from their model rather than a flat texture
+3 | 0x8 | Unit spawn vecs | Unit X/Y vecs will be used instead of the spawn vectors passed to the element
+4 | 0x10 | Keep alive | While set, an expired element will stay alive until its particles have all expired
+5 | 0x20 | Extend particles | Use drain/buffer times to extend particle lifespans
+6 | 0x40 | Check collision | Expire/destroy particle if it collides while moving
+7 | 0x80 | Spawn child | Spawn child effect on particle expiration
+8 | 0x100 | Destroy on detach | When set, detaching an effect element entry will destroy it immediately
+19 | 0x80000 | Extend element | Use drain/buffer times to extend element lifespan
+20 | 0x100000 | Draw enabled | Draw if set, skip drawing if cleared
