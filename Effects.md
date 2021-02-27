@@ -96,7 +96,7 @@ The element offset at `0x18` of the header points to a list of offsets with leng
 
 ### Element Functions
 
-The function offset at `0x70` of the element struct points to a list of integer pairs with length equal to the count at `0x6C`. Each pair consists of an action ID and a function metadata offset. The offset follows the same rules as described above in [Effect Functions](#Effect Functions), pointing to the function ID field of a metadata block.
+The function offset at `0x70` of the element struct points to a list of integer pairs with length equal to the count at `0x6C`. Each pair consists of an action ID and a function metadata offset. The offset follows the same rules as described above in [Effect Functions](#Effect_Functions), pointing to the function ID field of a metadata block.
 
 | ID | Action |
 :- | :-
