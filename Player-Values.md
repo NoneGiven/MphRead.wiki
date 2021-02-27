@@ -266,6 +266,8 @@ The Imperialist does half damage when not scoped.
 6 | Weavel
 7 | Guardian
 
+An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
+
 ## Flags
 
 `some_flags`:
