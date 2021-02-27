@@ -312,3 +312,5 @@ Draw:
 * `CC`/`C8`: Draw quad with/without accounting for the element transform, accounting for particle rotation.
 * `C4`/`D0`: Draw quad accounting for particle rotation, if the particle's speed is non-zero.
 * `DC`: Draw the node associated with the particle definition.
+
+With the exception of draw func `DC`, particles are drawn by computing the four vertices of a quad and their associated UVs, and rendering the quad using the material ID from the particle definition.
