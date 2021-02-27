@@ -214,7 +214,7 @@ Note: In the case where a function is called here, the element's lifespan value 
 
 #### One-Time Set Functions
 
-For several fields of the new particle, the function assigned to the relevant action is called on spawn if that function is a constant return function (func ID 4 for vectors and func ID 42 for integers). The function is then unassigned from the action so it is not called again during particle processing. See below for more information about function types.
+For several fields of the new particle, the function assigned to the relevant action is called on spawn if that function is a constant return function (func ID 4 for vectors and func ID 42 for integers). The function is then unassigned from the action so it is not called again during particle processing. See [Functions/Actions](#FunctionsActions) below for more information about function types.
 
 If there is no function assigned, or the function assigned is not a constant return function, a default value is set for some fields.
 
