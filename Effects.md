@@ -155,9 +155,9 @@ Effect processing is done for every effect element entry on every frame. The ord
   * If the element expiration time has been reached, and nothing is blocking destruction, destroy the element
   * Else, if particle spawning is still enabled, increase particle amount
   * For each particle to be spawned:
-    * Create a particle entry
+    * Create a particle entry and add to the list
     * Call functions to set new particle properties
-  * For each spawned particle:
+  * For each particle entry in the list:
     * If the particle expiration time has been reached, and nothing is blocking destruction, destroy the particle
     * If the particle is destroyed, and child effect spawning is enabled, spawn the child effect
     * Else, call functions to update particle properties
