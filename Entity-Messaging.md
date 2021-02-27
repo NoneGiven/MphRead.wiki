@@ -52,7 +52,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 27 | [ShowWarning](#ShowWarning) | Show game message overlay with orange palette
 28 | [ShowOverlay](#ShowOverlay) | Show game message overlay with normal palette
 29 |  | Spawn item here? (moves spawner/item)
-30 |  | 
+30 |  | Initializes bot AI (e.g. goes from standing there in cutscene to attacking)
 31 |  | Sent to objects(?)/platforms when player collides, param 2 = standing on
 32 |  | Sent to platforms when beam collides, param 1 = collision result struct
 33 |  | Unlock all ("non-ID") doors?
