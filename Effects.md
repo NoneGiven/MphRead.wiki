@@ -259,3 +259,13 @@ Notes:
 * The particle definition ID returned from the function call is truncated from fixed-point to a whole number
 * If the particle definition ID is exceeds the element's particle definition count, it is set to the highest valid index
 * If the alpha value is less than zero after the function call, it is set to zero
+
+#### Movement
+
+If element flags bit 1 (use acceleration) is set, the element's acceleration value is added to the particle's speed field. The particle's position is updated by adding its speed, scaled with the elapsed time for a single frame. If element flags bit 6 (check collision) is set, collision is checked between the particle's current and intended next positions. If collision is found, the intended next position is changed to the point of collision, and the particle's expiration time is updated so it will be considered expired on the next frame.
+
+#### Child Effect Spawning
+
+If the particle is expired and about to be destroyed, and element flags bit 7 (spawn child effect) is set, the element's child effect is spawned. The spawn position of the new effect is the particle's current position, and the facing vector is the negation of the particle's current speed.
+
+In practice, this is only used by one effect, `hangingDrip`, which has one particle that moves downward and spawns its child effect, `hangingSplash`, upon collision with the ground.
