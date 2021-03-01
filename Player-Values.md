@@ -274,14 +274,14 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 |  | Gravity-related?
+0 | 0x1 | Grounded | Set while the player is resting on a floor
 1 | 0x2 |  | 
 2 | 0x4 |  | 
 3 | 0x8 |  | 
-4 | 0x10 | Surface collision | Includes platforms, standing on surface doesn't count
+4 | 0x10 | Lateral collision | Includes platforms, standing on surfaces doesn't count
 5 | 0x20 |  | 
 6 | 0x40 |  | 
-7 | 0x80 | Platform collision | Standing on platform does count
+7 | 0x80 | Platform collision | Standing on platforms does count
 8 | 0x100 | Used jump | 
 9 | 0x200 | Alt form | 
 10 | 0x400 | Draw alt form | 
