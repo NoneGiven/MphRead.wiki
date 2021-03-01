@@ -275,7 +275,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
 0 | 0x1 | Grounded | Set while the player is resting on a floor
-1 | 0x2 |  | 
+1 | 0x2 |  | Same as bit 0?
 2 | 0x4 |  | 
 3 | 0x8 |  | 
 4 | 0x10 | Lateral collision | Includes platforms, standing on surfaces doesn't count
