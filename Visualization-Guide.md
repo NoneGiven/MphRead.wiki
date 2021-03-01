@@ -138,7 +138,7 @@ If a trigger entity has the volume subtype, MphRead can display it colored accor
 * Index 4 (Inside event)
 * Index 5 (Exit event)
 
-MphRead will display area volumes colored according to the messages they send. If a message is of type 0 (none), the volume will be colored black. Examples of the colors used can be found on the [[entity page|Entity: AreaVolume]].
+MphRead will display area volumes colored according to the messages they send. If a message is of type 0 (none), the volume will be colored black. Examples of the colors used can be found on the [[entity page|Entity: AreaVolume#Examples]].
 
 ### Morph Camera Volumes
 
@@ -160,12 +160,21 @@ Some objects use a volume to determine whether to spawn their effect based on wh
 
 ### Flag Base Volumes
 
+* Index 9
+
 The flag base entity uses a volume and checks for player collision for its dropoff point. These volumes are displayed in blue.
 
 ### Defense Node Volumes
+
+* Index 10
 
 The nodes in Defender mode use a volume to determine whether a player is occupying them. These are displayed in white.
 
 ### Room Kill Plane
 
+
 Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
+
+### Room Collision Portals
+
+Collision portals are planes which are used to control the partial rendering of rooms. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When 
