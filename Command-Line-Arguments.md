@@ -46,3 +46,11 @@ See the [MPH room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) and [Fi
 ```
 
 See the [setup & export guide](https://github.com/NoneGiven/MphRead/wiki/Setup-&-Export-Guide#exporter) for more information about the `-export` / `-e` option.
+
+### Extracting
+
+```
+-extract <archive_name>
+```
+
+Individual archives in the `archives` directory can be decompressed and extracted to a corresponding folder in `archives` using the `-extract` / `-x` option. This is not necessary after `-setup` has been run once.
