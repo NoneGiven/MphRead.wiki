@@ -1,0 +1,1 @@
+MphRead can visualize various forms of information that are hidden during gameplay, such as invisible entities, collision meshes, and entity volumes. Refer to the [[Viewer Controls]] guide for a full list of the keyboard shortcuts available for navigating these visualization modes.
