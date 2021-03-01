@@ -172,9 +172,11 @@ The nodes in Defender mode use a volume to determine whether a player is occupyi
 
 ### Room Kill Plane
 
+* Index 11
 
 Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
 
 ### Room Collision Portals
+
 
 Collision portals are planes which are used to control the partial rendering of rooms. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When 
