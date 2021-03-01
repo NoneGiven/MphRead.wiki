@@ -25,7 +25,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 1 | Triggered by a threshold of message type 9s
 2 | Can't be triggered; passes received messages to parent/child
 3 | Triggers automatically (after delay, if any)
-4 | 
+4 | Trigger based on global state bits (message 42/43)
 
 ## Message types
 
