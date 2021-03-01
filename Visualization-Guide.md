@@ -176,8 +176,8 @@ The nodes in Defender mode use a volume to determine whether a player is occupyi
 
 Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
 
-### Room Collision Portals
+### Room Portals
 
 * Index 12
 
-Collision portals are planes which are used to control the partial rendering of rooms. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When 
+Portals are planes which are used to control the partial rendering of rooms when the camera crosses them. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When display is enabled, the force field portals will be rendered in purple, and the invisible portals will be rendered in green.
