@@ -119,4 +119,6 @@ Many entities have associated volumes that are used to check for collision with 
 
 Note: `Alt+H` can be used to limit volume display to the selected entity, if any. See the section below for information about entity selection.
 
-### Light Sources
+### Light Volumes
+
+TODO
