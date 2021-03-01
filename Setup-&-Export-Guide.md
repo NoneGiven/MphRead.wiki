@@ -8,7 +8,7 @@
 
 ## Viewer
 
-To view a model, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide]((https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls]((https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
+To view a model, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
 ```
 MphRead -model PickUp_EnergyExp
