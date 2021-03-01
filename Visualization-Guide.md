@@ -150,11 +150,15 @@ MphRead will display area volumes colored according to the messages they send. I
 
 * Index 6
 
+<a href="https://user-images.githubusercontent.com/2163967/109574956-d4f2f800-7abe-11eb-9d05-267f258a8322.png"><img src="https://user-images.githubusercontent.com/2163967/109574956-d4f2f800-7abe-11eb-9d05-267f258a8322.png" height="300" alt="morph-vol-1"></a>
+
 The associated volume of a morph camera entity will be colored yellow. The morph camera becomes active while the player is in alt form and inside this volume.
 
 ### Jump Pad Volumes
 
 * Index 7
+
+<a href="https://user-images.githubusercontent.com/2163967/109575055-0e2b6800-7abf-11eb-9cf5-b93cb03f1558.png"><img src="https://user-images.githubusercontent.com/2163967/109575055-0e2b6800-7abf-11eb-9cf5-b93cb03f1558.png" height="300" alt="jump-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575057-0ec3fe80-7abf-11eb-902e-e6002eee6bd3.png"><img src="https://user-images.githubusercontent.com/2163967/109575057-0ec3fe80-7abf-11eb-902e-e6002eee6bd3.png" height="300" alt="jump-vol-2"></a>
 
 Jump pads have an associated volume which is used to test for collision with the player and activate the jump pad acceleration. MphRead displays this volume in green.
 
@@ -162,23 +166,31 @@ Jump pads have an associated volume which is used to test for collision with the
 
 * Index 8
 
+<a href="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png"><img src="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png" height="300" alt="effect-vol-1"></a>
+
 Some objects use a volume to determine whether to spawn their effect based on where the camera is. MphRead displays these volumes in red.
 
 ### Flag Base Volumes
 
 * Index 9
 
-The flag base entity uses a volume and checks for player collision for its dropoff point. These volumes are displayed in blue.
+<a href="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png"><img src="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png" height="300" alt="flag-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png"><img src="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png" height="300" alt="flag-vol-2"></a>
+
+The flag base entity uses a volume and checks for player collision for its dropoff point. These volumes are displayed in white.
 
 ### Defense Node Volumes
 
 * Index 10
 
-The nodes in Defender mode use a volume to determine whether a player is occupying them. These are displayed in white.
+<a href="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png"><img src="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png" height="300" alt="defense-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png"><img src="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png" height="300" alt="defense-vol-2"></a>
+
+The nodes in the Defender and Nodes game modes use a volume to determine whether a player is occupying them. These are displayed in white.
 
 ### Room Kill Plane
 
 * Index 11
+
+<a href="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png"><img src="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png" height="300" alt="kill-plane-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png"><img src="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png" height="300" alt="kill-plane-2"></a>
 
 Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
 
