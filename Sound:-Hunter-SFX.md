@@ -28,7 +28,7 @@ There are 8 arrays of 17 shorts located at `0x0212092C`.
 
 There are 12 arrays of 6 shorts located at `0x021207E8`. All of them reference SFX data from `DGNFILES.DAT`.
 
-|  | Metal 1 | Metal 2 | Metal3 | Metal 4 | Ice | Snow | Sand | Rock | Lava | Metal 5 | Metal 6 | Metal 7 |
+|  | Metal | Orange Holo | Green Holo | Blue Holo | Ice | Snow | Sand | Rock | Lava | Acid | Gorea Wall | Unused |
 :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :- | :-
 00 | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_ICE1` | `WALK_SNOW1` | `WALK_SAND1` | `WALK_ROCK1` | `WALK_WET1` | `WALK_METAL1` | `WALK_METAL1` | `WALK_METAL1`
 01 | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_ICE2` | `WALK_SNOW2` | `WALK_SAND2` | `WALK_ROCK2` | `WALK_WET2` | `WALK_METAL2` | `WALK_METAL2` | `WALK_METAL2`
