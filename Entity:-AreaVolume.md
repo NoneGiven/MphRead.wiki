@@ -95,11 +95,7 @@ Entity type: 8
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
 
-### Entry Message Types
-
-* 0
-* 5, 7, 15, 18, 21, 23, 25, 35, 44, 46, 56, 57, 58
-* 22?
+## Examples
 
 ### Entry Type 0 - None
 <img src="https://user-images.githubusercontent.com/2163967/90986112-82a0af80-e54e-11ea-96de-57332989d153.png" height="400" alt="00-01"> <img src="https://user-images.githubusercontent.com/2163967/90986113-83394600-e54e-11ea-9168-e63becd803b1.png" height="400" alt="00-02">
