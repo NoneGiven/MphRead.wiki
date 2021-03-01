@@ -115,5 +115,8 @@ Some camera sequence entities are responsible for initiating in-game cutscenes, 
 
 ## Volumes & Planes
 
-TODO
+Many entities have associated volumes that are used to check for collision with the player or other entities. MphRead can cycle through various types of volume and plane display with `Z`.
 
+Note: `Alt+H` can be used to limit volume display to the selected entity, if any. See the section below for information about entity selection.
+
+### Light Sources
