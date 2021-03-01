@@ -124,6 +124,8 @@ Note: `Alt+H` can be used to limit volume display to the selected entity, if any
 * Index 0 (Light 1)
 * Index 1 (Light 2)
 
+<a href="https://user-images.githubusercontent.com/2163967/109574732-7d548c80-7abe-11eb-8719-8ca929cf28f5.png"><img src="https://user-images.githubusercontent.com/2163967/109574732-7d548c80-7abe-11eb-8719-8ca929cf28f5.png" height="300" alt="light-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109574735-7e85b980-7abe-11eb-9438-8ba01d3928b9.png"><img src="https://user-images.githubusercontent.com/2163967/109574735-7e85b980-7abe-11eb-9438-8ba01d3928b9.png" height="300" alt="light-vol-2"></a>
+
 Light source entities have an associated volume that will override one or both of the room lights for player entities inside it. MphRead colors the volume according to the light color. If one of the entity's lights is disabled, meaning the room light is left unchanged, the volume will be colored black.
 
 ### Trigger Volumes
@@ -131,12 +133,16 @@ Light source entities have an associated volume that will override one or both o
 * Index 2 (Parent event)
 * Index 3 (Child event)
 
+<a href="https://user-images.githubusercontent.com/2163967/109574763-8b0a1200-7abe-11eb-99ca-834b9a93bb1f.png"><img src="https://user-images.githubusercontent.com/2163967/109574763-8b0a1200-7abe-11eb-99ca-834b9a93bb1f.png" height="300" alt="trigger-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109574765-8ba2a880-7abe-11eb-938d-ed43ea172582.png"><img src="https://user-images.githubusercontent.com/2163967/109574765-8ba2a880-7abe-11eb-938d-ed43ea172582.png" height="300" alt="trigger-vol-2"></a>
+
 If a trigger entity has the volume subtype, MphRead can display it colored according to the messages it will send. If the message is of type 0 (none), the volume will be colored black.
 
 ### Area Volumes
 
 * Index 4 (Inside event)
 * Index 5 (Exit event)
+
+<a href="https://user-images.githubusercontent.com/2163967/90986125-87656380-e54e-11ea-9f34-d87398dab312.png"><img src="https://user-images.githubusercontent.com/2163967/90986125-87656380-e54e-11ea-9f34-d87398dab312.png" height="300" alt="area-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/90986128-8a605400-e54e-11ea-8a28-6d76a140194c.png"><img src="https://user-images.githubusercontent.com/2163967/90986128-8a605400-e54e-11ea-8a28-6d76a140194c.png" height="300" alt="area-vol-2"></a>
 
 MphRead will display area volumes colored according to the messages they send. If a message is of type 0 (none), the volume will be colored black. Examples of the colors used can be found on the [[entity page|Entity: AreaVolume#Examples]].
 
