@@ -2,7 +2,7 @@ MphRead can visualize various forms of information that are hidden during gamepl
 
 Contents
 
-* [Invisible Entities](#Invisible%20Entities)
+* [Invisible Entities](#Invisible-Entities)
 
 ## Invisible Entities
 
