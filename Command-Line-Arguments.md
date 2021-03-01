@@ -38,3 +38,11 @@ See the [MPH room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) and [Fi
 `-node` / `-n`: The game state flags representing room node layer. If not specified, it will be calculated according to the metadata and game mode.
 
 `-entity` / `-l`: The game state flags representing room entity layer. If not specified, it will be calculated according to the metadata, game mode, and boss flags. 
+
+### Exporting
+
+```
+-export <model_or_room_name>
+```
+
+See the [setup & export guide](https://github.com/NoneGiven/MphRead/wiki/Setup-&-Export-Guide#exporter) for more information about the `-export` / `-e` option.
