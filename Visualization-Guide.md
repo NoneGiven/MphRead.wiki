@@ -13,7 +13,7 @@ Several entity types are always invisible, and a few others can either have mode
 
 Always invisible: **No**
 
-<a href="https://user-images.githubusercontent.com/2163967/109569442-76298080-7ab6-11eb-8851-662349ed1cce.png"><img src="https://user-images.githubusercontent.com/2163967/109569442-76298080-7ab6-11eb-8851-662349ed1cce.png" height="350" alt="platform-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109569443-76c21700-7ab6-11eb-8c4c-604b8714aeb3.png"><img src="https://user-images.githubusercontent.com/2163967/109569443-76c21700-7ab6-11eb-8c4c-604b8714aeb3.png" height="350" alt="platform-2"></a>
+<a href="https://user-images.githubusercontent.com/2163967/109569442-76298080-7ab6-11eb-8851-662349ed1cce.png"><img src="https://user-images.githubusercontent.com/2163967/109569442-76298080-7ab6-11eb-8851-662349ed1cce.png" height="300" alt="platform-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109569443-76c21700-7ab6-11eb-8c4c-604b8714aeb3.png"><img src="https://user-images.githubusercontent.com/2163967/109569443-76c21700-7ab6-11eb-8c4c-604b8714aeb3.png" height="300" alt="platform-2"></a>
 
 Invisible platforms are used for spawning beams hazards, or as targets for other entities to track (such as effect-spawning objects, or beams spawned by other platforms).
 
