@@ -72,6 +72,7 @@ The model load prompt allows you to enter text in the console window. For loadin
 `I` | Toggle invisible entities
 `E` | Toggle Scan Visor entities
 `Alt`+`P` | Advance active point modules
+`Alt`+`K` | Toggle collision display
 
 When enabled, the hidden nodes option will display nodes that are never seen in-game because of the way room rendering works. The invisible entities option has three settings: off, placeholder, and all. "Placeholder" enables placeholder models for entities with no models, while "all" will additionally reveal entities that have models but would not normally be drawn due to their current active state.
 
