@@ -178,5 +178,6 @@ Each room has a height value defined in metadata, below which players will be au
 
 ### Room Collision Portals
 
+* Index 12
 
 Collision portals are planes which are used to control the partial rendering of rooms. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When 
