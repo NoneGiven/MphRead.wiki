@@ -62,6 +62,7 @@ The model load prompt allows you to enter text in the console window. For loadin
 `T` | Toggle textures
 `C` | Toggle vertex colors
 `Q` | Toggle wireframe
+`Alt+Q` | Toggle collision edges
 `B` | Toggle face culling
 `F` | Toggle texture filtering
 `L` | Toggle lighting
@@ -81,7 +82,6 @@ When enabled, the hidden nodes option will display nodes that are never seen in-
 | Control | Description |
 :- | :-
 `Z`, `Shift`+`Z` | Cycle volume display forward/back
-`Q` | Toggle volume edges
 `Alt`+`H` | Toggle hiding of volumes that don't belong to the currently selected entity
 
 Volume display will cycle through the following options (starting with "None" by default):
@@ -99,8 +99,6 @@ Volume display will cycle through the following options (starting with "None" by
 * Defense nodes
 * Room kill plane
 * Portals
-
-While portals are being displayed, `Q` will toggle drawing portal edges instead of toggling wireframe display.
 
 ### Selection
 
