@@ -45,7 +45,7 @@ See the [MPH room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) and [Fi
 -export <model_or_room_name>
 ```
 
-See the [setup & export guide](https://github.com/NoneGiven/MphRead/wiki/Setup-&-Export-Guide#exporter) for more information about the `-export` / `-e` option.
+See the [setup & export guide](https://github.com/NoneGiven/MphRead/wiki/Setup-&-Export-Guide#Exporter) for more information about the `-export` / `-e` option.
 
 ### Extracting
 
