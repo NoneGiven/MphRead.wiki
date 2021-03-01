@@ -44,4 +44,30 @@ Enemy spawns hold information for spawning enemy instancs. Enemy spawns that are
 
 Always invisible: **Yes**
 
-Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are four different [[subtypes|Entity-Messaging#trigger-volume-types]], one of which has an associated volume that serves as the trigger area. When triggered, the entity sends one message to its parent entity if any, and one message to its child entity if any.
+Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are four different [[subtypes|Entity-Messaging#trigger-volume-types]], one of which has an associated volume that serves as the trigger area.
+
+### [[Area Volume|Entity: AreaVolume]]
+
+Always invisible: **Yes**
+
+Area volumes are invisible entities which are similar to the volume subtype of triggers. They have an associated volume and send [[messages|Entity Messaging]] when the volume is entered or exited.
+
+### Morph Camera
+
+Always invisible: **Yes**
+
+Morph camera entities are invisible entities with an associated volume. The camera game becomes fixed at this point and swivels to face the player while they are within the volume and in alt form.
+
+### Flag Base
+
+Always invisible: **No**
+
+A flag base entity is the dropoff point for scoring in Capture and Bounty modes. In Capture mode, an invisible flag base entity is located at the same position as each team's Octolith flag entity. In this case, the visible [flagbase_ctf](https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png) model is not part of the flag base entity, but is drawn by the Octolith flag entity. This differs from Bounty mode, where there is a single visible flag base entity using the [flagbase_cap](https://user-images.githubusercontent.com/2163967/94982716-ee414980-050a-11eb-913b-b10ca6507490.png) model, while the Octolith flag entity draws the [flagbase_bounty](https://user-images.githubusercontent.com/2163967/94982715-ee414980-050a-11eb-9d17-bdc4d7b3ee41.png) model at the pickup point.
+
+### Teleporter
+
+Always invisible: **No**
+
+Teleporters are usually visible, and use one of the [TeleporterMP](https://user-images.githubusercontent.com/2163967/93549031-771a8b80-f936-11ea-8c56-f7bc6091d479.png), [TeleporterSmall](https://user-images.githubusercontent.com/2163967/87833315-9c671c80-c855-11ea-9aa1-b5f490ceec13.png), or [Teleporter](https://user-images.githubusercontent.com/2163967/87833312-9c671c80-c855-11ea-9d04-7672a5a65ec7.png) models. In practice, invisible small teleporters only are used in single-player.
+
+In single-player, teleporter destinations are based on spawning in a new room. In multiplayer, however, each teleporter has an invisible destination point within the arena, and this can also be visualized by MphRead.
