@@ -3,6 +3,7 @@ MphRead can visualize various forms of information that are hidden during gamepl
 Contents:
 
 * [Invisible Entities](#Invisible-Entities)
+* [Volumes & Planes](#Volumes-Planes)
 
 ## Invisible Entities
 
@@ -111,3 +112,8 @@ Always invisible: **Yes**
 <a href="https://user-images.githubusercontent.com/2163967/109570108-8db53900-7ab7-11eb-926d-f631bbb3a185.png"><img src="https://user-images.githubusercontent.com/2163967/109570108-8db53900-7ab7-11eb-926d-f631bbb3a185.png" height="350" alt="camera-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109570110-8db53900-7ab7-11eb-9f09-54aca64dbf36.png"><img src="https://user-images.githubusercontent.com/2163967/109570110-8db53900-7ab7-11eb-9f09-54aca64dbf36.png" height="350" alt="camera-2"></a>
 
 Some camera sequence entities are responsible for initiating in-game cutscenes, while others behave similarly to morph camera entities. The latter entity type overrides the game camera in order to track the player in alt form, but unlike morph cameras, the camera is not fixed at one point. All camera sequence entities must be activated externally (usually by a trigger volume) as they don't have associated volumes of their own.
+
+## Volumes & Planes
+
+TODO
+
