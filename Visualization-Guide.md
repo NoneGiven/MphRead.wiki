@@ -121,4 +121,51 @@ Note: `Alt+H` can be used to limit volume display to the selected entity, if any
 
 ### Light Volumes
 
-TODO
+* Index 0 (Light 1)
+* Index 1 (Light 2)
+
+Light source entities have an associated volume that will override one or both of the room lights for player entities inside it. MphRead colors the volume according to the light color. If one of the entity's lights is disabled, meaning the room light is left unchanged, the volume will be colored black.
+
+### Trigger Volumes
+
+* Index 2 (Parent event)
+* Index 3 (Child event)
+
+If a trigger entity has the volume subtype, MphRead can display it colored according to the messages it will send. If the message is of type 0 (none), the volume will be colored black.
+
+### Area Volumes
+
+* Index 4 (Inside event)
+* Index 5 (Exit event)
+
+MphRead will display area volumes colored according to the messages they send. If a message is of type 0 (none), the volume will be colored black. Examples of the colors used can be found on the [[entity page|Entity: AreaVolume]].
+
+### Morph Camera Volumes
+
+* Index 6
+
+The associated volume of a morph camera entity will be colored yellow. The morph camera becomes active while the player is in alt form and inside this volume.
+
+### Jump Pad Volumes
+
+* Index 7
+
+Jump pads have an associated volume which is used to test for collision with the player and activate the jump pad acceleration. MphRead displays this volume in green.
+
+### Object Effect Volumes
+
+* Index 8
+
+Some objects use a volume to determine whether to spawn their effect based on where the camera is. MphRead displays these volumes in red.
+
+### Flag Base Volumes
+
+The flag base entity uses a volume and checks for player collision for its dropoff point. These volumes are displayed in blue.
+
+### Defense Node Volumes
+
+The nodes in Defender mode use a volume to determine whether a player is occupying them. These are displayed in white.
+
+### Room Kill Plane
+
+Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
