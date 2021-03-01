@@ -300,7 +300,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 23 | 0x800000 | | Set while moving in biped?
 24 | 0x1000000 | Block aim input | Set for 6 frames after touching a button
 25 | 0x2000000 | Weapon menu open | 
-26 | 0x4000000 |  | Cleared when Samus hits with alt attack?
+26 | 0x4000000 | Boosting | Set while Boost Ball is active
 27 | 0x8000000 |  | Almost always set?
 28 | 0x10000000 |  | 
 29 | 0x20000000 |  | Set for camera sequences and camera positions
