@@ -71,3 +71,9 @@ Always invisible: **No**
 Teleporters are usually visible, and use one of the [TeleporterMP](https://user-images.githubusercontent.com/2163967/93549031-771a8b80-f936-11ea-8c56-f7bc6091d479.png), [TeleporterSmall](https://user-images.githubusercontent.com/2163967/87833315-9c671c80-c855-11ea-9aa1-b5f490ceec13.png), or [Teleporter](https://user-images.githubusercontent.com/2163967/87833312-9c671c80-c855-11ea-9d04-7672a5a65ec7.png) models. In practice, invisible small teleporters only are used in single-player.
 
 In single-player, teleporter destinations are based on spawning in a new room. In multiplayer, however, each teleporter has an invisible destination point within the arena, and this can also be visualized by MphRead.
+
+### Light Source
+
+Always invisible: **Yes**
+
+Light source entities are associated with volumes which override the room light colors on player entities inside them.
