@@ -1,3 +1,5 @@
+Contents:
+
 * [Camera](#Camera)
 * [Features](#Features)
 * [Selection](#Selection)
@@ -150,3 +152,7 @@ Node selection controls:
 `Shift`+`-` | Select previous room node
 
 These controls only apply if the selected node belongs to a room model.
+
+### Collision
+
+The controls for navigating the collision menu are displayed on the screen when collision view is enabled. See the [collision section of the visualization guide](https://github.com/NoneGiven/MphRead/wiki/Visualization-Guide#Collision) for an explanation of these options.
