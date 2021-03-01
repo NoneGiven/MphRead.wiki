@@ -77,3 +77,9 @@ In single-player, teleporter destinations are based on spawning in a new room. I
 Always invisible: **Yes**
 
 Light source entities are associated with volumes which override the room light colors on player entities inside them.
+
+### Camera Sequence
+
+Always invisible: **Yes**
+
+Some camera sequence entities are responsible for initiating in-game cutscenes, while others behave similarly to morph camera entities. The latter entity type overrides the game camera in order to track the player in alt form, but unlike morph cameras, the camera is not fixed at one point. All camera sequence entities must be activated externally (usually by a trigger volume) as they don't have associated volumes of their own.
