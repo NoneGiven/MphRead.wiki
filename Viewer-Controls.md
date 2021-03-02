@@ -104,6 +104,8 @@ Volume display will cycle through the following options (starting with "None" by
 
 There are four selection modes in a hierarchy: entity, model, node, and mesh. `M` will cycle from no selection (the default) through each of these modes in turn. Information about the selection will be displayed in the console, and various commands are available to manipulate the selected item.
 
+See the relevant section of the [[Visualization Guide|Visualization Guide#Selection]] for more information about the mode.
+
 Common selection controls:
 
 | Control | Description |
