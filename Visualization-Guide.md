@@ -246,4 +246,28 @@ When coloring by entity interaction, collision that interacts only with players 
 
 ## Selection
 
-Enter selection mode with `M` and use `+` or `-` to cycle through items. See [[Viewer Controls|Viewer Controls#Selection]] for a full list of the available commands.
+Enter selection mode with `M` and use `+` or `-` to cycle through items. Information about the current selection will be printed to the console. The camera position can also be displayed while in selection mode by enabling it with `Alt+C`. Otherwise, this feature is off by default to prevent excessive flickering in the console window as the camera moves.
+
+See [[Viewer Controls|Viewer Controls#Selection]] for a full list of the available commands.
+
+### Entity Selection
+
+The first level of selection operates on entities. The first selection will always be the room (if any), followed by each entity in the order they were loaded. Selected entities will be highlighted in white. When an entity is selected, it can be manipulated by holding `Alt` and pressing the same keys used to move the camera.
+
+Pressing `0` will toggle the entity's visibility. Pressing `Alt+0` will toggle the entity's active state; some entities may have gameplay logic controlled by this state. For example, activating a camera sequence entity will cause its associated cutscene to begin.
+
+Press `X` to move the camera position to the selected entity's position. If an entity has a parent entity, that entity will be highlighted in red; if it has a child entity, that entity will be highlighted in blue. Press `Ctrl+X` to look at the parent entity if any, and press `Ctrl+Shift+X` to look at the child entity if any.
+
+Note that in order to select invisible entities, invisible entity display must be toggled on.
+
+### Model Selection
+
+When an entity is selected, press `M` to move one step down the selection hierarchy to the first model of the entity (a single entity can have one or more models). Selected models will be highlighted in yellow.
+
+### Node Selection
+
+When a model is selected, press `M` to advance the selection hierarchy to the first node of the model. Selecting a node will highlight all the meshes belonging to that node in green.
+
+### Mesh Selection
+
+When a mesh is selected, press `M` to advance the selection hierarchy to the first mesh belonging to the node. Selected meshes will be highlighted in pink.
