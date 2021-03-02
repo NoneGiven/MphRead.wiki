@@ -293,4 +293,6 @@ Room nodes can have transform values in the model file, but these values are not
 
 ### Showing All Room Nodes
 
+<a href="https://user-images.githubusercontent.com/2163967/109591510-a8010e00-7adb-11eb-95ac-d4d118bd012f.png"><img src="https://user-images.githubusercontent.com/2163967/109591510-a8010e00-7adb-11eb-95ac-d4d118bd012f.png" height="300" alt="node-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109591512-a8010e00-7adb-11eb-8b76-e84e42968bb9.png"><img src="https://user-images.githubusercontent.com/2163967/109591512-a8010e00-7adb-11eb-8b76-e84e42968bb9.png" height="300" alt="node-2"></a>
+
 Normally, rooms are drawn by starting from a few specific root nodes -- partial room nodes and portal nodes -- and rendering down the tree from there. This leaves some nodes in the room models out of the drawing process altogether. These nodes, never visible in game, can be enabled with `Alt+N`.
