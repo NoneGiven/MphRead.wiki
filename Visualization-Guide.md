@@ -270,8 +270,12 @@ When an entity is selected, press `M` to move one step down the selection hierar
 
 ### Node Selection
 
+<a href="https://user-images.githubusercontent.com/2163967/109589717-be599a80-7ad8-11eb-8e3f-f517e0c58281.png"><img src="https://user-images.githubusercontent.com/2163967/109589717-be599a80-7ad8-11eb-8e3f-f517e0c58281.png" height="300" alt="sel-5"></a> <a href="https://user-images.githubusercontent.com/2163967/109589718-bef23100-7ad8-11eb-8e67-d8e8f7a69d49.png"><img src="https://user-images.githubusercontent.com/2163967/109589718-bef23100-7ad8-11eb-8e67-d8e8f7a69d49.png" height="300" alt="sel-6"></a>
+
 When a model is selected, press `M` to advance the selection hierarchy to the first node of the model. Selecting a node will highlight all the meshes belonging to that node in pale green.
 
 ### Mesh Selection
+
+<a href="https://user-images.githubusercontent.com/2163967/109589838-f6f97400-7ad8-11eb-9210-77878df74fe0.png"><img src="https://user-images.githubusercontent.com/2163967/109589838-f6f97400-7ad8-11eb-9210-77878df74fe0.png" height="300" alt="sel-7"></a> <a href="https://user-images.githubusercontent.com/2163967/109589839-f6f97400-7ad8-11eb-80cb-4af6f4074036.png"><img src="https://user-images.githubusercontent.com/2163967/109589839-f6f97400-7ad8-11eb-80cb-4af6f4074036.png" height="300" alt="sel-8"></a>
 
 When a mesh is selected, press `M` to advance the selection hierarchy to the first mesh belonging to the node. Selected meshes will be highlighted in pale pink.
