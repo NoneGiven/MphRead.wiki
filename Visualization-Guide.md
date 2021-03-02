@@ -258,6 +258,8 @@ The first level of selection operates on entities. The first selection will alwa
 
 Pressing `0` will toggle the entity's visibility. Pressing `Alt+0` will toggle the entity's active state; some entities may have gameplay logic controlled by this state. For example, activating a camera sequence entity will cause its associated cutscene to begin.
 
+<a href="https://user-images.githubusercontent.com/2163967/109590056-5061a300-7ad9-11eb-8883-4a63ed29e4b9.png"><img src="https://user-images.githubusercontent.com/2163967/109590056-5061a300-7ad9-11eb-8883-4a63ed29e4b9.png" height="300" alt="sel-9"></a>
+
 Press `X` to move the camera position to the selected entity's position. If an entity has a parent entity, that entity will be highlighted in red; if it has a child entity, that entity will be highlighted in blue. Press `Ctrl+X` to look at the parent entity if any, and press `Ctrl+Shift+X` to look at the child entity if any.
 
 Note that in order to select invisible entities, invisible entity display must be toggled on.
