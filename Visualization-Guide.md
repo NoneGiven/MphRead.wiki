@@ -6,6 +6,7 @@ Contents:
 * [Volumes & Planes](#Volumes--Planes)
 * [Collision](#Collision)
 * [Selection](#Selection)
+* [Miscellaneous](#Miscellaneous)
 
 ## Invisible Entities
 
@@ -281,3 +282,15 @@ When a model is selected, press `M` to advance the selection hierarchy to the fi
 <a href="https://user-images.githubusercontent.com/2163967/109589838-f6f97400-7ad8-11eb-9210-77878df74fe0.png"><img src="https://user-images.githubusercontent.com/2163967/109589838-f6f97400-7ad8-11eb-9210-77878df74fe0.png" height="300" alt="sel-7"></a> <a href="https://user-images.githubusercontent.com/2163967/109589839-f6f97400-7ad8-11eb-80cb-4af6f4074036.png"><img src="https://user-images.githubusercontent.com/2163967/109589839-f6f97400-7ad8-11eb-80cb-4af6f4074036.png" height="300" alt="sel-8"></a>
 
 When a mesh is selected, press `M` to advance the selection hierarchy to the first mesh belonging to the node. Selected meshes will be highlighted in pale pink.
+
+## Miscellaneous
+
+### Room Node Transforms
+
+<a href="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png"><img src="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png" height="300" alt="room-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png"><img src="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png" height="300" alt="room-2"></a><br><a href="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png"><img src="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png" height="300" alt="room-3"></a> <a href="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png"><img src="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png" height="300" alt="room-4"></a>
+
+Room nodes can have transform values in the model file, but these values are not applied in game. Consequently, a few room nodes appear out of place, presumably due to their transform not being baked into the display list by mistake. `N` can be used to toggle room node transforms to see where the nodes were likely intended to appear.
+
+### Showing All Room Nodes
+
+Normally, rooms are drawn by starting from a few specific root nodes -- partial room nodes and portal nodes -- and rendering down the tree from there. This leaves some nodes in the room models out of the drawing process altogether. These nodes, never visible in game, can be enabled with `Alt+N`.
