@@ -5,6 +5,7 @@ Contents:
 * [Invisible Entities](#Invisible-Entities)
 * [Volumes & Planes](#Volumes--Planes)
 * [Collision](#Collision)
+* [Selection](#Selection)
 
 ## Invisible Entities
 
@@ -242,3 +243,7 @@ Cycle between displaying collision which interacts with anything, players, beams
 <a href="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png"><img src="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png" height="300" alt="col-6"></a>
 
 When coloring by entity interaction, collision that interacts only with players is yellow, collision that interacts only with beams is green, and collision that interacts with both is purple.
+
+## Selection
+
+Enter selection mode with `M` and use `+` or `-` to cycle through items. See [[Viewer Controls|Viewer Controls#Selection]] for a full list of the available commands.
