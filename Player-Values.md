@@ -142,109 +142,68 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x1D | 2 | byte[2] |  | 
 0x1F | 2 | byte[2] | Afflictions | Uncharged/charged affliction bits
 0x21 | 1 | byte |  | Probably padding?
-0x22 | 2 | ushort | FullCharge | Minimum charge for charge shot
-0x24 | 2 | ushort |  | 
+0x22 | 2 | ushort | MinCharge | Minimum amount for partial charge shot (if enabled)
+0x24 | 2 | ushort | MaxCharge | Full charge amount
 0x26 | 2 | ushort | AmmoCost | Ammo value consumed for uncharged shots
-0x28 | 2 | ushort | ChargeCost | Ammo value consumed for charged shots
-0x2A | 2 | ushort |  | Same as 0x28
-0x2C | 2 | ushort | UnchargedDamage | 
-0x2E | 2 | ushort |  | Some damage value?
-0x30 | 2 | ushort | ChargedDamage | 
-0x32 | 2 | ushort | HeadshotDamage | 
-0x34 | 2 | ushort |  | Some headshot damage value?
-0x36 | 2 | ushort | ChargedHeadshotDamage | 
-0x38 | 2 | ushort |  | 
-0x3A | 2 | ushort |  | 
-0x3C | 2 | ushort |  | 
-0x3E | 2 | ushort |  | 
-0x40 | 2 | ushort |  | 
+0x28 | 2 | ushort | MinChargeCost | Ammo value for minimum charge shots
+0x2A | 2 | ushort | MaxChargeCost | Ammo value for maximum charge shots
+0x2C | 2 | ushort | Damage | Uncharged shot damage
+0x2E | 2 | ushort | MinChargeDamage | Minimum charge shot damage
+0x30 | 2 | ushort | MaxChargeDamage | Full charge shot damage
+0x32 | 2 | ushort | HeadshotDamage | Uncharged headshot damage
+0x34 | 2 | ushort | MinChargeHsDamage | Minimum charge headshot damage
+0x36 | 2 | ushort | MaxChargeHsDamage | Full charge headshot damage
+0x38 | 2 | ushort | Lifespan | Lifespan in frames for uncharged shot
+0x3A | 2 | ushort | MinChargeLifespan | Lifespan in frames for minimum charge shot
+0x3C | 2 | ushort | MaxChargeLifespan | Lifespan in frames for full charge shot
+0x3E | 4 | ushort[2] |  | 
 0x42 | 2 | ushort |  | 
-0x44 | 2 | ushort |  | 
-0x46 | 2 | ushort |  | 
-0x48 | 2 | ushort |  | 
-0x4A | 2 | ushort |  | 
-0x4C | 2 | ushort |  | 
-0x4E | 2 | ushort |  | 
-0x50 | 2 | ushort |  | 
-0x52 | 2 | ushort |  | 
-0x54 | 2 | ushort |  | 
-0x56 | 2 | ushort |  | 
-0x58 | 2 | ushort |  | 
-0x5A | 2 | ushort |  | 
-0x5C | 2 | ushort |  | 
-0x5E | 2 | ushort |  | 
-0x60 | 2 | ushort |  | 
-0x60 | 2 | ushort |  | 
-0x64 | 2 | ushort |  | 
-0x66 | 2 | ushort |  | 
-0x68 | 2 | ushort |  | 
-0x6A | 2 | ushort |  | 
-0x6C | 2 | ushort |  | 
-0x6E | 2 | ushort |  | 
-0x70 | 2 | ushort |  | 
-0x72 | 2 | ushort |  | 
-0x74 | 2 | ushort |  | 
-0x76 | 2 | ushort |  | 
-0x78 | 2 | ushort |  | 
-0x7A | 2 | ushort |  | 
-0x7C | 2 | ushort |  | 
-0x7E | 2 | ushort |  | 
-0x80 | 2 | ushort |  | 
-0x80 | 2 | ushort |  | 
-0x84 | 2 | ushort |  | 
-0x86 | 2 | ushort |  | 
-0x88 | 2 | ushort |  | 
-0x8A | 2 | ushort |  | 
-0x8C | 2 | ushort |  | 
-0x8E | 2 | ushort |  | 
-0x90 | 2 | ushort |  | 
-0x92 | 2 | ushort |  | 
-0x94 | 2 | ushort |  | 
-0x96 | 2 | ushort |  | 
-0x98 | 2 | ushort |  | 
-0x9A | 2 | ushort |  | 
-0x9C | 2 | ushort |  | 
-0x9E | 2 | ushort |  | 
-0xA0 | 2 | ushort |  | 
-0xA2 | 2 | ushort |  | 
-0xA4 | 2 | ushort |  | 
-0xA6 | 2 | ushort |  | 
-0xA8 | 2 | ushort |  | 
-0xAA | 2 | ushort |  | 
-0xAC | 2 | ushort |  | 
-0xAE | 2 | ushort |  | 
-0xB0 | 2 | ushort |  | 
-0xB2 | 2 | ushort |  | 
-0xB4 | 2 | ushort |  | 
-0xB6 | 2 | ushort |  | 
-0xB8 | 2 | ushort |  | 
-0xBA | 2 | ushort |  | 
-0xBC | 2 | ushort |  | 
-0xBE | 2 | ushort |  | 
-0xC0 | 2 | ushort |  | 
-0xC2 | 2 | ushort |  | 
-0xC4 | 2 | ushort |  | 
-0xC6 | 2 | ushort |  | 
-0xC8 | 2 | ushort |  | 
-0xCA | 2 | ushort |  | 
-0xCC | 2 | ushort |  | 
-0xCE | 2 | ushort |  | 
-0xD0 | 2 | ushort |  | 
-0xD2 | 2 | ushort |  | 
-0xD4 | 2 | ushort |  | 
-0xD6 | 2 | ushort |  | 
-0xD8 | 2 | ushort |  | 
-0xDA | 2 | ushort |  | 
-0xDC | 2 | ushort |  | 
-0xDE | 2 | ushort |  | 
-0xE0 | 2 | ushort |  | 
-0xE2 | 2 | ushort |  | 
-0xE4 | 2 | ushort |  | 
-0xE6 | 2 | ushort |  | 
-0xE8 | 2 | ushort |  | 
-0xEA | 2 | ushort |  | 
-0xEC | 2 | ushort |  | 
-0xEE | 2 | ushort |  | 
+0x44 | 4 | ushort[2] |  | 
+0x48 | 4 | uint |  | 
+0x4C | 4 | uint |  | 
+0x50 | 4 | uint |  | 
+0x54 | 4 | uint |  | 
+0x58 | 4 | uint |  | 
+0x5C | 4 | uint |  | 
+0x60 | 4 | uint |  | 
+0x64 | 4 | uint | Speed | Speed of uncharged shot
+0x68 | 4 | uint | MinChargeSpeed | Speed of minimum charge shot
+0x6C | 4 | uint | MaxChargeSpeed | Speed of full charge shot
+0x70 | 4 | uint |  | 
+0x74 | 4 | uint |  | 
+0x78 | 4 | uint |  | 
+0x7C | 4 | uint | Gravity | Gravity applied to uncharged shot
+0x80 | 4 | uint | MinChargeGravity | Gravity applied to minimum charge shot
+0x84 | 4 | uint | MaxChargeGravity | Gravity applied to full charge shot
+0x88 | 4 | uint | UnchargedHoming | Homing strength of uncharged shot
+0x8C | 4 | uint | MinChargeHoming | Homing strength of minimum charge shot
+0x90 | 4 | uint | MaxChargeHoming | Homing strength of full charge shot
+0x94 | 4 | uint |  | 
+0x98 | 4 | uint | HomingRange | Maximum homing range
+0x9C | 4 | uint | Scale | Scale of uncharged shot
+0xA0 | 4 | uint | MinChargeScale | Scale of minimum charge shot
+0xA4 | 4 | uint | MaxChargeScale | Scale of full charge shot
+0xA8 | 4 | uint | Distance | Max travel distance of uncharged shot
+0xAC | 4 | uint | MinChargeDistance | Max travel distance of minimum charge shot
+0xB0 | 4 | uint | MaxChargeDistance | Max travel distance of full charge shot
+0xB4 | 4 | uint | Spread | Max spread angle of uncharged shot
+0xB8 | 4 | uint | MinChargeSpread | Max spread angle of min charge shot
+0xBC | 4 | uint | MaxChargeSpread | Max spread angle of full charge shot
+0xC0 | 4 | uint |  | 
+0xC4 | 4 | uint |  | 
+0xC8 | 4 | uint |  | 
+0xCC | 4 | uint |  | 
+0xD0 | 4 | uint |  | 
+0xD4 | 4 | uint |  | 
+0xD8 | 8 | uint[2] | RicochetWeapons | Pointers to uncharged/charged ricochet child weapon info
+0xE0 | 2 | ushort | ProjectileCount | Projectile count for uncharged shot
+0xE2 | 2 | ushort | MinChargeProjectileCount | Projectile count for min charge shot
+0xE4 | 2 | ushort | MaxChargeProjectileCount | Projectile count for full charge shot
+0xE6 | 2 | ushort | SmokeStart | Counter value at which gun smoke should appear
+0xE8 | 2 | ushort | SmokeMin | Counter value above which gun smoke should persist
+0xEA | 2 | ushort | SmokeDrain | Value counter decreases by
+0xEC | 2 | ushort | SmokeAmount | Value counter increases by for uncharged shot
+0xEE | 2 | ushort | SmokeAmountCharge | Value counter increases by for charged shot
 
 The Imperialist does half damage when not scoped.
 
