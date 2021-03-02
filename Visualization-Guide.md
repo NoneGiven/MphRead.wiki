@@ -4,7 +4,7 @@ Contents:
 
 * [Invisible Entities](#Invisible-Entities)
 * [Volumes & Planes](#Volumes--Planes)
-* [Collision](Collision)
+* [Collision](#Collision)
 
 ## Invisible Entities
 
