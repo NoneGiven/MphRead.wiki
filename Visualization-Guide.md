@@ -239,4 +239,6 @@ When coloring by terrain type, metal is gray, orange holo is orange, green holo 
 
 Cycle between displaying collision which interacts with anything, players, beams, or both.
 
+<a href="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png"><img src="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png" height="300" alt="col-5"></a>
+
 When coloring by entity interaction, collision that interacts only with players is yellow, collision that interacts only with beams is green, and collision that interacts with both is purple.
