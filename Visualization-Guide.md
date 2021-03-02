@@ -252,6 +252,8 @@ See [[Viewer Controls|Viewer Controls#Selection]] for a full list of the availab
 
 ### Entity Selection
 
+<a href="https://user-images.githubusercontent.com/2163967/109589403-44291600-7ad8-11eb-9a64-eede4b06001a.png"><img src="https://user-images.githubusercontent.com/2163967/109589403-44291600-7ad8-11eb-9a64-eede4b06001a.png" height="300" alt="sel-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109589402-43907f80-7ad8-11eb-9098-f2623b84e889.png"><img src="https://user-images.githubusercontent.com/2163967/109589402-43907f80-7ad8-11eb-9098-f2623b84e889.png" height="300" alt="sel-2"></a>
+
 The first level of selection operates on entities. The first selection will always be the room (if any), followed by each entity in the order they were loaded. Selected entities will be highlighted in white. When an entity is selected, it can be manipulated by holding `Alt` and pressing the same keys used to move the camera.
 
 Pressing `0` will toggle the entity's visibility. Pressing `Alt+0` will toggle the entity's active state; some entities may have gameplay logic controlled by this state. For example, activating a camera sequence entity will cause its associated cutscene to begin.
@@ -262,12 +264,14 @@ Note that in order to select invisible entities, invisible entity display must b
 
 ### Model Selection
 
-When an entity is selected, press `M` to move one step down the selection hierarchy to the first model of the entity (a single entity can have one or more models). Selected models will be highlighted in yellow.
+<a href="https://user-images.githubusercontent.com/2163967/109589405-44291600-7ad8-11eb-9c43-bf410c163da5.png"><img src="https://user-images.githubusercontent.com/2163967/109589405-44291600-7ad8-11eb-9c43-bf410c163da5.png" height="300" alt="sel-3"></a> <a href="https://user-images.githubusercontent.com/2163967/109589407-44c1ac80-7ad8-11eb-9045-57a025af5458.png"><img src="https://user-images.githubusercontent.com/2163967/109589407-44c1ac80-7ad8-11eb-9045-57a025af5458.png" height="300" alt="sel-4"></a>
+
+When an entity is selected, press `M` to move one step down the selection hierarchy to the first model of the entity (a single entity can have one or more models). Selected models will be highlighted in pale yellow.
 
 ### Node Selection
 
-When a model is selected, press `M` to advance the selection hierarchy to the first node of the model. Selecting a node will highlight all the meshes belonging to that node in green.
+When a model is selected, press `M` to advance the selection hierarchy to the first node of the model. Selecting a node will highlight all the meshes belonging to that node in pale green.
 
 ### Mesh Selection
 
-When a mesh is selected, press `M` to advance the selection hierarchy to the first mesh belonging to the node. Selected meshes will be highlighted in pink.
+When a mesh is selected, press `M` to advance the selection hierarchy to the first mesh belonging to the node. Selected meshes will be highlighted in pale pink.
