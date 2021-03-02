@@ -207,7 +207,7 @@ Portals are planes which are used to control the partial rendering of rooms when
 
 Use `Alt+K` to enter collision display mode. A menu will be printed in the console showing the various display options. Use `K` to cycle through the options and `J` to update the value of the selected option.
 
-It may be helpful to use entity selection to toggle visibility the room/entity in order to see its collision clearly.
+It may be helpful to use entity selection to toggle visibility the room/entity in order to see its collision clearly. Additionally, `Alt+Q` can be used to cycle displaying collision faces and edges, edges only, and faces only.
 
 ### Color
 
@@ -223,7 +223,9 @@ The opacity setting allows toggling between semi-transparent and opaque display 
 
 Cycle between displaying collision for the room, platforms, objects, or all three.
 
-When coloring by entity type, room collision is dark yellow, platform collision is teal, and object collision is magenta.
+<a href="https://user-images.githubusercontent.com/2163967/109583164-6e290b00-7acd-11eb-9238-60de58e67e2c.png"><img src="https://user-images.githubusercontent.com/2163967/109583164-6e290b00-7acd-11eb-9238-60de58e67e2c.png" height="300" alt="col-3"></a>
+
+When coloring by entity type, room collision is yellow, platform collision is teal, and object collision is magenta.
 
 #### Terrain
 
