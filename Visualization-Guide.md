@@ -4,6 +4,7 @@ Contents:
 
 * [Invisible Entities](#Invisible-Entities)
 * [Volumes & Planes](#Volumes--Planes)
+* [Collision](Collision)
 
 ## Invisible Entities
 
@@ -201,3 +202,33 @@ Each room has a height value defined in metadata, below which players will be au
 <a href="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png"><img src="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png" height="300" alt="portal-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png"><img src="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png" height="300" alt="portal-2"></a>
 
 Portals are planes which are used to control the partial rendering of rooms when the camera crosses them. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When display is enabled, the force field portals will be rendered in purple, and the invisible portals will be rendered in green.
+
+## Collision
+
+Use `Alt+K` to enter collision display mode. A menu will be printed in the console showing the various display options. Use `K` to cycle through the options and `J` to update the value of the selected option.
+
+### Color
+
+The color option allows choosing how to color the collision display. By default, all collision is red. The option can be cycled to color by entity type, by terrain type, or by entity interaction.
+
+The opacity setting allows toggling between semi-transparent and opaque display of collision faces.
+
+### Collision Types
+
+#### Entity
+
+Cycle between displaying collision for the room, platforms, objects, or all three.
+
+When coloring by entity type, room collision is dark yellow, platform collision is teal, and object collision is magenta.
+
+#### Terrain
+
+Cycle between displaying all terrain or only terrain of each type: metal, orange holo, green holo, blue holo, ice, snow, sand, rock, lava, acid, Gorea, unknown.
+
+When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is dark orange, acid is pink, and Gorea is purple.
+
+#### Interaction
+
+Cycle between displaying collision which interacts with anything, players, beams, or both.
+
+When coloring by entity interaction, collision that interacts only with players is yellow, collision that interacts only with beams is green, and collision that interacts with both is purple.
