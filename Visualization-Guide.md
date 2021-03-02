@@ -198,4 +198,6 @@ Each room has a height value defined in metadata, below which players will be au
 
 * Index 12
 
+<a href="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png"><img src="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png" height="300" alt="portal-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png"><img src="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png" height="300" alt="portal-2"></a>
+
 Portals are planes which are used to control the partial rendering of rooms when the camera crosses them. Some are normally rendered as the hexagonal force fields that become more transparent the closer to player is to them, and some are invisible. When display is enabled, the force field portals will be rendered in purple, and the invisible portals will be rendered in green.
