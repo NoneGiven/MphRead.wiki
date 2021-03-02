@@ -231,6 +231,8 @@ When coloring by entity type, room collision is yellow, platform collision is te
 
 Cycle between displaying all terrain or only terrain of each type: metal, orange holo, green holo, blue holo, ice, snow, sand, rock, lava, acid, Gorea, unknown.
 
+<a href="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png"><img src="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png" height="300" alt="col-4"></a>
+
 When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is dark orange, acid is pink, and Gorea is purple.
 
 #### Interaction
