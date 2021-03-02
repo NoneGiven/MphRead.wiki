@@ -124,29 +124,24 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 1 | byte | WeaponId | 
-0x01 | 1 | byte |  | Same as 0x0
-0x02 | 2 | ushort  | 
-0x04 | 2 | ushort |  | 
-0x06 | 2 | ushort |  | 
-0x08 | 1 | byte | Priority | Used to select next weapon when ammo is empty
-0x09 | 1 | byte |  | 
-0x0A | 1 | byte |  | 
-0x0B | 1 | byte |  | 
-0x0C | 2 | ushort | SplashDamage | 
-0x0E | 2 | ushort |  | 
-0x10 | 2 | ushort |  | 
-0x12 | 2 | ushort |  | 
-0x14 | 2 | ushort |  | 
+0x00 | 1 | byte | Weapon | Which weapon the beam is classified as
+0x01 | 1 | byte | WeaponType | Usually the same as Weapon, but can indicate platform/enemy beam instead
+0x02 | 2 | byte[2] | DrawFuncIds | Uncharged/charged draw function ID
+0x04 | 4 | ushort[2] | Colors | Uncharged/charged color
+0x08 | 4 | uint | Flags | Weapon flags
+0x0C | 2 | ushort | SplashDamage | Damage for indirect hits
+0x0E | 2 | ushort | MinChargeSplashDmg | Splash damage for minimum charge level
+0x10 | 2 | ushort | MaxChargeSplashDmg | Splash damage for fullcharge level
+0x12 | 2 | byte[2] | SplashDmgInterp | Uncharged/charged splash damage interpolation mode
+0x14 | 1 | byte | Cooldown | Time in frames between shots
+0x15 | 1 | byte | AutofireCooldown | Time in frames between shots when holding the trigger
 0x16 | 1 | byte | AmmoType | 0 - none/UA, 1 - Missiles
-0x17 | 1 | byte |  | 
-0x18 | 1 | byte |  | 
-0x19 | 1 | byte |  | 
-0x1A | 1 | byte |  | 
-0x1B | 1 | byte |  | 
-0x1C | 2 | ushort |  | 
-0x1E | 2 | ushort |  | 
-0x20 | 2 | ushort |  | 
+0x17 | 2 | byte[2] | ColEffects | Uncharged/charged collision effect IDs
+0x19 | 2 | byte[2] | MuzzleEffects | Uncharged/charged muzzle flash effect IDs
+0x1B | 2 | byte[2] | DmgDirTypes | Uncharged/charged mode for calculating damage direction
+0x1D | 2 | byte[2] |  | 
+0x1F | 2 | byte[2] | Afflictions | Uncharged/charged affliction bits
+0x21 | 1 | byte |  | Probably padding?
 0x22 | 2 | ushort | FullCharge | Minimum charge for charge shot
 0x24 | 2 | ushort |  | 
 0x26 | 2 | ushort | AmmoCost | Ammo value consumed for uncharged shots
