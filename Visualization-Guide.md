@@ -233,7 +233,7 @@ Cycle between displaying all terrain or only terrain of each type: metal, orange
 
 <a href="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png"><img src="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png" height="300" alt="col-4"></a> <a href="https://user-images.githubusercontent.com/2163967/109585273-32904000-7ad1-11eb-854d-851550083518.png"><img src="https://user-images.githubusercontent.com/2163967/109585273-32904000-7ad1-11eb-854d-851550083518.png" height="300" alt="col-5"></a>
 
-When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is salmon, acid is pink, and Gorea is purple.
+When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is salmon, acid is pink, and Gorea is purple. The unknown 12th terrain type is never used in game.
 
 #### Interaction
 
