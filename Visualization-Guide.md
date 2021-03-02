@@ -231,14 +231,14 @@ When coloring by entity type, room collision is yellow, platform collision is te
 
 Cycle between displaying all terrain or only terrain of each type: metal, orange holo, green holo, blue holo, ice, snow, sand, rock, lava, acid, Gorea, unknown.
 
-<a href="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png"><img src="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png" height="300" alt="col-4"></a>
+<a href="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png"><img src="https://user-images.githubusercontent.com/2163967/109583291-ae888900-7acd-11eb-8d2c-730f59004561.png" height="300" alt="col-4"></a> <a href="https://user-images.githubusercontent.com/2163967/109585273-32904000-7ad1-11eb-854d-851550083518.png"><img src="https://user-images.githubusercontent.com/2163967/109585273-32904000-7ad1-11eb-854d-851550083518.png" height="300" alt="col-5"></a>
 
-When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is dark orange, acid is pink, and Gorea is purple.
+When coloring by terrain type, metal is gray, orange holo is orange, green holo is green, blue holo is blue, ice is light blue, snow is white, sand is yellow, rock is brown, lava is salmon, acid is pink, and Gorea is purple.
 
 #### Interaction
 
 Cycle between displaying collision which interacts with anything, players, beams, or both.
 
-<a href="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png"><img src="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png" height="300" alt="col-5"></a>
+<a href="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png"><img src="https://user-images.githubusercontent.com/2163967/109583900-a5e48280-7ace-11eb-970e-d2920bb94923.png" height="300" alt="col-6"></a>
 
 When coloring by entity interaction, collision that interacts only with players is yellow, collision that interacts only with beams is green, and collision that interacts with both is purple.
