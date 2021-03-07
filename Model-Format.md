@@ -16,26 +16,26 @@ Texture and palette data can be found in either the model file or an external [[
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | ScaleFactor | See `ScaleBase`
 0x04 | 4 | fx32 | ScaleBase | `Scale = ScaleBase * (1 << ScaleFactor)`
-0x08 | 4 |   |   | 
-0x0C | 4 |   |   | 
+0x08 | 4 | uint | PrimitiveCount | Count of triangles plus quads in all meshes
+0x0C | 4 | uint | VertexCount | Count of vertices in all meshes
 0x10 | 4 | uint | MaterialOffset | Offset to `Material` metadata
 0x14 | 4 | uint | DlistOffset | Offset to `DisplayList` metadata
 0x18 | 4 | uint | NodeOffset | Offset to `Node` metadata
 0x1C | 2 | ushort | NodeWeightCount | Number of node IDs in the weight list
 0x1E | 1 | byte | Flags | Set at runtime
-0x1F | 1 |   |   | 
+0x1F | 1 |  |  | Padding
 0x20 | 4 | uint | NodeWeightOffset | Offset to node weight IDs
 0x24 | 4 | uint | MeshOffset | Offset to `Mesh` metadata
 0x28 | 2 | ushort | TextureCount | Number of `Texture` structs
-0x2A | 2 |   |   | 
+0x2A | 2 |  |  | Padding
 0x2C | 4 | uint | TextureOffset | Offset to `Texture` metadata
 0x30 | 2 | ushort | PaletteCount | Number of `Palette` structs
-0x32 | 2 |   |   | 
+0x32 | 2 |  |  | Padding
 0x34 | 4 | uint | PaletteOffset | Offset to `Palette` metadata
-0x38 | 4 |   |   | 
-0x3C | 4 |   |   | 
-0x40 | 4 | uint | NodeInitialPosition | ?
-0x44 | 4 | uint | NodePosition | ?
+0x38 | 4 |  |  | ?
+0x3C | 4 |  |  | ?
+0x40 | 4 |  |  | ?
+0x44 | 4 |  |  | ?
 0x48 | 2 | ushort | MaterialCount | Number of `Material` structs
 0x4A | 2 | ushort | NodeCount | Number of `Node` structs
 0x4C | 4 | uint | TextureMatrixOffset | Set at runtime
