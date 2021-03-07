@@ -184,7 +184,7 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 0x40 | 2 | ushort | ParentId | Parent node index
 0x42 | 2 | ushort | ChildId | Child node index
 0x44 | 2 | ushort | NextId | Next node index
-0x46 | 2 |  |  | 
+0x46 | 2 | --- | --- | Padding
 0x48 | 4 | uint | Enabled | Whether this node should be rendered
 0x4C | 2 | ushort | MeshCount | Number of `Mesh` structs
 0x4E | 2 | ushort | MeshId | Index of the first mesh multiplied by 2
@@ -192,17 +192,17 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 0x5C | 2 | short | AngleX | Node X rotation
 0x5E | 2 | short | AngleY | Node Y rotation
 0x60 | 2 | short | AngleZ | Node Z rotation
-0x62 | 2 |  |  | 
+0x62 | 2 | --- | --- | Padding
 0x64 | 12 | vec3 | Position | Node position
 0x70 | 4 | fx32 | BoundingRadius | Bounding radius used by some [[entities]]
 0x74 | 12 | vec3 | Vector1 | ?
 0x80 | 12 | vec3 | Vector2 | ?
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
-0x8D | 1 | byte |  | 
-0x8E | 2 | ushort |  | 
-0x90 | 48 | mat43fx32 | Transform | Node transform
-0xC0 | 4 |  |  | 
-0xC4 | 4 |  |  | 
+0x8D | 1 | --- | --- | Padding
+0x8E | 2 | --- | --- | Padding
+0x90 | 48 | mat43fx32 | Transform | Node transform at runtime
+0xC0 | 4 | uint | BeforeTransform | Runtime pointer to transform applied before parent
+0xC4 | 4 | uint | AfterTransform | Runtime pointer to transform applied after parent
 0xC8 | 4 |  |  | 
 0xCC | 4 |  |  | 
 0xD0 | 4 |  |  | 
