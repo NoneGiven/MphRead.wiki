@@ -86,8 +86,8 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to render instruction data
 0x04 | 4 | uint | Size | Size of data in bytes
-0x08 | 12 | vec3 | MinCoordinates | ?
-0x14 | 12 | vec3 | MaxCoordinates | ?
+0x08 | 12 | vec3 | MinCoordinates | Minimum X/Y/Z coordinates from this list's vertices
+0x14 | 12 | vec3 | MaxCoordinates | Maximum X/Y/Z coordinates from this list's vertices
 
 ## Material
 
