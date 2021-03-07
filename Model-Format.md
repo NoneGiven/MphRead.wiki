@@ -23,14 +23,14 @@ Texture and palette data can be found in either the model file or an external [[
 0x18 | 4 | uint | NodeOffset | Offset to `Node` metadata
 0x1C | 2 | ushort | NodeWeightCount | Number of node IDs in the weight list
 0x1E | 1 | byte | Flags | Set at runtime
-0x1F | 1 |  |  | Padding
+0x1F | 1 | --- | --- | Padding
 0x20 | 4 | uint | NodeWeightOffset | Offset to node weight IDs
 0x24 | 4 | uint | MeshOffset | Offset to `Mesh` metadata
 0x28 | 2 | ushort | TextureCount | Number of `Texture` structs
-0x2A | 2 |  |  | Padding
+0x2A | 2 | --- | --- | Padding
 0x2C | 4 | uint | TextureOffset | Offset to `Texture` metadata
 0x30 | 2 | ushort | PaletteCount | Number of `Palette` structs
-0x32 | 2 |  |  | Padding
+0x32 | 2 | --- | --- | Padding
 0x34 | 4 | uint | PaletteOffset | Offset to `Palette` metadata
 0x38 | 4 |  |  | ?
 0x3C | 4 |  |  | ?
@@ -147,10 +147,11 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 2 | ushort | Format | [Texture format](#TextureFormat)
+0x00 | 1 | byte | Format | [Texture format](#TextureFormat)
+0x01 | 1 | --- | --- | Padding
 0x02 | 2 | ushort | Width | Image width
 0x04 | 2 | ushort | Height | Image height
-0x06 | 2 | ushort | Padding | ?
+0x06 | 2 | --- | --- | Padding
 0x08 | 4 | uint | ImageOffset | Offset to image data
 0x0C | 4 | uint | ImageSize | Data size in bytes
 0x10 | 4 |  |  | 
