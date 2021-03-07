@@ -154,14 +154,14 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 0x06 | 2 | --- | --- | Padding
 0x08 | 4 | uint | ImageOffset | Offset to image data
 0x0C | 4 | uint | ImageSize | Data size in bytes
-0x10 | 4 |  |  | 
-0x14 | 4 |  |  | 
-0x18 | 4 | uint | VramOffset | ?
+0x10 | 4 |  |  | ?
+0x14 | 4 |  |  | ?
+0x18 | 4 | uint | VramOffset | VRAM offset at runtime
 0x1C | 4 | uint | Opaque | Opacity flag
-0x20 | 4 |  |  | 
-0x24 | 1 | byte | PackedSize | ?
-0x25 | 1 | byte | NativeTextureFormat | ?
-0x26 | 2 | ushort | TextureObjRef | ?
+0x20 | 4 | uint | SkipVram | Whether to skip sending to VRAM (boolean; always 0)
+0x24 | 1 | byte | PackedSize | Packed native width/height at runtime
+0x25 | 1 | byte | NativeTextureFormat | Native format at runtime
+0x26 | 2 | ushort | TextureObjRef | VRAM reference at runtime
 
 ## Palette
 
@@ -194,7 +194,7 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 0x60 | 2 | short | AngleZ | Node Z rotation
 0x62 | 2 |  |  | 
 0x64 | 12 | vec3 | Position | Node position
-0x70 | 4 | fx32 | Offset | Height offset used by some [[entities]]
+0x70 | 4 | fx32 | BoundingRadius | Bounding radius used by some [[entities]]
 0x74 | 12 | vec3 | Vector1 | ?
 0x80 | 12 | vec3 | Vector2 | ?
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
