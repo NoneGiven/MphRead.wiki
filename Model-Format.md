@@ -161,7 +161,7 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 0x20 | 4 | uint | SkipVram | Whether to skip sending to VRAM (boolean; always 0)
 0x24 | 1 | byte | PackedSize | Packed native width/height at runtime
 0x25 | 1 | byte | NativeTextureFormat | Native format at runtime
-0x26 | 2 | ushort | TextureObjRef | VRAM reference at runtime
+0x26 | 2 | ushort | ObjectRef | VRAM object reference at runtime
 
 ## Palette
 
@@ -171,8 +171,8 @@ At runtime, this points to a list of matrices which hold the UV transforms compu
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Offset | Offset to palette data
 0x04 | 4 | uint | Size | Size of palette data in bytes
-0x08 | 4 |  |  | 
-0x0C | 4 |  | | 
+0x08 | 4 | uint | VramOffset | VRAM offset at runtime
+0x0C | 4 | ushort | ObjectRef | VRAM object reference at runtime
 
 ## Node
 
