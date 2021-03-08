@@ -199,7 +199,8 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0x62 | 2 | --- | --- | Padding
 0x64 | 12 | vec3 | Position | Node position
 0x70 | 4 | fx32 | BoundingRadius | Bounding radius used by some [[entities]]
-0x74 | 24 | vec3[2] |  | Related to room part occlusion?
+0x74 | 12 | vec3 | MinCoordinates | Minimum X/Y/Z vertex coordinates
+0x80 | 12 | vec3 | MaxCoordinates | Maximum X/Y/Z vertex coordinates
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
 0x8D | 1 | --- | --- | Padding
 0x8E | 2 | --- | --- | Padding
@@ -216,6 +217,8 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0xE4 | 4 |  |  | 
 0xE8 | 4 |  |  | 
 0xEC | 4 |  |  | 
+
+The min/max coordinates are based on the min/max coordinates of the meshes attached to this node (or influenced by it, in the case of matrix stack skeleton transforms). See the [[mesh|#mesh]] section for details.
 
 ## LightingMode
 
