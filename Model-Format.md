@@ -207,16 +207,16 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0x90 | 48 | mat43 | Transform | Node transform at runtime
 0xC0 | 4 | uint | BeforeTransform | Runtime pointer to transform applied before parent
 0xC4 | 4 | uint | AfterTransform | Runtime pointer to transform applied after parent
-0xC8 | 4 |  |  | 
-0xCC | 4 |  |  | 
-0xD0 | 4 |  |  | 
-0xD4 | 4 |  |  | 
-0xD8 | 4 |  |  | 
-0xDC | 4 |  |  | 
-0xE0 | 4 |  |  | 
-0xE4 | 4 |  |  | 
-0xE8 | 4 |  |  | 
-0xEC | 4 |  |  | 
+0xC8 | 4 | --- | --- | Unused
+0xCC | 4 | --- | --- | Unused
+0xD0 | 4 | --- | --- | Unused
+0xD4 | 4 | --- | --- | Unused
+0xD8 | 4 | --- | --- | Unused
+0xDC | 4 | --- | --- | Unused
+0xE0 | 4 | --- | --- | Unused
+0xE4 | 4 | --- | --- | Unused
+0xE8 | 4 | --- | --- | Unused
+0xEC | 4 | --- | --- | Unused
 
 The min/max coordinates are based on the min/max coordinates of the meshes attached to this node (or influenced by it, in the case of matrix stack skeleton transforms). See the [mesh](#Mesh) section for details.
 
