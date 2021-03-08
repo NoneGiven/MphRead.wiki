@@ -158,8 +158,8 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0x06 | 2 | --- | --- | Padding
 0x08 | 4 | uint | ImageOffset | Offset to image data
 0x0C | 4 | uint | ImageSize | Data size in bytes
-0x10 | 4 |  |  | ?
-0x14 | 4 |  |  | ?
+0x10 | 4 |  |  | File offset, always 0?
+0x14 | 4 |  |  | Count or size of Field10 data?
 0x18 | 4 | uint | VramOffset | VRAM offset at runtime
 0x1C | 4 | uint | Opaque | Opacity flag
 0x20 | 4 | uint | SkipVram | Whether to skip sending to VRAM (boolean; always 0)
