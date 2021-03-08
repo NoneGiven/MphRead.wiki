@@ -115,7 +115,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x59 | 1 | byte | AnimationFlags | Material animation flags
 0x5A | 2 | --- | --- | Padding
 0x5C | 4 | uint | TexcoordTransformMode | [Texgen mode](#TexgenMode)
-0x60 | 2 | ushort | TexcoordAnimationId | ?
+0x60 | 2 | ushort | TexcoordAnimationId | Texcoord animation ID at runtime
 0x62 | 2 | --- | --- | Padding
 0x64 | 4 | uint | MatrixId | Index of this material's `TextureMatrix`
 0x68 | 4 | fx32 | ScaleS | Horizontal texcoord scale
@@ -124,8 +124,8 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x72 | 2 | --- | --- | Padding
 0x74 | 4 | fx32 | TranslateS | Horizontal texcoord translation
 0x78 | 4 | fx32 | TranslateT | Vertical texcoord translation
-0x7C | 2 | ushort | MaterialAnimationId | ?
-0x7E | 2 |  |  | Always 0, set to -1 when parsing texture animation
+0x7C | 2 | ushort | MaterialAnimationId | Material animation ID at runtime
+0x7E | 2 | ushort | TextureAnimationId | Texture animation ID at runtime
 0x80 | 1 | byte | PackedRepeatMode | Packed native X/Y repeat at runtime
 0x81 | 1 | --- | --- | Padding
 0x82 | 2 | --- | --- | Padding
