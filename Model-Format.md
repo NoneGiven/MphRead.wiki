@@ -218,7 +218,7 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0xE8 | 4 |  |  | 
 0xEC | 4 |  |  | 
 
-The min/max coordinates are based on the min/max coordinates of the meshes attached to this node (or influenced by it, in the case of matrix stack skeleton transforms). See the [[mesh|#mesh]] section for details.
+The min/max coordinates are based on the min/max coordinates of the meshes attached to this node (or influenced by it, in the case of matrix stack skeleton transforms). See the [mesh](#Mesh) section for details.
 
 ## LightingMode
 
