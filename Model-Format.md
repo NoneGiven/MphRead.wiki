@@ -109,7 +109,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x4A | 3 | ColorRgb | Diffuse | Diffuse lighting color
 0x4D | 3 | ColorRgb | Ambient | Ambient lighting color
 0x50 | 3 | ColorRgb | Specular | Specular lighting color
-0x53 | 1 |  |  | 
+0x53 | 1 | --- | --- | Padding
 0x54 | 4 | uint | PolygonMode | [Polygon mode](#PolygonMode)
 0x58 | 1 | byte | RenderMode | [Render mode](#RenderMode)
 0x59 | 1 | byte | AnimationFlags | Material animation flags
@@ -125,7 +125,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x74 | 4 | fx32 | TranslateS | Horizontal texcoord translation
 0x78 | 4 | fx32 | TranslateT | Vertical texcoord translation
 0x7C | 2 | ushort | MaterialAnimationId | ?
-0x7E | 2 |  |  | 
+0x7E | 2 |  |  | Always 0, set to -1 at runtime, possibly texture animation-related
 0x80 | 1 | byte | PackedRepeatMode | ?
 0x81 | 1 | --- | --- | Padding
 0x82 | 2 | --- | --- | Padding
