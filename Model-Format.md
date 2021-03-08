@@ -204,7 +204,7 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
 0x8D | 1 | --- | --- | Padding
 0x8E | 2 | --- | --- | Padding
-0x90 | 48 | mat43fx32 | Transform | Node transform at runtime
+0x90 | 48 | mat43 | Transform | Node transform at runtime
 0xC0 | 4 | uint | BeforeTransform | Runtime pointer to transform applied before parent
 0xC4 | 4 | uint | AfterTransform | Runtime pointer to transform applied after parent
 0xC8 | 4 |  |  | 
