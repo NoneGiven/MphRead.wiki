@@ -136,12 +136,14 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 :- | :- | :- | :-
 0 | 0x1 | Color | Disable color animation
 1 | 0x2 | Alpha | Disable alpha animation
-2 | 0x4 |  | 
-3 | 0x8 |  | 
-4 | 0x10 |  | 
-5 | 0x20 |  | 
-6 | 0x40 |  | 
-7 | 0x80 |  | 
+2 | 0x4 | --- | Unused
+3 | 0x8 | --- | Unused
+4 | 0x10 | --- | Unused
+5 | 0x20 | --- | Unused
+6 | 0x40 | --- | Unused
+7 | 0x80 | --- | Unused
+
+The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 
 ## Texture
 
