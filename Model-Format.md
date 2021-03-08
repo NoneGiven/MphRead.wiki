@@ -113,22 +113,22 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x54 | 4 | uint | PolygonMode | [Polygon mode](#PolygonMode)
 0x58 | 1 | byte | RenderMode | [Render mode](#RenderMode)
 0x59 | 1 | byte | AnimationFlags | Material animation flags
-0x5A | 2 |  |  | 
+0x5A | 2 | --- | --- | Padding
 0x5C | 4 | uint | TexcoordTransformMode | [Texgen mode](#TexgenMode)
 0x60 | 2 | ushort | TexcoordAnimationId | ?
-0x62 | 2 |  |  | 
+0x62 | 2 | --- | --- | Padding
 0x64 | 4 | uint | MatrixId | Index of this material's `TextureMatrix`
 0x68 | 4 | fx32 | ScaleS | Horizontal texcoord scale
 0x6C | 4 | fx32 | ScaleT | Vertical texcoord scale
 0x70 | 2 | ushort | RotateZ | Texcoord rotation
-0x72 | 2 |  |  | 
+0x72 | 2 | --- | --- | Padding
 0x74 | 4 | fx32 | TranslateS | Horizontal texcoord translation
 0x78 | 4 | fx32 | TranslateT | Vertical texcoord translation
 0x7C | 2 | ushort | MaterialAnimationId | ?
 0x7E | 2 |  |  | 
 0x80 | 1 | byte | PackedRepeatMode | ?
-0x81 | 1 |  |  | 
-0x82 | 2 |  |  | 
+0x81 | 1 | --- | --- | Padding
+0x82 | 2 | --- | --- | Padding
 
 `AnimationFlags`:
 
