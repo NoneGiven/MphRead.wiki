@@ -126,7 +126,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x78 | 4 | fx32 | TranslateT | Vertical texcoord translation
 0x7C | 2 | ushort | MaterialAnimationId | ?
 0x7E | 2 |  |  | Always 0, set to -1 when parsing texture animation
-0x80 | 1 | byte | PackedRepeatMode | ?
+0x80 | 1 | byte | PackedRepeatMode | Packed native X/Y repeat at runtime
 0x81 | 1 | --- | --- | Padding
 0x82 | 2 | --- | --- | Padding
 
