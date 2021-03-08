@@ -199,8 +199,7 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0x62 | 2 | --- | --- | Padding
 0x64 | 12 | vec3 | Position | Node position
 0x70 | 4 | fx32 | BoundingRadius | Bounding radius used by some [[entities]]
-0x74 | 12 | vec3 | Vector1 | ?
-0x80 | 12 | vec3 | Vector2 | ?
+0x74 | 24 | vec3[2] |  | Related to room part occlusion?
 0x8C | 1 | byte | Billboard | [Billboard mode](#BillboardMode)
 0x8D | 1 | --- | --- | Padding
 0x8E | 2 | --- | --- | Padding
