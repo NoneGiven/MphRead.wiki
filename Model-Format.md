@@ -1,6 +1,6 @@
 | Structs | Enums |
 | :- | :- |
-| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li><li>[BillboardMode](#BillboardMode)</li></ul> |
+| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li><li>[BillboardMode](#BillboardMode)</li></ul> |
 
 See also: [[Types]], [[Render Instructions]]
 
