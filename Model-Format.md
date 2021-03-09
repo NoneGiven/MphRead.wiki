@@ -230,8 +230,10 @@ The min/max coordinates are based on the min/max coordinates of the meshes attac
 :- | :- | :-
 0 | None | Material does not use lighting
 1 | Enabled | Material uses lighting
-3 |  | 
-5 |  | 
+3 | Enabled | Material uses lighting
+5 | Enabled | Material uses lighting
+
+The purpose of using values 3 and 5 instead of 1 is unknown.
 
 ## CullingMode
 
@@ -274,8 +276,10 @@ PolygonMode 3 would correspond to "Shadow," which is not used in model files by 
 0 | Normal | Default rendering
 1 | Decal | Material only renders on another surface
 2 | Translucent | Material renders with transparency
-3 |  | 
-4 |  | 
+3 | Translucent | Material renders with transparency
+4 | Translucent | Material renders with transparency
+
+The render mode is used as a polygon ID by the game, so a value of 2 or above indicates a manually advanced polygon ID for a specific material.
 
 ## TexgenMode
 
