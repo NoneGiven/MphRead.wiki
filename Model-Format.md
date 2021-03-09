@@ -32,10 +32,10 @@ Texture and palette data can be found in either the model file or an external [[
 0x30 | 2 | ushort | PaletteCount | Number of `Palette` structs
 0x32 | 2 | --- | --- | Padding
 0x34 | 4 | uint | PaletteOffset | Offset to `Palette` metadata
-0x38 | 4 |  |  | ?
-0x3C | 4 |  |  | ?
-0x40 | 4 |  |  | ?
-0x44 | 4 |  |  | ?
+0x38 | 4 | uint | NodePosCounts | Offset to unused node position scale counts
+0x3C | 4 | uint | NodePosScales | Offset to unused node position scales
+0x40 | 4 | uint | NodeInitialPos | Offset to unused node initial positions
+0x44 | 4 | uint | NodePos | Offset to unused node positions
 0x48 | 2 | ushort | MaterialCount | Number of `Material` structs
 0x4A | 2 | ushort | NodeCount | Number of `Node` structs
 0x4C | 4 | uint | TextureMatrixOffset | Set at runtime
@@ -45,6 +45,8 @@ Texture and palette data can be found in either the model file or an external [[
 0x5C | 4 | uint | TextureAnimations | Offset to `TextureAnimationGroup` metadata
 0x60 | 2 | ushort | MeshCount | Number of `Mesh` structs
 0x62 | 2 | ushort | MatrixCount | Number of `TextureMatrix` structs
+
+There are as many `int`s at the `NodePosCounts` offset as there are node weights. If `NodePos` or `NodeInitialPos` were used, there would be as many `vec3`s at each offset as there are nodes. If `NodePosScales` were used, there would be a number of `fx32`s at that offset based on the related `NodePosCounts` values.
 
 `Flags`:
 
