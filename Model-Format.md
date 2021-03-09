@@ -279,7 +279,7 @@ PolygonMode 3 would correspond to "Shadow," which is not used in model files by 
 3 | Translucent | Material renders with transparency
 4 | Translucent | Material renders with transparency
 
-The render mode is used as a polygon ID by the game, so a value of 2 or above indicates a manually advanced polygon ID for a specific material.
+The render mode is used as a polygon ID by the game, so a value above 2 indicates a manually advanced polygon ID for a specific material.
 
 ## TexgenMode
 
