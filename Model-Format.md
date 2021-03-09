@@ -50,14 +50,14 @@ Texture and palette data can be found in either the model file or an external [[
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Lighting | If any of the model's materials have lighting enabled
-1 | 0x2 |  | 
-2 | 0x4 |  | 
-3 | 0x8 |  | 
-4 | 0x10 |  | 
-5 | 0x20 |  | 
-6 | 0x40 |  | 
-7 | 0x80 |  | 
+0 | 0x1 | Lighting | Whether the model uses lighting
+1 | 0x2 | Transform | Whether node transforms need re-computing
+2 | 0x4 | --- | Unused
+3 | 0x8 | --- | Unused
+4 | 0x10 | --- | Unused
+5 | 0x20 | --- | Unused
+6 | 0x40 | --- | Unused
+7 | 0x80 | --- | Unused
 
 The `Flags` field is always 0 in model files.
 
