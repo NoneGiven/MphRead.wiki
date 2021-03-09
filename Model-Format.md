@@ -1,6 +1,6 @@
 | Structs | Enums |
 | :- | :- |
-| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul><li>[LightingMode](#LightingMode)</li><li>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li><li>[BillboardMode](#BillboardMode)</li></ul> |
+| <ul><li>[Header](#Header)</li><li>[Mesh](#Mesh)</li><li>[DisplayList](#DisplayList)</li><li>[Material](#Material)</li><li>[Texture](#Texture)</li><li>[Palette](#Palette)</li><li>[Node](#Node)</li></ul> | <ul>[CullingMode](#CullingMode)</li><li>[RepeatMode](#RepeatMode)</li><li>[PolygonMode](#PolygonMode)</li><li>[RenderMode](#RenderMode)</li><li>[TexgenMode](#TexgenMode)</li><li>[TextureFormat](#TextureFormat)</li><li>[BillboardMode](#BillboardMode)</li></ul> |
 
 See also: [[Types]], [[Render Instructions]]
 
@@ -100,7 +100,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 64 | char[] | Name | Material name
-0x40 | 1 | byte | Lighting | [Lighting mode](#LightingMode)
+0x40 | 1 | byte | Lighting | Lighting mode
 0x41 | 1 | byte | Culling | [Culling mode](#CullingMode)
 0x42 | 1 | byte | Alpha | Material opacity (0 to 31)
 0x43 | 1 | byte | Wireframe | Whether meshes using this material should be rendered as wireframes
@@ -131,6 +131,8 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x80 | 1 | byte | PackedRepeatMode | Packed native X/Y repeat at runtime
 0x81 | 1 | --- | --- | Padding
 0x82 | 2 | --- | --- | Padding
+
+Any non-zero Lighting value indicates lighting is enabled. The values of 3 and 5 are possibly leftover flags for setting lights 0-4 individually. In the final game, only lights 0 and 1 are used, and if materials have lighting enabled, they are always affected by both.
 
 `AnimationFlags`:
 
@@ -221,19 +223,6 @@ The AnimationFlags field is set to 0 at runtime, so these flags are never used.
 0xEC | 4 | --- | --- | Unused
 
 The min/max coordinates are based on the min/max coordinates of the meshes attached to this node (or influenced by it, in the case of matrix stack skeleton transforms). See the [mesh](#Mesh) section for details.
-
-## LightingMode
-
-- Type: `byte`
-
-| Value | Name | Description |
-:- | :- | :-
-0 | None | Material does not use lighting
-1 | Enabled | Material uses lighting
-3 | Enabled | Material uses lighting
-5 | Enabled | Material uses lighting
-
-The purpose of using values 3 and 5 instead of 1 is unknown.
 
 ## CullingMode
 
