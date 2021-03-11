@@ -10,7 +10,7 @@ Rows with the same Archive value load the same model, animation, and collision f
 3 | e3Level | Level SP Morphball | Training | Morph Ball
 4 | blueRoom | Level SP Regulator | Training | Regulator
 5 | mp2 | Level SP Survivor | Training | Survivor
-6 | testLevel | Level TestLevelFh | Unused | Test level
+6 | testLevel | Level FhTestLevel | Unused | Test level
 7 | mp5 | Level MP5 | Unused | Early Head Shot
 9 | e3Level | E3 level | Unused | Stasis Bunker
 
