@@ -14,4 +14,6 @@ Rows with the same Archive value load the same model, animation, and collision f
 7 | mp5 | Level MP5 | Unused | Early Head Shot
 9 | e3Level | E3 level | Unused | Stasis Bunker
 
+Note: Room 6 is actually named `Level TestLevel`, but MphRead uses `Level FhTestLevel` to differentiate it from the MPH room of the same name.
+
 TODO: ID 8 seems to be a copy of of ID 0 with a few different parameters?
