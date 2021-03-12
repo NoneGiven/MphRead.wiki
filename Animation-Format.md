@@ -50,6 +50,8 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x0C | 4 | uint | TranslateLutOffset | Offset to translation LUT
 0x10 | 4 | uint | AnimationOffset | Offset to animation definitions
 
+`ScaleLutOffset` and `TranslateLutOffset` point to lists of `fx32` values. `RotateLutOffset` points to a list of `ushort` values.
+
 Unlike other group types, this struct does not contain an animation definition count. Instead, this value can be assumed to be equal to the number of nodes in the model.
 
 ## MaterialAnimationGroup
@@ -64,6 +66,8 @@ Unlike other group types, this struct does not contain an animation definition c
 0x0C | 4 | uint | AnimationOffset | Offset to animation definitions
 0x10 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x12 | 2 | ushort | Unused12 | Possibly another frame index
+
+`ColorLutOffset` points to a list of 
 
 In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused12` field.
 
@@ -81,6 +85,8 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused12` field.
 0x14 | 4 | uint | AnimationOffset | Offset to animation definitions
 0x18 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1A | 2 | ushort | Unused1A | Possibly another frame index
+
+`ScaleLutOffset` and `TranslateLutOffset` point to lists of `fx32` values. `RotateLutOffset` points to a list of `ushort` values.
 
 In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
 
@@ -102,6 +108,8 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
 0x18 | 4 | uint | AnimationOffset | Offset to animation definitions
 0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1C | 2 | ushort | Unused1C | Possibly another frame index
+
+`FrameIndexOffset`, `TextureIdOffset`, and `PaletteIdOffset` each point to a list of `ushort` values with length equal to `FrameIndexCount`, `TextureIdCount`, and `PaletteIdCount`, respectively.
 
 In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 
