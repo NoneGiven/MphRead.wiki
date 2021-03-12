@@ -58,7 +58,7 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x04 | 4 | uint | ColorLutOffset | Offset to color LUT
 0x08 | 4 | uint | AnimationCount | Number of animation definitions
 0x0C | 4 | uint | AnimationOffset | Offset to animation definitions
-0x10 | 2 | ushort | AnimationFrame | 
+0x10 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x12 | 2 | ushort |  | 
 
 ## TexcoordAnimationGroup
@@ -73,7 +73,7 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x0C | 4 | uint | TranslateLutOffset | Offset to translation LUT
 0x10 | 4 | uint | AnimationCount | Number of animation definitions
 0x14 | 4 | uint | AnimationOffset | Offset to animation definitions
-0x18 | 2 | ushort | AnimationFrame | 
+0x18 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1A | 2 | ushort |  | 
 
 ## TextureAnimationGroup
@@ -92,5 +92,5 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x10 | 4 | uint | TextureIdOffset | Offset to texture indices
 0x14 | 4 | uint | PaletteIdOffset | Offset to palette indices
 0x18 | 4 | uint | AnimationOffset | Offset to animation definitions
-0x1A | 2 | ushort | AnimationFrame | 
+0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1C | 2 | ushort |  | 
