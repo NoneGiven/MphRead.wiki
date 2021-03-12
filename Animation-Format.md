@@ -105,36 +105,36 @@ Unlike other group types, this struct does not contain an animation definition c
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 1 | byte |  | 
-0x01 | 1 | byte |  | 
-0x02 | 1 | byte |  | 
-0x03 | 1 | byte |  | 
-0x04 | 2 | ushort |  | 
-0x06 | 2 | ushort |  | 
-0x08 | 2 | ushort |  | 
-0x0A | 2 | ushort |  | 
-0x0C | 2 | ushort |  | 
-0x0E | 2 | ushort |  | 
-0x10 | 1 | byte |  | 
-0x11 | 1 | byte |  | 
-0x12 | 1 | byte |  | 
+0x00 | 1 | byte | ScaleBlendX | 
+0x01 | 1 | byte | ScaleBlendY | 
+0x02 | 1 | byte | ScaleBlendZ | 
+0x03 | 1 | byte | Flags | Used at runtime to skip default S/R/T values
+0x04 | 2 | ushort | ScaleLutLengthX | 
+0x06 | 2 | ushort | ScaleLutLengthY | 
+0x08 | 2 | ushort | ScaleLutLengthZ | 
+0x0A | 2 | ushort | ScaleLutIndexX | 
+0x0C | 2 | ushort | ScaleLutIndexY | 
+0x0E | 2 | ushort | ScaleLutIndexZ | 
+0x10 | 1 | byte | RotateBlendX | 
+0x11 | 1 | byte | RotateBlendY | 
+0x12 | 1 | byte | RotateBlendZ | 
 0x13 | 1 | byte |  | 
-0x14 | 2 | ushort |  | 
-0x16 | 2 | ushort |  | 
-0x18 | 2 | ushort |  | 
-0x1A | 2 | ushort |  | 
-0x1C | 2 | ushort |  | 
-0x1E | 2 | ushort |  | 
-0x20 | 1 | byte |  | 
-0x21 | 1 | byte |  | 
-0x22 | 1 | byte |  | 
+0x14 | 2 | ushort | RotateLutLengthX | 
+0x16 | 2 | ushort | RotateLutLengthY | 
+0x18 | 2 | ushort | RotateLutLengthZ | 
+0x1A | 2 | ushort | RotateLutIndexX | 
+0x1C | 2 | ushort | RotateLutIndexY | 
+0x1E | 2 | ushort | RotateLutIndexZ | 
+0x20 | 1 | byte | TranslateBlendX | 
+0x21 | 1 | byte | TranslateBlendY | 
+0x22 | 1 | byte | TranslateBlendZ | 
 0x23 | 1 | byte |  | 
-0x24 | 2 | ushort |  | 
-0x26 | 2 | ushort |  | 
-0x28 | 2 | ushort |  | 
-0x2A | 2 | ushort |  | 
-0x2C | 2 | ushort |  | 
-0x2E | 2 | ushort |  | 
+0x24 | 2 | ushort | TranslateLutLengthX | 
+0x26 | 2 | ushort | TranslateLutLengthY | 
+0x28 | 2 | ushort | TranslateLutLengthZ | 
+0x2A | 2 | ushort | TranslateLutIndexX | 
+0x2C | 2 | ushort | TranslateLutIndexY | 
+0x2E | 2 | ushort | TranslateLutIndexZ | 
 
 ## MaterialAnimation
 
