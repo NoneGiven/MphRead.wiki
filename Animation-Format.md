@@ -191,22 +191,22 @@ Unlike other group types, this struct does not contain an animation definition c
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 32 | char[32] | Name | Name of the material to apply to
-0x20 | 1 | byte |  | 
-0x21 | 1 | byte |  | 
-0x22 | 2 | ushort |  | 
-0x24 | 2 | ushort |  | 
-0x26 | 2 | ushort |  | 
-0x28 | 2 | ushort |  | 
-0x2A | 1 | byte |  | 
+0x20 | 1 | byte | ScaleBlendS | 
+0x21 | 1 | byte | ScaleBlendT | 
+0x22 | 2 | ushort | ScaleLutLengthS | 
+0x24 | 2 | ushort | ScaleLutLengthT | 
+0x26 | 2 | ushort | ScaleLutIndexS | 
+0x28 | 2 | ushort | ScaleLutIndexT | 
+0x2A | 1 | byte | RotateBlendZ | 
 0x2B | 1 | byte |  | 
-0x2C | 2 | ushort |  | 
-0x2E | 2 | ushort |  | 
-0x30 | 1 | byte |  | 
-0x31 | 1 | byte |  | 
-0x32 | 2 | ushort |  | 
-0x34 | 2 | ushort |  | 
-0x36 | 2 | ushort |  | 
-0x38 | 2 | ushort |  | 
+0x2C | 2 | ushort | RotateLutLengthZ | 
+0x2E | 2 | ushort | RotateLutIndexZ | 
+0x30 | 1 | byte | TranslateBlendS | 
+0x31 | 1 | byte | TranslateBlendT | 
+0x32 | 2 | ushort | TranslateLutLengthS | 
+0x34 | 2 | ushort | TranslateLutLengthT | 
+0x36 | 2 | ushort | TranslateLutIndexS | 
+0x38 | 2 | ushort | TranslateLutIndexT | 
 0x3A | 2 | ushort |  | 
 
 ## TextureAnimation
@@ -216,9 +216,11 @@ Unlike other group types, this struct does not contain an animation definition c
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 32 | char[32] | Name | Name of the material to apply to
-0x20 | 2 | ushort |  | 
-0x22 | 2 | ushort |  | 
-0x24 | 2 | ushort |  | 
-0x26 | 2 | ushort |  | 
-0x28 | 2 | ushort |  | 
-0x2A | 2 | ushort |  | 
+0x20 | 2 | ushort | Count | Number of values in the animation
+0x22 | 2 | ushort | StartIndex | Start index in the list of values
+0x24 | 2 | ushort | MinimumPaletteId | Only set at runtime
+0x26 | 2 | ushort | MaterialId | Runtime index of the material to apply to
+0x28 | 2 | ushort | MinimumTextureId | Only set at runtime
+0x2A | 2 | --- | --- | Padding
+
+`MinimumPaletteId` and `MinimumTextureId` are computed at runtime and used by FH to select the texture and palette values for a given frame, but they are unnecessary. MPH uses the same data but calculates the values without using those fields (although MPH does not actually use texture animations in practice).
