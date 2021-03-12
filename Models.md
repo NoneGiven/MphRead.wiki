@@ -263,7 +263,7 @@ zoomer |
 
 Unless otherwise specified, all models have exactly one recolor named `default` with index 0.
 
-`GuardianR` is a modified version of `Guardian` that can load its alternate palettes, which are unused in the game.
+`Guardian_lod0` and `Guardian_lod1` can load alternate palettes which are unused in the game.
 
 `AlimbicDoor` does not use recolors 5 or 7 in-game. `AlimbicThinDoor` only uses recolors 0 and 7 in-game.
 
@@ -277,8 +277,8 @@ flagbase_ctf | 0 `orange_img`, 1 `green_img`
 ForceField | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 ForceFieldLock | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
-GuardianR_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
-GuardianR_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
+Guardian_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
+Guardian_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Kanden_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Kanden_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 KandenAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
