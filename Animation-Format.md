@@ -109,7 +109,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
 0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1C | 2 | ushort | Unused1C | Possibly another frame index
 
-`FrameIndexOffset`, `TextureIdOffset`, and `PaletteIdOffset` each point to a list of `ushort` values with length equal to `FrameIndexCount`, `TextureIdCount`, and `PaletteIdCount`, respectively.
+`FrameIndexOffset`, `TextureIdOffset`, and `PaletteIdOffset` each point to a list of `ushort` values with length equal to `FrameIndexCount`, `TextureIdCount`, and `PaletteIdCount`, respectively. The third list is padded to 4 bytes.
 
 In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 
