@@ -180,10 +180,10 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 0x6E | 2 | ushort | SpecularLutIndexR | LUT start index for specular R component
 0x70 | 2 | ushort | SpecularLutIndexG | LUT start index for specular G component
 0x72 | 2 | ushort | SpecularLutIndexB | LUT start index for specular B component
-0x74 | 4 | uint |  | 
-0x78 | 4 | uint |  | 
-0x7C | 4 | uint |  | 
-0x80 | 4 | uint |  | 
+0x74 | 4 | uint | Unused74 | Unknown
+0x78 | 4 | uint | Unused78 | Unknown
+0x7C | 4 | uint | Unused7C | Unknown
+0x80 | 4 | uint | Unused80 | Unknown
 0x84 | 1 | byte | AlphaBlend | LUT interpolation amount for alpha
 0x85 | 1 | byte | Unused85 | Always `0x01` in FH, `0xC1` in MPH
 0x86 | 2 | ushort | AlphaLutLength | Number of LUT values used for alpha
