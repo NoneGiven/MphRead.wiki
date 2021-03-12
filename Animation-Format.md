@@ -63,7 +63,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x08 | 4 | uint | AnimationCount | Number of animation definitions
 0x0C | 4 | uint | AnimationOffset | Offset to animation definitions
 0x10 | 2 | ushort | AnimationFrame | Current animation frame at runtime
-0x12 | 2 | ushort |  | 
+0x12 | 2 | ushort | Unused12 | Possibly another frame index
 
 ## TexcoordAnimationGroup
 
@@ -78,7 +78,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x10 | 4 | uint | AnimationCount | Number of animation definitions
 0x14 | 4 | uint | AnimationOffset | Offset to animation definitions
 0x18 | 2 | ushort | AnimationFrame | Current animation frame at runtime
-0x1A | 2 | ushort |  | 
+0x1A | 2 | ushort | Unused1A | Possibly another frame index
 
 ## TextureAnimationGroup
 
@@ -97,7 +97,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x14 | 4 | uint | PaletteIdOffset | Offset to palette indices
 0x18 | 4 | uint | AnimationOffset | Offset to animation definitions
 0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
-0x1C | 2 | ushort |  | 
+0x1C | 2 | ushort | Unused1C | Possibly another frame index
 
 ## NodeAnimation
 
