@@ -118,7 +118,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x10 | 1 | byte | RotateBlendX | LUT interpolation amount for rotation X component
 0x11 | 1 | byte | RotateBlendY | LUT interpolation amount for rotation Y component
 0x12 | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation Z component
-0x13 | 1 | byte |  | 
+0x13 | 1 | --- | --- | Padding
 0x14 | 2 | ushort | RotateLutLengthX | Number of LUT values used for rotation X component
 0x16 | 2 | ushort | RotateLutLengthY | Number of LUT values used for rotation Y component
 0x18 | 2 | ushort | RotateLutLengthZ | Number of LUT values used for rotation Z component
@@ -128,7 +128,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x20 | 1 | byte | TranslateBlendX | LUT interpolation amount for translation X component
 0x21 | 1 | byte | TranslateBlendY | LUT interpolation amount for translation Y component
 0x22 | 1 | byte | TranslateBlendZ | LUT interpolation amount for translation Z component
-0x23 | 1 | byte |  | 
+0x23 | 1 | --- | --- | Padding
 0x24 | 2 | ushort | TranslateLutLengthX | Number of LUT values used for translation X component
 0x26 | 2 | ushort | TranslateLutLengthY | Number of LUT values used for translation Y component
 0x28 | 2 | ushort | TranslateLutLengthZ | Number of LUT values used for translation Z component
