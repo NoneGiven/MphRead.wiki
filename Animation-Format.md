@@ -198,7 +198,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x26 | 2 | ushort | ScaleLutIndexS | LUT start index for scale S component
 0x28 | 2 | ushort | ScaleLutIndexT | LUT start index for scale T component
 0x2A | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation
-0x2B | 1 | byte |  | 
+0x2B | 1 | --- | --- | Padding
 0x2C | 2 | ushort | RotateLutLengthZ | Number of LUT values used for rotation
 0x2E | 2 | ushort | RotateLutIndexZ | LUT start index for rotation
 0x30 | 1 | byte | TranslateBlendS | LUT interpolation amount for translation S component
@@ -207,7 +207,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x34 | 2 | ushort | TranslateLutLengthT | Number of LUT values used for translation T component
 0x36 | 2 | ushort | TranslateLutIndexS | LUT start index for translation S component
 0x38 | 2 | ushort | TranslateLutIndexT | LUT start index for translation S component
-0x3A | 2 | ushort |  | 
+0x3A | 2 | --- | --- | Padding
 
 ## TextureAnimation
 
