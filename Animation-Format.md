@@ -108,7 +108,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x00 | 1 | byte | ScaleBlendX | 
 0x01 | 1 | byte | ScaleBlendY | 
 0x02 | 1 | byte | ScaleBlendZ | 
-0x03 | 1 | byte | Flags | Used at runtime to skip default S/R/T values
+0x03 | 1 | byte | Flags | Only set at runtime
 0x04 | 2 | ushort | ScaleLutLengthX | 
 0x06 | 2 | ushort | ScaleLutLengthY | 
 0x08 | 2 | ushort | ScaleLutLengthZ | 
