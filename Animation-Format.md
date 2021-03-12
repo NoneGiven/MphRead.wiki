@@ -149,7 +149,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 64 | char[64] | Name | Name of the material to apply to
-0x40 | 4 | uint |  | 
+0x40 | 4 | uint | Unused40 | Always `0x01`
 0x44 | 1 | byte | DiffuseBlendR | LUT interpolation amount for diffuse R component
 0x45 | 1 | byte | DiffuseBlendG | LUT interpolation amount for diffuse G component
 0x46 | 1 | byte | DiffuseBlendB | LUT interpolation amount for diffuse B component
