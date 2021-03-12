@@ -67,7 +67,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x10 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x12 | 2 | ushort | Unused12 | Possibly another frame index
 
-`ColorLutOffset` points to a list of `byte` values.
+`ColorLutOffset` points to a list of `byte` values. The list is padded to 4 bytes.
 
 In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused12` field.
 
