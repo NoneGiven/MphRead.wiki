@@ -1,3 +1,21 @@
+There are four types of animation: node, material, texcoord, and texture. Each of these types has a corresponding animation group type which holds the LUT values and other information, and which references one or more animation definitions which specify what portion of the LUTs to use and which model element to apply them to.
+
+### Node Animation
+
+Node animations control the translation, rotation, and scale of [[nodes|Model Format#Node]]. Unlike other animation types, node animation definitions are implicitly associated with nodes by index, rather than having a name which specifies the element they apply to.
+
+### Material Aniamtion
+
+Material animations control the diffuse, ambient, and specular colors and opacity of [[materials|Model Format#Material]]. Each animation definition has a name string which identifies the material it applies to.
+
+### Texcoord Animation
+
+Texcoord animations control the translation, rotation, and scale of texture coordinates (UVs). Each animation definition has a name string which identifies the material it applies to.
+
+### Texture Animations
+
+Texture animations control the active texture and palette used by a [[material|Model Format#Material]]. The group contains pairs of texture and palette indices to be used on a given frame. Each animation definition has a name string which identifies the material it applies to. Texture animations are only used in First Hunt.
+
 ## AnimationHeader
 
 - Size: 0x18 (24)
