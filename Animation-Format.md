@@ -1,6 +1,6 @@
-| Structs |  |
-| :- | :- |
-| <ul><li>[AnimationHeader](#AnimationHeader) | 
+| Structs |
+:- 
+<ul><li>[AnimationHeader](#AnimationHeader)
 
 There are four types of animation: node, material, texcoord, and texture. Each of these types has a corresponding animation group type which holds the LUT values and other information, and which references one or more animation definitions which specify what portion of the LUTs to use and which model element to apply them to.
 
