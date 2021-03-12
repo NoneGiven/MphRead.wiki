@@ -87,7 +87,7 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x04 | 2 | uint | TextureIdCount | Number of texture indices
 0x06 | 2 | uint | PaletteIdCount | Number of palette indices
 0x08 | 2 | uint | AnimationCount | Number of animation definitions
-0x0A | 2 | ushort |  | 
+0x0A | 2 | --- | --- | Padding
 0x0C | 4 | uint | FrameIndexOffset | Offset to frame indices
 0x10 | 4 | uint | TextureIdOffset | Offset to texture indices
 0x14 | 4 | uint | PaletteIdOffset | Offset to palette indices
