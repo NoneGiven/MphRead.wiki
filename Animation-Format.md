@@ -98,3 +98,127 @@ Unlike other group types, this struct does not contain an animation definition c
 0x18 | 4 | uint | AnimationOffset | Offset to animation definitions
 0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1C | 2 | ushort |  | 
+
+## NodeAnimation
+
+- Size: 0x30 (48)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 1 | byte |  | 
+0x01 | 1 | byte |  | 
+0x02 | 1 | byte |  | 
+0x03 | 1 | byte |  | 
+0x04 | 2 | ushort |  | 
+0x06 | 2 | ushort |  | 
+0x08 | 2 | ushort |  | 
+0x0A | 2 | ushort |  | 
+0x0C | 2 | ushort |  | 
+0x0E | 2 | ushort |  | 
+0x10 | 1 | byte |  | 
+0x11 | 1 | byte |  | 
+0x12 | 1 | byte |  | 
+0x13 | 1 | byte |  | 
+0x14 | 2 | ushort |  | 
+0x16 | 2 | ushort |  | 
+0x18 | 2 | ushort |  | 
+0x1A | 2 | ushort |  | 
+0x1C | 2 | ushort |  | 
+0x1E | 2 | ushort |  | 
+0x20 | 1 | byte |  | 
+0x21 | 1 | byte |  | 
+0x22 | 1 | byte |  | 
+0x23 | 1 | byte |  | 
+0x24 | 2 | ushort |  | 
+0x26 | 2 | ushort |  | 
+0x28 | 2 | ushort |  | 
+0x2A | 2 | ushort |  | 
+0x2C | 2 | ushort |  | 
+0x2E | 2 | ushort |  | 
+
+## MaterialAnimation
+
+- Size: 0x8C (140)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 64 | char[64] | Name | Name of the material to apply to
+0x40 | 4 | uint |  | 
+0x44 | 1 | byte |  | 
+0x45 | 1 | byte |  | 
+0x46 | 1 | byte |  | 
+0x47 | 1 | byte |  | 
+0x48 | 2 | ushort |  | 
+0x4A | 2 | ushort |  | 
+0x4C | 2 | ushort |  | 
+0x4E | 2 | ushort |  | 
+0x50 | 2 | ushort |  | 
+0x52 | 2 | ushort |  | 
+0x54 | 1 | byte |  | 
+0x55 | 1 | byte |  | 
+0x56 | 1 | byte |  | 
+0x57 | 1 | byte |  | 
+0x58 | 2 | ushort |  | 
+0x5A | 2 | ushort |  | 
+0x5C | 2 | ushort |  | 
+0x5E | 2 | ushort |  | 
+0x60 | 2 | ushort |  | 
+0x62 | 2 | ushort |  | 
+0x64 | 1 | byte |  | 
+0x65 | 1 | byte |  | 
+0x66 | 1 | byte |  | 
+0x67 | 1 | byte |  | 
+0x68 | 2 | ushort |  | 
+0x6A | 2 | ushort |  | 
+0x6C | 2 | ushort |  | 
+0x6E | 2 | ushort |  | 
+0x70 | 2 | ushort |  | 
+0x72 | 2 | ushort |  | 
+0x74 | 4 | uint |  | 
+0x78 | 4 | uint |  | 
+0x7C | 4 | uint |  | 
+0x80 | 4 | uint |  | 
+0x84 | 1 | byte |  | 
+0x85 | 1 | byte |  | 
+0x86 | 2 | ushort |  | 
+0x88 | 2 | ushort |  | 
+0x8A | 2 | ushort |  | 
+
+## TexcoordAnimation
+
+- Size: 0x3C (60)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 32 | char[32] | Name | Name of the material to apply to
+0x20 | 1 | byte |  | 
+0x21 | 1 | byte |  | 
+0x22 | 2 | ushort |  | 
+0x24 | 2 | ushort |  | 
+0x26 | 2 | ushort |  | 
+0x28 | 2 | ushort |  | 
+0x2A | 1 | byte |  | 
+0x2B | 1 | byte |  | 
+0x2C | 2 | ushort |  | 
+0x2E | 2 | ushort |  | 
+0x30 | 1 | byte |  | 
+0x31 | 1 | byte |  | 
+0x32 | 2 | ushort |  | 
+0x34 | 2 | ushort |  | 
+0x36 | 2 | ushort |  | 
+0x38 | 2 | ushort |  | 
+0x3A | 2 | ushort |  | 
+
+## TextureAnimation
+
+- Size: 0x2C (44)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 32 | char[32] | Name | Name of the material to apply to
+0x20 | 2 | ushort |  | 
+0x22 | 2 | ushort |  | 
+0x24 | 2 | ushort |  | 
+0x26 | 2 | ushort |  | 
+0x28 | 2 | ushort |  | 
+0x2A | 2 | ushort |  | 
