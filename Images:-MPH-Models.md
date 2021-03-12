@@ -132,7 +132,7 @@ koth_data_flow | <img src="https://user-images.githubusercontent.com/2163967/878
 koth_terminal | <img src="https://user-images.githubusercontent.com/2163967/87833168-75a8e600-c855-11ea-903c-9939e98092b2.png" height="400" alt="koth_terminal">
 Lava_Console | <img src="https://user-images.githubusercontent.com/2163967/87833169-75a8e600-c855-11ea-9999-c8af49cb1470.png" height="400" alt="Lava_Console">
 Lava_Monitor | <img src="https://user-images.githubusercontent.com/2163967/87833170-75a8e600-c855-11ea-9251-dfd1c8523170.png" height="400" alt="Lava_Monitor">
-Lava_Power | <img src="https://user-images.githubusercontent.com/2163967/87833177-78a3d680-c855-11ea-9955-c5bd4eab4436.png" height="400" alt="Lava_Power">
+Lava_Power | <img src="https://user-images.githubusercontent.com/2163967/110982885-13967700-8337-11eb-8515-5db26bbb4aaf.png" height="400" alt="Lava_Power">
 Lava_Scanner | <img src="https://user-images.githubusercontent.com/2163967/93549015-74b83180-f936-11ea-812e-2aaf3b5976af.png" height="400" alt="Lava_Scanner">
 Lava_Switch | <img src="https://user-images.githubusercontent.com/2163967/87833180-793c6d00-c855-11ea-9969-e7bac8e38e96.png" height="400" alt="Lava_Switch">
 LavaDemon | <img src="https://user-images.githubusercontent.com/2163967/94982870-2b5a0b80-050c-11eb-939b-a0d17369a959.png" height="400" alt="LavaDemon"><br><a href="https://user-images.githubusercontent.com/2163967/95008665-c543b600-05e9-11eb-847c-45ab9b374d76.png"><img src="https://user-images.githubusercontent.com/2163967/95008665-c543b600-05e9-11eb-847c-45ab9b374d76.png" height="150" alt="LavaDemon recolors"></a>
