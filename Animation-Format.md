@@ -1,4 +1,4 @@
-| Structs |  |
+| Structs | a |
 :- | :-
 <ul><li>[AnimationHeader](#AnimationHeader)</li><li>[NodeAnimationGroup](#NodeAnimationGroup)</li><li>[MaterialAnimationGroup](#MaterialAnimationGroup)</li><li>[TexcoordAnimationGroup](#TexcoordAnimationGroup)</li><li>[TextureAnimationGroup](#TextureAnimationGroup)</li></ul> | <ul><li>[NodeAnimation](#NodeAnimation)</li><li>[MaterialAnimation](#MaterialAnimation)</li><li>[TexcoordAnimation](#TexcoordAnimation)</li><li>[TextureAnimation](#TextureAnimation)</li></ul>
 
