@@ -108,7 +108,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x00 | 1 | byte | ScaleBlendX | 
 0x01 | 1 | byte | ScaleBlendY | 
 0x02 | 1 | byte | ScaleBlendZ | 
-0x03 | 1 | byte | Flags | Only set at runtime
+0x03 | 1 | byte | Flags | Set at runtime; used to skip default S/R/T values
 0x04 | 2 | ushort | ScaleLutLengthX | 
 0x06 | 2 | ushort | ScaleLutLengthY | 
 0x08 | 2 | ushort | ScaleLutLengthZ | 
@@ -144,45 +144,45 @@ Unlike other group types, this struct does not contain an animation definition c
 :- | :- | :- | :- | :-
 0x00 | 64 | char[64] | Name | Name of the material to apply to
 0x40 | 4 | uint |  | 
-0x44 | 1 | byte |  | 
-0x45 | 1 | byte |  | 
-0x46 | 1 | byte |  | 
+0x44 | 1 | byte | DiffuseBlendR | 
+0x45 | 1 | byte | DiffuseBlendG | 
+0x46 | 1 | byte | DiffuseBlendB | 
 0x47 | 1 | byte |  | 
-0x48 | 2 | ushort |  | 
-0x4A | 2 | ushort |  | 
-0x4C | 2 | ushort |  | 
-0x4E | 2 | ushort |  | 
-0x50 | 2 | ushort |  | 
-0x52 | 2 | ushort |  | 
-0x54 | 1 | byte |  | 
-0x55 | 1 | byte |  | 
-0x56 | 1 | byte |  | 
+0x48 | 2 | ushort | DiffuseLutLengthR | 
+0x4A | 2 | ushort | DiffuseLutLengthG | 
+0x4C | 2 | ushort | DiffuseLutLengthB | 
+0x4E | 2 | ushort | DiffuseLutIndexR | 
+0x50 | 2 | ushort | DiffuseLutIndexG | 
+0x52 | 2 | ushort | DiffuseLutIndexB | 
+0x54 | 1 | byte | AmbientBlendR | 
+0x55 | 1 | byte | AmbientBlendG | 
+0x56 | 1 | byte | AmbientBlendB | 
 0x57 | 1 | byte |  | 
-0x58 | 2 | ushort |  | 
-0x5A | 2 | ushort |  | 
-0x5C | 2 | ushort |  | 
-0x5E | 2 | ushort |  | 
-0x60 | 2 | ushort |  | 
-0x62 | 2 | ushort |  | 
-0x64 | 1 | byte |  | 
-0x65 | 1 | byte |  | 
-0x66 | 1 | byte |  | 
+0x58 | 2 | ushort | AmbientLutLengthR | 
+0x5A | 2 | ushort | AmbientLutLengthG | 
+0x5C | 2 | ushort | AmbientLutLengthB | 
+0x5E | 2 | ushort | AmbientLutIndexR | 
+0x60 | 2 | ushort | AmbientLutIndexG | 
+0x62 | 2 | ushort | AmbientLutIndexB | 
+0x64 | 1 | byte | SpecularBlendR | 
+0x65 | 1 | byte | SpecularBlendG | 
+0x66 | 1 | byte | SpecularBlendB | 
 0x67 | 1 | byte |  | 
-0x68 | 2 | ushort |  | 
-0x6A | 2 | ushort |  | 
-0x6C | 2 | ushort |  | 
-0x6E | 2 | ushort |  | 
-0x70 | 2 | ushort |  | 
-0x72 | 2 | ushort |  | 
+0x68 | 2 | ushort | SpecularLutLengthR | 
+0x6A | 2 | ushort | SpecularLutLengthG | 
+0x6C | 2 | ushort | SpecularLutLengthB | 
+0x6E | 2 | ushort | SpecularLutIndexR | 
+0x70 | 2 | ushort | SpecularLutIndexG | 
+0x72 | 2 | ushort | SpecularLutIndexB | 
 0x74 | 4 | uint |  | 
 0x78 | 4 | uint |  | 
 0x7C | 4 | uint |  | 
 0x80 | 4 | uint |  | 
-0x84 | 1 | byte |  | 
+0x84 | 1 | byte | AlphaBlend | 
 0x85 | 1 | byte |  | 
-0x86 | 2 | ushort |  | 
-0x88 | 2 | ushort |  | 
-0x8A | 2 | ushort |  | 
+0x86 | 2 | ushort | AlphaLutLength | 
+0x88 | 2 | ushort | AlphaLutIndex | 
+0x8A | 2 | ushort | MaterialId | Set at runtime
 
 ## TexcoordAnimation
 
