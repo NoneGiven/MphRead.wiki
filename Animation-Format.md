@@ -4,6 +4,8 @@
 
 There are four types of animation: node, material, texcoord, and texture. Each of these types has a corresponding animation group type which holds the LUT values and other information, and which references one or more animation definitions which specify what portion of the LUTs to use and which model element to apply them to.
 
+LUT lengths are not specified in the file, so to read all the values, either compare various offset fields to infer the end point, or compare the start index and length values from each animation definition to see what the maximum index is.
+
 ### Node Animation
 
 Node animations control the translation, rotation, and scale of [[nodes|Model Format#Node]]. Unlike other animation types, node animation definitions are implicitly associated with nodes by index, rather than having a name which specifies the element they apply to.
@@ -47,6 +49,8 @@ At each group type offset is a list of offsets with length equal to `Count`. The
 0x08 | 4 | uint | RotateLutOffset | Offset to rotation LUT
 0x0C | 4 | uint | TranslateLutOffset | Offset to translation LUT
 0x10 | 4 | uint | AnimationOffset | Offset to animation definitions
+
+Unlike other group types, this struct does not contain an animation definition count. Instead, this value can be assumed to be equal to the number of nodes in the model.
 
 ## MaterialAnimationGroup
 
