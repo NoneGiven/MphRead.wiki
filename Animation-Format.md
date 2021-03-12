@@ -105,9 +105,9 @@ Unlike other group types, this struct does not contain an animation definition c
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 1 | byte | ScaleBlendX | 
-0x01 | 1 | byte | ScaleBlendY | 
-0x02 | 1 | byte | ScaleBlendZ | 
+0x00 | 1 | byte | ScaleBlendX | LUT interpolation amount for scale X component
+0x01 | 1 | byte | ScaleBlendY | LUT interpolation amount for scale Y component
+0x02 | 1 | byte | ScaleBlendZ | LUT interpolation amount for scale Z component
 0x03 | 1 | byte | Flags | Set at runtime; used to skip default S/R/T values
 0x04 | 2 | ushort | ScaleLutLengthX | 
 0x06 | 2 | ushort | ScaleLutLengthY | 
@@ -115,9 +115,9 @@ Unlike other group types, this struct does not contain an animation definition c
 0x0A | 2 | ushort | ScaleLutIndexX | 
 0x0C | 2 | ushort | ScaleLutIndexY | 
 0x0E | 2 | ushort | ScaleLutIndexZ | 
-0x10 | 1 | byte | RotateBlendX | 
-0x11 | 1 | byte | RotateBlendY | 
-0x12 | 1 | byte | RotateBlendZ | 
+0x10 | 1 | byte | RotateBlendX | LUT interpolation amount for rotation X component
+0x11 | 1 | byte | RotateBlendY | LUT interpolation amount for rotation Y component
+0x12 | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation Z component
 0x13 | 1 | byte |  | 
 0x14 | 2 | ushort | RotateLutLengthX | 
 0x16 | 2 | ushort | RotateLutLengthY | 
@@ -125,9 +125,9 @@ Unlike other group types, this struct does not contain an animation definition c
 0x1A | 2 | ushort | RotateLutIndexX | 
 0x1C | 2 | ushort | RotateLutIndexY | 
 0x1E | 2 | ushort | RotateLutIndexZ | 
-0x20 | 1 | byte | TranslateBlendX | 
-0x21 | 1 | byte | TranslateBlendY | 
-0x22 | 1 | byte | TranslateBlendZ | 
+0x20 | 1 | byte | TranslateBlendX | LUT interpolation amount for translation X component
+0x21 | 1 | byte | TranslateBlendY | LUT interpolation amount for translation Y component
+0x22 | 1 | byte | TranslateBlendZ | LUT interpolation amount for translation Z component
 0x23 | 1 | byte |  | 
 0x24 | 2 | ushort | TranslateLutLengthX | 
 0x26 | 2 | ushort | TranslateLutLengthY | 
@@ -144,9 +144,9 @@ Unlike other group types, this struct does not contain an animation definition c
 :- | :- | :- | :- | :-
 0x00 | 64 | char[64] | Name | Name of the material to apply to
 0x40 | 4 | uint |  | 
-0x44 | 1 | byte | DiffuseBlendR | 
-0x45 | 1 | byte | DiffuseBlendG | 
-0x46 | 1 | byte | DiffuseBlendB | 
+0x44 | 1 | byte | DiffuseBlendR | LUT interpolation amount for diffuse R component
+0x45 | 1 | byte | DiffuseBlendG | LUT interpolation amount for diffuse G component
+0x46 | 1 | byte | DiffuseBlendB | LUT interpolation amount for diffuse B component
 0x47 | 1 | byte |  | 
 0x48 | 2 | ushort | DiffuseLutLengthR | 
 0x4A | 2 | ushort | DiffuseLutLengthG | 
@@ -154,9 +154,9 @@ Unlike other group types, this struct does not contain an animation definition c
 0x4E | 2 | ushort | DiffuseLutIndexR | 
 0x50 | 2 | ushort | DiffuseLutIndexG | 
 0x52 | 2 | ushort | DiffuseLutIndexB | 
-0x54 | 1 | byte | AmbientBlendR | 
-0x55 | 1 | byte | AmbientBlendG | 
-0x56 | 1 | byte | AmbientBlendB | 
+0x54 | 1 | byte | AmbientBlendR | LUT interpolation amount for ambient R component
+0x55 | 1 | byte | AmbientBlendG | LUT interpolation amount for ambient G component
+0x56 | 1 | byte | AmbientBlendB | LUT interpolation amount for ambient B component
 0x57 | 1 | byte |  | 
 0x58 | 2 | ushort | AmbientLutLengthR | 
 0x5A | 2 | ushort | AmbientLutLengthG | 
@@ -164,9 +164,9 @@ Unlike other group types, this struct does not contain an animation definition c
 0x5E | 2 | ushort | AmbientLutIndexR | 
 0x60 | 2 | ushort | AmbientLutIndexG | 
 0x62 | 2 | ushort | AmbientLutIndexB | 
-0x64 | 1 | byte | SpecularBlendR | 
-0x65 | 1 | byte | SpecularBlendG | 
-0x66 | 1 | byte | SpecularBlendB | 
+0x64 | 1 | byte | SpecularBlendR | LUT interpolation amount for specular B component
+0x65 | 1 | byte | SpecularBlendG | LUT interpolation amount for specular B component
+0x66 | 1 | byte | SpecularBlendB | LUT interpolation amount for specular B component
 0x67 | 1 | byte |  | 
 0x68 | 2 | ushort | SpecularLutLengthR | 
 0x6A | 2 | ushort | SpecularLutLengthG | 
@@ -178,7 +178,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x78 | 4 | uint |  | 
 0x7C | 4 | uint |  | 
 0x80 | 4 | uint |  | 
-0x84 | 1 | byte | AlphaBlend | 
+0x84 | 1 | byte | AlphaBlend | LUT interpolation amount for alpha
 0x85 | 1 | byte |  | 
 0x86 | 2 | ushort | AlphaLutLength | 
 0x88 | 2 | ushort | AlphaLutIndex | 
@@ -191,18 +191,18 @@ Unlike other group types, this struct does not contain an animation definition c
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 32 | char[32] | Name | Name of the material to apply to
-0x20 | 1 | byte | ScaleBlendS | 
-0x21 | 1 | byte | ScaleBlendT | 
+0x20 | 1 | byte | ScaleBlendS | LUT interpolation amount for scale S component
+0x21 | 1 | byte | ScaleBlendT | LUT interpolation amount for scale T component
 0x22 | 2 | ushort | ScaleLutLengthS | 
 0x24 | 2 | ushort | ScaleLutLengthT | 
 0x26 | 2 | ushort | ScaleLutIndexS | 
 0x28 | 2 | ushort | ScaleLutIndexT | 
-0x2A | 1 | byte | RotateBlendZ | 
+0x2A | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation component
 0x2B | 1 | byte |  | 
 0x2C | 2 | ushort | RotateLutLengthZ | 
 0x2E | 2 | ushort | RotateLutIndexZ | 
-0x30 | 1 | byte | TranslateBlendS | 
-0x31 | 1 | byte | TranslateBlendT | 
+0x30 | 1 | byte | TranslateBlendS | LUT interpolation amount for translation S component
+0x31 | 1 | byte | TranslateBlendT | LUT interpolation amount for translation T component
 0x32 | 2 | ushort | TranslateLutLengthS | 
 0x34 | 2 | ushort | TranslateLutLengthT | 
 0x36 | 2 | ushort | TranslateLutIndexS | 
