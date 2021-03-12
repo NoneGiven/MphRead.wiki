@@ -153,7 +153,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 0x44 | 1 | byte | DiffuseBlendR | LUT interpolation amount for diffuse R component
 0x45 | 1 | byte | DiffuseBlendG | LUT interpolation amount for diffuse G component
 0x46 | 1 | byte | DiffuseBlendB | LUT interpolation amount for diffuse B component
-0x47 | 1 | byte |  | 
+0x47 | 1 | byte | Unused47 | Always `0x00`
 0x48 | 2 | ushort | DiffuseLutLengthR | Number of LUT values used for diffuse R component
 0x4A | 2 | ushort | DiffuseLutLengthG | Number of LUT values used for diffuse G component
 0x4C | 2 | ushort | DiffuseLutLengthB | Number of LUT values used for diffuse B component
@@ -163,7 +163,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 0x54 | 1 | byte | AmbientBlendR | LUT interpolation amount for ambient R component
 0x55 | 1 | byte | AmbientBlendG | LUT interpolation amount for ambient G component
 0x56 | 1 | byte | AmbientBlendB | LUT interpolation amount for ambient B component
-0x57 | 1 | byte |  | 
+0x57 | 1 | byte | Unused57 | Always `0xFF`
 0x58 | 2 | ushort | AmbientLutLengthR | Number of LUT values used for ambient R component
 0x5A | 2 | ushort | AmbientLutLengthG | Number of LUT values used for ambient G component
 0x5C | 2 | ushort | AmbientLutLengthB | Number of LUT values used for ambient B component
@@ -173,7 +173,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 0x64 | 1 | byte | SpecularBlendR | LUT interpolation amount for specular B component
 0x65 | 1 | byte | SpecularBlendG | LUT interpolation amount for specular B component
 0x66 | 1 | byte | SpecularBlendB | LUT interpolation amount for specular B component
-0x67 | 1 | byte |  | 
+0x67 | 1 | byte | Unused67 | Always `0x00`
 0x68 | 2 | ushort | SpecularLutLengthR | Number of LUT values used for specular R component
 0x6A | 2 | ushort | SpecularLutLengthG | Number of LUT values used for specular G component
 0x6C | 2 | ushort | SpecularLutLengthB | Number of LUT values used for specular B component
@@ -185,7 +185,7 @@ In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 0x7C | 4 | uint |  | 
 0x80 | 4 | uint |  | 
 0x84 | 1 | byte | AlphaBlend | LUT interpolation amount for alpha
-0x85 | 1 | byte |  | 
+0x85 | 1 | byte | Unused85 | Always `0x01` in FH, `0xC1` in MPH
 0x86 | 2 | ushort | AlphaLutLength | Number of LUT values used for alpha
 0x88 | 2 | ushort | AlphaLutIndex | LUT start index for alpha
 0x8A | 2 | ushort | MaterialId | Set at runtime
