@@ -218,9 +218,9 @@ Unlike other group types, this struct does not contain an animation definition c
 0x00 | 32 | char[32] | Name | Name of the material to apply to
 0x20 | 2 | ushort | Count | Number of values in the animation
 0x22 | 2 | ushort | StartIndex | Start index in the list of values
-0x24 | 2 | ushort | MinimumPaletteId | Only set at runtime
+0x24 | 2 | ushort | MinimumPaletteId | Set at runtime
 0x26 | 2 | ushort | MaterialId | Runtime index of the material to apply to
-0x28 | 2 | ushort | MinimumTextureId | Only set at runtime
+0x28 | 2 | ushort | MinimumTextureId | Set at runtime
 0x2A | 2 | --- | --- | Padding
 
 `MinimumPaletteId` and `MinimumTextureId` are computed at runtime and used by FH to select the texture and palette values for a given frame, but they are unnecessary. MPH uses the same data but calculates the values without using those fields (although MPH does not actually use texture animations in practice).
