@@ -198,7 +198,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x26 | 2 | ushort | ScaleLutIndexS | LUT start index for scale S component
 0x28 | 2 | ushort | ScaleLutIndexT | LUT start index for scale T component
 0x2A | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation
-0x2B | 1 | --- | --- | Padding
+0x2B | 1 | byte | Unused2B | Always `0x00` in FH, `0xFF` in MPH
 0x2C | 2 | ushort | RotateLutLengthZ | Number of LUT values used for rotation
 0x2E | 2 | ushort | RotateLutIndexZ | LUT start index for rotation
 0x30 | 1 | byte | TranslateBlendS | LUT interpolation amount for translation S component
