@@ -65,7 +65,7 @@ Unlike other group types, this struct does not contain an animation definition c
 0x10 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x12 | 2 | ushort | Unused12 | Possibly another frame index
 
-In FH, `AnimationFrame` is a `uint` and there is no `Unused12` field.
+In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused12` field.
 
 ## TexcoordAnimationGroup
 
@@ -82,7 +82,7 @@ In FH, `AnimationFrame` is a `uint` and there is no `Unused12` field.
 0x18 | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1A | 2 | ushort | Unused1A | Possibly another frame index
 
-In FH, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
+In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
 
 ## TextureAnimationGroup
 
@@ -103,7 +103,7 @@ In FH, `AnimationFrame` is a `uint` and there is no `Unused1A` field.
 0x1A | 2 | ushort | AnimationFrame | Current animation frame at runtime
 0x1C | 2 | ushort | Unused1C | Possibly another frame index
 
-In FH, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
+In First Hunt, `AnimationFrame` is a `uint` and there is no `Unused1C` field.
 
 ## NodeAnimation
 
