@@ -109,32 +109,32 @@ Unlike other group types, this struct does not contain an animation definition c
 0x01 | 1 | byte | ScaleBlendY | LUT interpolation amount for scale Y component
 0x02 | 1 | byte | ScaleBlendZ | LUT interpolation amount for scale Z component
 0x03 | 1 | byte | Flags | Set at runtime; used to skip default S/R/T values
-0x04 | 2 | ushort | ScaleLutLengthX | 
-0x06 | 2 | ushort | ScaleLutLengthY | 
-0x08 | 2 | ushort | ScaleLutLengthZ | 
-0x0A | 2 | ushort | ScaleLutIndexX | 
-0x0C | 2 | ushort | ScaleLutIndexY | 
-0x0E | 2 | ushort | ScaleLutIndexZ | 
+0x04 | 2 | ushort | ScaleLutLengthX | Number of LUT values used for scale X component
+0x06 | 2 | ushort | ScaleLutLengthY | Number of LUT values used for scale Y component
+0x08 | 2 | ushort | ScaleLutLengthZ | Number of LUT values used for scale Z component
+0x0A | 2 | ushort | ScaleLutIndexX | LUT start index for scale X component
+0x0C | 2 | ushort | ScaleLutIndexY | LUT start index for scale Y component
+0x0E | 2 | ushort | ScaleLutIndexZ | LUT start index for scale Z component
 0x10 | 1 | byte | RotateBlendX | LUT interpolation amount for rotation X component
 0x11 | 1 | byte | RotateBlendY | LUT interpolation amount for rotation Y component
 0x12 | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation Z component
 0x13 | 1 | byte |  | 
-0x14 | 2 | ushort | RotateLutLengthX | 
-0x16 | 2 | ushort | RotateLutLengthY | 
-0x18 | 2 | ushort | RotateLutLengthZ | 
-0x1A | 2 | ushort | RotateLutIndexX | 
-0x1C | 2 | ushort | RotateLutIndexY | 
-0x1E | 2 | ushort | RotateLutIndexZ | 
+0x14 | 2 | ushort | RotateLutLengthX | Number of LUT values used for rotation X component
+0x16 | 2 | ushort | RotateLutLengthY | Number of LUT values used for rotation Y component
+0x18 | 2 | ushort | RotateLutLengthZ | Number of LUT values used for rotation Z component
+0x1A | 2 | ushort | RotateLutIndexX | LUT start index for rotation X component
+0x1C | 2 | ushort | RotateLutIndexY | LUT start index for rotation Y component
+0x1E | 2 | ushort | RotateLutIndexZ | LUT start index for rotation Z component
 0x20 | 1 | byte | TranslateBlendX | LUT interpolation amount for translation X component
 0x21 | 1 | byte | TranslateBlendY | LUT interpolation amount for translation Y component
 0x22 | 1 | byte | TranslateBlendZ | LUT interpolation amount for translation Z component
 0x23 | 1 | byte |  | 
-0x24 | 2 | ushort | TranslateLutLengthX | 
-0x26 | 2 | ushort | TranslateLutLengthY | 
-0x28 | 2 | ushort | TranslateLutLengthZ | 
-0x2A | 2 | ushort | TranslateLutIndexX | 
-0x2C | 2 | ushort | TranslateLutIndexY | 
-0x2E | 2 | ushort | TranslateLutIndexZ | 
+0x24 | 2 | ushort | TranslateLutLengthX | Number of LUT values used for translation X component
+0x26 | 2 | ushort | TranslateLutLengthY | Number of LUT values used for translation Y component
+0x28 | 2 | ushort | TranslateLutLengthZ | Number of LUT values used for translation Z component
+0x2A | 2 | ushort | TranslateLutIndexX | LUT start index for translation X component
+0x2C | 2 | ushort | TranslateLutIndexY | LUT start index for translation Y component
+0x2E | 2 | ushort | TranslateLutIndexZ | LUT start index for translation Z component
 
 ## MaterialAnimation
 
@@ -148,40 +148,40 @@ Unlike other group types, this struct does not contain an animation definition c
 0x45 | 1 | byte | DiffuseBlendG | LUT interpolation amount for diffuse G component
 0x46 | 1 | byte | DiffuseBlendB | LUT interpolation amount for diffuse B component
 0x47 | 1 | byte |  | 
-0x48 | 2 | ushort | DiffuseLutLengthR | 
-0x4A | 2 | ushort | DiffuseLutLengthG | 
-0x4C | 2 | ushort | DiffuseLutLengthB | 
-0x4E | 2 | ushort | DiffuseLutIndexR | 
-0x50 | 2 | ushort | DiffuseLutIndexG | 
-0x52 | 2 | ushort | DiffuseLutIndexB | 
+0x48 | 2 | ushort | DiffuseLutLengthR | Number of LUT values used for diffuse R component
+0x4A | 2 | ushort | DiffuseLutLengthG | Number of LUT values used for diffuse G component
+0x4C | 2 | ushort | DiffuseLutLengthB | Number of LUT values used for diffuse B component
+0x4E | 2 | ushort | DiffuseLutIndexR | LUT start index for diffuse R component
+0x50 | 2 | ushort | DiffuseLutIndexG | LUT start index for diffuse G component
+0x52 | 2 | ushort | DiffuseLutIndexB | LUT start index for diffuse B component
 0x54 | 1 | byte | AmbientBlendR | LUT interpolation amount for ambient R component
 0x55 | 1 | byte | AmbientBlendG | LUT interpolation amount for ambient G component
 0x56 | 1 | byte | AmbientBlendB | LUT interpolation amount for ambient B component
 0x57 | 1 | byte |  | 
-0x58 | 2 | ushort | AmbientLutLengthR | 
-0x5A | 2 | ushort | AmbientLutLengthG | 
-0x5C | 2 | ushort | AmbientLutLengthB | 
-0x5E | 2 | ushort | AmbientLutIndexR | 
-0x60 | 2 | ushort | AmbientLutIndexG | 
-0x62 | 2 | ushort | AmbientLutIndexB | 
+0x58 | 2 | ushort | AmbientLutLengthR | Number of LUT values used for ambient R component
+0x5A | 2 | ushort | AmbientLutLengthG | Number of LUT values used for ambient G component
+0x5C | 2 | ushort | AmbientLutLengthB | Number of LUT values used for ambient B component
+0x5E | 2 | ushort | AmbientLutIndexR | LUT start index for ambient R component
+0x60 | 2 | ushort | AmbientLutIndexG | LUT start index for ambient G component
+0x62 | 2 | ushort | AmbientLutIndexB | LUT start index for ambient B component
 0x64 | 1 | byte | SpecularBlendR | LUT interpolation amount for specular B component
 0x65 | 1 | byte | SpecularBlendG | LUT interpolation amount for specular B component
 0x66 | 1 | byte | SpecularBlendB | LUT interpolation amount for specular B component
 0x67 | 1 | byte |  | 
-0x68 | 2 | ushort | SpecularLutLengthR | 
-0x6A | 2 | ushort | SpecularLutLengthG | 
-0x6C | 2 | ushort | SpecularLutLengthB | 
-0x6E | 2 | ushort | SpecularLutIndexR | 
-0x70 | 2 | ushort | SpecularLutIndexG | 
-0x72 | 2 | ushort | SpecularLutIndexB | 
+0x68 | 2 | ushort | SpecularLutLengthR | Number of LUT values used for specular R component
+0x6A | 2 | ushort | SpecularLutLengthG | Number of LUT values used for specular G component
+0x6C | 2 | ushort | SpecularLutLengthB | Number of LUT values used for specular B component
+0x6E | 2 | ushort | SpecularLutIndexR | LUT start index for specular R component
+0x70 | 2 | ushort | SpecularLutIndexG | LUT start index for specular G component
+0x72 | 2 | ushort | SpecularLutIndexB | LUT start index for specular B component
 0x74 | 4 | uint |  | 
 0x78 | 4 | uint |  | 
 0x7C | 4 | uint |  | 
 0x80 | 4 | uint |  | 
 0x84 | 1 | byte | AlphaBlend | LUT interpolation amount for alpha
 0x85 | 1 | byte |  | 
-0x86 | 2 | ushort | AlphaLutLength | 
-0x88 | 2 | ushort | AlphaLutIndex | 
+0x86 | 2 | ushort | AlphaLutLength | Number of LUT values used for alpha
+0x88 | 2 | ushort | AlphaLutIndex | LUT start index for alpha
 0x8A | 2 | ushort | MaterialId | Set at runtime
 
 ## TexcoordAnimation
@@ -193,20 +193,20 @@ Unlike other group types, this struct does not contain an animation definition c
 0x00 | 32 | char[32] | Name | Name of the material to apply to
 0x20 | 1 | byte | ScaleBlendS | LUT interpolation amount for scale S component
 0x21 | 1 | byte | ScaleBlendT | LUT interpolation amount for scale T component
-0x22 | 2 | ushort | ScaleLutLengthS | 
-0x24 | 2 | ushort | ScaleLutLengthT | 
-0x26 | 2 | ushort | ScaleLutIndexS | 
-0x28 | 2 | ushort | ScaleLutIndexT | 
-0x2A | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation component
+0x22 | 2 | ushort | ScaleLutLengthS | Number of LUT values used for scale S component
+0x24 | 2 | ushort | ScaleLutLengthT | Number of LUT values used for scale T component
+0x26 | 2 | ushort | ScaleLutIndexS | LUT start index for scale S component
+0x28 | 2 | ushort | ScaleLutIndexT | LUT start index for scale T component
+0x2A | 1 | byte | RotateBlendZ | LUT interpolation amount for rotation
 0x2B | 1 | byte |  | 
-0x2C | 2 | ushort | RotateLutLengthZ | 
-0x2E | 2 | ushort | RotateLutIndexZ | 
+0x2C | 2 | ushort | RotateLutLengthZ | Number of LUT values used for rotation
+0x2E | 2 | ushort | RotateLutIndexZ | LUT start index for rotation
 0x30 | 1 | byte | TranslateBlendS | LUT interpolation amount for translation S component
 0x31 | 1 | byte | TranslateBlendT | LUT interpolation amount for translation T component
-0x32 | 2 | ushort | TranslateLutLengthS | 
-0x34 | 2 | ushort | TranslateLutLengthT | 
-0x36 | 2 | ushort | TranslateLutIndexS | 
-0x38 | 2 | ushort | TranslateLutIndexT | 
+0x32 | 2 | ushort | TranslateLutLengthS | Number of LUT values used for translation S component
+0x34 | 2 | ushort | TranslateLutLengthT | Number of LUT values used for translation T component
+0x36 | 2 | ushort | TranslateLutIndexS | LUT start index for translation S component
+0x38 | 2 | ushort | TranslateLutIndexT | LUT start index for translation S component
 0x3A | 2 | ushort |  | 
 
 ## TextureAnimation
