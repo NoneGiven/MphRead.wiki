@@ -57,7 +57,7 @@ Messages creation involves passing a smaller struct containing only the `Sender`
 32 |  | Sent to platforms when beam collides, param 1 = collision result struct
 33 |  | Unlock all ("non-ID") doors?
 34 |  | Lock all ("non-ID") doors?
-35 |  | Unk8, morph constraint?
+35 |  | Toggle flag to prevent player from switching forms
 36 |  | Updates Gorea's phase 2 spawn location?
 41 |  | 
 42 |  | "Global" handling
