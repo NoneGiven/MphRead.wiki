@@ -6,7 +6,7 @@ Messages (or events) are passed between entities. Messages can either be dispatc
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | uint | Type | Type ID
-0x04 | 4 |  |  | Unused?
+0x04 | 4 | uint | Unused4 | Appears to be an unused byte field with 3 bytes of padding
 0x08 | 4 | uint | Sender | Pointer to sending entity
 0x0C | 4 | uint | Target | Pointer to target entity
 0x10 | 4 | uint | Param1 | Message-specific data
