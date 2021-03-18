@@ -131,7 +131,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x08 | 4 | uint | Flags | Weapon flags
 0x0C | 2 | ushort | SplashDamage | Damage for indirect hits
 0x0E | 2 | ushort | MinChargeSplashDmg | Splash damage for minimum charge level
-0x10 | 2 | ushort | MaxChargeSplashDmg | Splash damage for fullcharge level
+0x10 | 2 | ushort | MaxChargeSplashDmg | Splash damage for full charge level
 0x12 | 2 | byte[2] | SplashDmgInterp | Uncharged/charged splash damage interpolation mode
 0x14 | 1 | byte | Cooldown | Time in frames between shots
 0x15 | 1 | byte | AutofireCooldown | Time in frames between shots when holding the trigger
