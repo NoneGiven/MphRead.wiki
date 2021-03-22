@@ -42,10 +42,8 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x4C8 | 0x020DB4FC | 4 | uint | More flags
 0x4CE | 0x020DB502 | 1 | byte | Weapon equipped
 0x4CF | 0x020DB503 | 1 | byte | Weapon selection
-0x4D2 | 0x020DB506 | 1 | byte | Available weapons bit field
-0x4D3 | 0x020DB507 | 1 | byte | Omega Cannon available
-0x4D5 | 0x020DB509 | 1 | byte | Same as 0x4D3?
-0x4D4 | 0x020DB508 | 1 | byte | Available charges bit field
+0x4D2 | 0x020DB506 | 2 | ushort | Available weapons bit field
+0x4D4 | 0x020DB508 | 2 | ushort | Available charges bit field
 0x4F4 | 0x020DB528 | 48 | mtx43 | Some matrix
 0x53C | 0x020DB570 | 1 | byte | Bomb refill timer
 0x53D | 0x020DB571 | 1 | byte | Bomb count
@@ -84,7 +82,7 @@ The Lockjaw bomb cooldown (and the long delay after using too many bombs) are ha
 
 Field `0x4CE` holds the ID of the currently equipped weapon. Field `0x4CF` holds the ID of the weapon which will be equipped when the weapon selection menu is closed, provided it is an available weapon. In practice, this is the same as the currently equipped weapon ID, until a weapon is highlighted in the weapon selection menu.
 
-If a bit is set in field `0x4D2`, the corresponding weapon 0-7 is available to equip. If a bit is set in field `0x4D4`, the corresponding weapon 0-7 can be charged (if it is a weapon with a charge shot). In practice, these two bit fields always have the same value, and the default value is `00000101`. If bit 0 of field `0x4D3` is set, the Omega Cannon is available to equip.
+If a bit is set in field `0x4D2`, the corresponding weapon 0-8 is available to equip. If a bit is set in field `0x4D4`, the corresponding weapon 0-8 can be charged (if it is a weapon with a charge shot). In practice, these two bit fields always have the same value, and the default value is `00000101`.
 
 ## Ammo
 
