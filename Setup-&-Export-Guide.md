@@ -11,7 +11,7 @@ When using MphRead to extract ROM files as described above, a `paths.txt` file w
 
 ## Viewer
 
-Running MphRead by double-clicking (not passing any arguments) will present a prompt for entering a room to view. To use more options and features than room viewing, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
+Running MphRead by double-clicking (not passing any arguments) will present a prompt for entering an MPH room to view. To use more options and features than room viewing, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
 ```
 MphRead -model PickUp_EnergyExp
