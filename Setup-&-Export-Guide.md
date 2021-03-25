@@ -1,14 +1,17 @@
-## Setup
+## Quick Start
 
 1. Download and unzip the [latest MphRead release](https://github.com/NoneGiven/MphRead/releases).
-2. Obtain a Metroid Prime Hunters ROM.
-3. Use a program such as [Tinke](https://github.com/pleonex/tinke) to start extracting files from the ROM into a directory. The file paths should match those of the ROM. For example, if your root directory is named `root`, then you should have a `root\models` folder. Note: It is recommended to extract the entire file system, which can be done with Tinke by simply extracting the root folder.
-4. Edit the `paths.txt` file in the MphRead folder. The first line should be a path to the root directory of your extracted MPH files, the second line should be a path to the root of your First Hunt files (or blank if you don't have any), and the third line should be a path where you want your exported files to be placed.
-5. Run MphRead once with the command `MphRead -setup`. This will extract all archived files into separate directories so they can be accessed by the viewer and exporter.
+2. Obtain a Metroid Prime Hunters ROM and drag the `.nds` file onto the `MphRead` binary. This will extract files necessary for the viewer.
+3. If you want to view First Hunt files, obtain a First Hunt ROM and drag it onto `MphRead`.
+4. Run the `MphRead` binary (i.e. by double-clicking) and observe the prompt.
+
+## Path Setup
+
+When using MphRead to extract ROM files as described above, a `paths.txt` file will be created in the folder. You can create this file yourself or edit if you already have extracted files you want MphRead to use. The first line of the file should be a path to your MPH files, the second line a path to your FH files (if any), and the third line the path where you want any exported files to be placed.
 
 ## Viewer
 
-To view a model, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
+Running MphRead by double-clicking (not passing any arguments) will present a prompt for entering a room to view. To use more options and features than room viewing, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
 ```
 MphRead -model PickUp_EnergyExp
@@ -40,6 +43,8 @@ The exported files are as follows:
 * One Python Blender script
 
 Each COLLADA file can be used along with its corresponding textures, but not all exported information is contained in the COLLADA export. The COLLADA file contains mesh, texture, and vertex color information. Material parameters, bone positions, and animation data are all contained in the Python script. It is strongly recommended that the Python script be used to import the models into Blender, from which they can be manipulated and exported as desired.
+
+Note: An export path must be configured in `paths.txt` in order to use the exporter.
 
 ## Blender Import
 
