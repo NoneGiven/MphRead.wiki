@@ -2,7 +2,7 @@
 
 1. Download and unzip the [latest MphRead release](https://github.com/NoneGiven/MphRead/releases).
 2. Obtain a Metroid Prime Hunters ROM and drag the `.nds` file onto the `MphRead` binary. This will extract files necessary for the viewer.
-3. If you want to view First Hunt files, obtain a First Hunt ROM and drag it onto `MphRead`.
+3. If you want to view First Hunt files, obtain a First Hunt ROM and drag it onto `MphRead` as well.
 4. Run the `MphRead` binary (i.e. by double-clicking) and observe the prompt.
 
 ## Path Setup
