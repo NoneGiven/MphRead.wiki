@@ -1,11 +1,3 @@
-### Setting Up
-
-```
--setup
-```
-
-When using MphRead for the first time, run it once with the `-setup` option. This will extract each archive from the ROM files into a corresponding `_archives` folder in the root directory, which is necessary for viewing most rooms and some models.
-
 ### Viewing Models
 
 ```
@@ -54,3 +46,11 @@ See the [setup & export guide](https://github.com/NoneGiven/MphRead/wiki/Setup-&
 ```
 
 Individual archives in the `archives` directory can be decompressed and extracted to a corresponding folder in `archives` using the `-extract` / `-x` option. This is not necessary after `-setup` has been run once.
+
+### Setup
+
+```
+-setup
+```
+
+If you have already extracted MPH files to a location specified in `paths.txt`, and want to extract all the archives so MphRead can use them, run this command.
