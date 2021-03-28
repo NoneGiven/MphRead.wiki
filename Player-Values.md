@@ -282,7 +282,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
 16 | 0x10000 |  | Set when spawning, cleared when firing a shot?
-17 | 0x20000 |  | 
+17 | 0x20000 |  | Set when firing Omega Cannon on WFC
 18 | 0x40000 |  | 
 19 | 0x80000 |  | 
 20 | 0x100000 |  | 
