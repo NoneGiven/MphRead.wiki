@@ -1,4 +1,6 @@
-In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is defined in a separate `*_Collision.bin` file known as `wc01`. Meshes are made of one or more `CollisionData` structs which represent faces, each containing various parameters that describe the collision, and referencing a list of points to define the three or more vertices that make up the face. Each face also references a `CollisionPlane` struct, which describes the plane the face lies in to aid in efficient collision detection, and all of this data is iterated using a tree structure through the `CollisionEntry` structs.
+In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is defined in a separate `*_Collision.bin` file known as `wc01`. Meshes are made of one or more `CollisionData` structs which represent faces, each containing various parameters that describe the collision, and referencing a list of points to define the three or more vertices that make up the face. Each face also references a `vec4` which describes the plane the face lies in to aid in efficient collision detection, and all of this data is iterated using a tree structure through the `CollisionEntry` structs.
+
+The collision file also includes `CollisionPortal` structs, which are planes that control which partial room sections are currently being rendered when the camera passes through them.
 
 # Structures
 
@@ -11,8 +13,8 @@ In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is d
 0x00 | 4 | char[] | Magic | `wc01`
 0x04 | 4 | uint | PointCount | Count of point vectors
 0x08 | 4 | uint | PointOffset | Offset to point vectors
-0x0C | 4 | uint | PlaneCount | Count of plane structs
-0x10 | 4 | uint | PlaneOffset | Offset to plane structs
+0x0C | 4 | uint | PlaneCount | Count of plane vectors
+0x10 | 4 | uint | PlaneOffset | Offset to plane vectors
 0x14 | 4 | uint | PointIndexCount | Counts of point indices
 0x18 | 4 | uint | PointIndexOffset | Offset to point indices
 0x1C | 4 | uint | DataCount | Count of data structs
@@ -35,7 +37,7 @@ In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is d
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 4 | int | Counter | Counter used at runtime
-0x04 | 2 | ushort | PlaneIndex | Index of struct describing the plane this face lies in
+0x04 | 2 | ushort | PlaneIndex | Index of vector describing the plane this face lies in
 0x06 | 2 | ushort | CollisionFlags | Collision flags
 0x08 | 2 | ushort | LayerMask | Which room layers include this collision
 0x0A | 2 | --- | --- | Padding
@@ -76,3 +78,23 @@ Terrain types:
 10 | Gorea
 
 Some code appears to check for terrain with type 11, but this type is never used in practice. Type values from 12 to 15 are also possible, but would not be handled specially by the game.
+
+## CollisionEntry
+
+- Size: 0x4 (4)
+
+0x0 | 2 | ushort | DataCount | Count of data structs
+0x4 | 2 | ushort | DataStartIndex | List index of data structs
+
+## CollisionPortal
+
+- Size: 
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x0 | 32 | char[] | Name | Portal name
+0x20 | 4 | uint |  | 
+0x24 | 4 | uint |  | 
+0x28 | 24 | char[] | NodeName1 | Side 0 room node name
+0x40 | 24 | char[] | NodeName1 | Side 0 room node name
+0x58
