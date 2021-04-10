@@ -1,6 +1,6 @@
 In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is defined in a separate `*_Collision.bin` file known as `wc01`. Meshes are made of one or more `CollisionData` structs which represent faces, each containing various parameters that describe the collision, and referencing a list of points to define the three or more vertices that make up the face. Each face also references a `vec4` which describes the plane the face lies in to aid in efficient collision detection, and all of this data is iterated using a tree structure through the `CollisionEntry` structs.
 
-The collision file also includes `CollisionPortal` structs, which are planes that control which partial room sections are currently being rendered when the camera passes through them.
+The collision file also includes `CollisionPortal` structs, which are planes that control which partial room sections are currently being rendered when the camera passes through them. In 1P mode, portals are also created at each door for room transitions, independently of those defined in the collision file.
 
 # Structures
 
