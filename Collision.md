@@ -21,10 +21,10 @@ The collision file also includes `CollisionPortal` structs, which are planes tha
 0x20 | 4 | uint | DataOffset | Offset to data structs
 0x24 | 4 | uint | DataIndexCount | Count of data indices
 0x28 | 4 | uint | DataIndexOffset | Offset to data indices
-0x2C | 4 | uint |  | 
-0x30 | 4 | uint |  | 
-0x34 | 4 | uint |  | 
-0x38 | 12 | vec3 | BasePosition | Origin for the collision mesh
+0x2C | 4 | uint | SizeX | X bound integer
+0x30 | 4 | uint | SizeY | Y bound integer
+0x34 | 4 | uint | SizeZ | Z bound integer
+0x38 | 12 | vec3 | MinPosition | Minimum coordinates of the collision mesh
 0x44 | 4 | uint | EntryCount | Count of entry structs
 0x48 | 4 | uint | EntryOffset | Offset to entry structs
 0x4C | 4 | uint | PortalCount | Count of portal structs
