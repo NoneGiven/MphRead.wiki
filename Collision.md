@@ -1,3 +1,7 @@
+In MPH, collision meshes exist for rooms, platforms, and objects. Each mesh is defined in a separate `*_Collision.bin` file known as `wc01`. Meshes are made of one or more `CollisionData` structs which represent faces, each containing various parameters that describe the collision, and referencing a list of points to define the three or more vertices that make up the face. Each face also references a `CollisionPlane` struct, which describes the plane the face lies in to aid in efficient collision detection, and all of this data is iterated using a tree structure through the `CollisionEntry` structs.
+
+# Structures
+
 ## Header
 
 - Size: 0x54 (84)
@@ -23,3 +27,52 @@
 0x48 | 4 | uint | EntryOffset | Offset to entry structs
 0x4C | 4 | uint | PortalCount | Count of portal structs
 0x50 | 4 | uint | PortalOffset | Offset to portal structs
+
+## CollisionData
+
+- Size: 0x10 (16)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 4 | int | Counter | Counter used at runtime
+0x04 | 2 | ushort | PlaneIndex | Index of struct describing the plane this face lies in
+0x06 | 2 | ushort | CollisionFlags | Collision flags
+0x08 | 2 | ushort | LayerMask | Which room layers include this collision
+0x0A | 2 | --- | --- | Padding
+0x0C | 2 | ushort | PointIndexCount | Number of points in this face
+0x0E | 2 | ushort | PointStartIndex | List index of this face's points
+
+`CollisionFlags`:
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 | Damaging | Hazardous terrain (not lava)
+1 | 0x2 |  | 
+2 | 0x4 |  | 
+3-4 |  | Slipperiness | Index 0-3 determining friction factor
+5-8 |  | Terrain type | ID 0-10 indicating type of the surface
+9 | 0x200 | ReflectBeams | Whether colliding beams are reflected
+10 | 0x400 |  | 
+11 | 0x100 |  | 
+12 | 0x1000 |  | 
+13 | 0x2000 | IgnorePlayers | Whether players ignore this terrain
+14 | 0x4000 | IgnoreBeams | Whether beams ignore this terrain
+15 | 0x8000 | IgnoreScan | Whether this terrain does not block the Scan Visor
+
+Terrain types:
+
+| ID | Name |
+:- | :-
+0 | Metal
+1 | Orange Holo
+2 | Green Holo
+3 | Blue Holo
+4 | Ice
+5 | Snow
+6 | Sand
+7 | Rock
+8 | Lava
+9 | Acid
+10 | Gorea
+
+Some code appears to check for terrain with type 11, but this type is never used in practice. Type values from 12 to 15 are also possible, but would not be handled specially by the game.
