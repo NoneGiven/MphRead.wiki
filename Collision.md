@@ -85,8 +85,8 @@ Some code appears to check for terrain with type 11, but this type is never used
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 2 | ushort | DataCount | Count of data structs
-0x4 | 2 | ushort | DataStartIndex | List index of data structs
+0x00 | 2 | ushort | DataCount | Count of data structs
+0x04 | 2 | ushort | DataStartIndex | List index of data structs
 
 ## CollisionPortal
 
@@ -94,7 +94,7 @@ Some code appears to check for terrain with type 11, but this type is never used
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 40 | char[] | Name | Portal name
+0x00 | 40 | char[] | Name | Portal name
 0x28 | 24 | char[] | NodeName1 | Side 0 room node name
 0x40 | 24 | char[] | NodeName1 | Side 0 room node name
 0x58 | 12 | vec3 | Point1 | First point
