@@ -109,5 +109,5 @@ Some code appears to check for terrain with type 11, but this type is never used
 0xD8 | 2 | ushort | Flags | Always 0; set at runtime
 0xDA | 2 | ushort | LayerMask | Which room layers include this portal
 0xDC | 2 | ushort | PointCount | Always 4
-0xDE | 1 | byte | UnusedDE | 
-0xDF | 1 | byte | UnusedDF | 
+0xDE | 1 | byte | --- | Unused
+0xDF | 1 | byte | --- | Unused
