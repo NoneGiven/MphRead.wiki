@@ -21,9 +21,9 @@ The collision file also includes `CollisionPortal` structs, which are planes tha
 0x20 | 4 | uint | DataOffset | Offset to data structs
 0x24 | 4 | uint | DataIndexCount | Count of data indices
 0x28 | 4 | uint | DataIndexOffset | Offset to data indices
-0x2C | 4 | uint | SizeX | X bound integer
-0x30 | 4 | uint | SizeY | Y bound integer
-0x34 | 4 | uint | SizeZ | Z bound integer
+0x2C | 4 | uint | PartsX | Number of partitions in X axis
+0x30 | 4 | uint | PartsY | Number of partitions in Y axis
+0x34 | 4 | uint | PartsZ | Number of partitions in Z axis
 0x38 | 12 | vec3 | MinPosition | Minimum coordinates of the collision mesh
 0x44 | 4 | uint | EntryCount | Count of entry structs
 0x48 | 4 | uint | EntryOffset | Offset to entry structs
@@ -94,9 +94,7 @@ Some code appears to check for terrain with type 11, but this type is never used
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 32 | char[] | Name | Portal name
-0x20 | 4 | uint |  | 
-0x24 | 4 | uint |  | 
+0x0 | 40 | char[] | Name | Portal name
 0x28 | 24 | char[] | NodeName1 | Side 0 room node name
 0x40 | 24 | char[] | NodeName1 | Side 0 room node name
 0x58 | 12 | vec3 | Point1 | First point
