@@ -96,7 +96,7 @@ Some code appears to check for terrain with type 11, but this type is never used
 :- | :- | :- | :- | :-
 0x00 | 40 | char[] | Name | Portal name
 0x28 | 24 | char[] | NodeName1 | Side 0 room node name
-0x40 | 24 | char[] | NodeName1 | Side 0 room node name
+0x40 | 24 | char[] | NodeName1 | Side 1 room node name
 0x58 | 12 | vec3 | Point1 | First point
 0x64 | 12 | vec3 | Point2 | Second point
 0x70 | 12 | vec3 | Point3 | Third point
