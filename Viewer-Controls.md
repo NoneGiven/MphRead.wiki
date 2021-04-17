@@ -71,6 +71,7 @@ The model load prompt allows you to enter text in the console window. For loadin
 `N` | Toggle room node transforms
 `Alt+N` | Toggle hidden nodes
 `I` | Toggle invisible entities
+`Y` | Toggle nodedata (AI pathing) display
 `E` | Toggle Scan Visor entities
 `Alt`+`P` | Advance active point modules
 `Alt`+`K` | Toggle collision display
