@@ -103,11 +103,11 @@ Some code appears to check for terrain with type 11, but this type is never used
 0x64 | 12 | vec3 | Point2 | Second point
 0x70 | 12 | vec3 | Point3 | Third point
 0x7C | 12 | vec3 | Point4 | Fourth point
-0x88 | 16 | vec4 | Vector1 | First vector
-0x98 | 16 | vec4 | Vector2 | Second vector
-0xA8 | 16 | vec4 | Vector3 | Third vector
-0xB8 | 16 | vec4 | Vector4 | Fourth vector
-0xC8 | 16 | vec4 | Plane | Plane definition
+0x88 | 16 | vec4 | Plane1 | First plane
+0x98 | 16 | vec4 | Plane2 | Second plane
+0xA8 | 16 | vec4 | Plane3 | Third plane
+0xB8 | 16 | vec4 | Plane4 | Fourth plane
+0xC8 | 16 | vec4 | Plane | Plane the portal lies in
 0xD8 | 2 | ushort | Flags | Always 0; set at runtime
 0xDA | 2 | ushort | LayerMask | Which room layers include this portal
 0xDC | 2 | ushort | PointCount | Always 4
