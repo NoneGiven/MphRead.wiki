@@ -107,9 +107,11 @@ Some code appears to check for terrain with type 11, but this type is never used
 0x98 | 16 | vec4 | Plane2 | Second plane
 0xA8 | 16 | vec4 | Plane3 | Third plane
 0xB8 | 16 | vec4 | Plane4 | Fourth plane
-0xC8 | 16 | vec4 | Plane | Plane the portal lies in
+0xC8 | 16 | vec4 | Plane | Portal plane
 0xD8 | 2 | ushort | Flags | Always 0; set at runtime
 0xDA | 2 | ushort | LayerMask | Which room layers include this portal
 0xDC | 2 | ushort | PointCount | Always 4
 0xDE | 1 | --- | --- | Unused
 0xDF | 1 | --- | --- | Unused
+
+The first four plane structs are related the portal's edges, while the final plane struct describes the plane the portal lies in. For example, `Plane1` describes a plane perpendicular to `Plane` in which the edge between `Point2` and `Point1` lies, `Plane2` describes a plane perpendicular to `Plane` in which the edge between `Point3` and `Point2` lies, and so on.
