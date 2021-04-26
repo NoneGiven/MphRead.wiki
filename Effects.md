@@ -180,6 +180,8 @@ There are two factors that can prevent element destruction upon expiration: elem
 
 If an element is not expired, flags bit 19 (extend element) may extend its expiration time. When this flag is set, if the time since creation exceeds the element's buffer time value,  the element's creation and expiration times are both increased by the buffer time value and decreased by the drain time value. This essentially renews the element each time its age reaches the buffer time value, resetting its timers as if it has just been created, but also shortening its renewed lifespan by the drain time value each time this happens.
 
+The purpose of keeping the element alive by resetting the timers, rather than just having a longer lifespan to begin with, is to enable a looping cycle of state value, as many effect functions return values based on the current percentage of the element's or particle's lifespan which has elapsed.
+
 ### Element Transform
 
 By default, an effect element entry keeps the position and rotation it was spawned with. If an entity spawned the effect and obtained an effect entry, it can manually update each element's transforms to match its own. Additionally, a matrix pointer can be passed when spawning the effect, in which case the element will use it during the processing step to multiply its transform by the matrix at the pointer's destination. This only occurs if the element is non-expired.
