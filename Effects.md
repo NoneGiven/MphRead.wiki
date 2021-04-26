@@ -170,7 +170,7 @@ The order of operations for processing is as follows:
 
 When an effect is spawned, each element entry records its spawn time as the game's global elapsed time value, and sets an expiration time equal to the spawn time plus the lifespan value. When an element is processed, it checks the current global elapsed time against its expiration time to see if it has been reached. When an element reaches its expiration time, by default it is destroyed. This means detaching its list of particle entries and removing the element entry from the global list, so the element is no longer processed and its particles are no longer processed or drawn.
 
-An element which is spawned during effect processing (that is, a child effect) has its creation time increased by the elapsed time for one frame.
+An element which is spawned during effect processing (that is, a child effect) has its creation time increased by an elapsed time value equivalent to one frame.
 
 #### Keep Alive
 
