@@ -129,7 +129,7 @@ A particle definition is parsed by loading the model referred to by the element'
 
 ## Spawning & Management
 
-Effect, element, and particle instances are be spawned and managed in different ways. Each of these parts of an effect has an associated "entry" type which are used to keep track of and process spawned instances.
+Effect, element, and particle instances are spawned and managed in different ways. Each of these parts of an effect has an associated "entry" type which are used to keep track of and process spawned instances.
 
 ### Effect Element Entry
 
