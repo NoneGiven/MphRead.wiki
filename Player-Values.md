@@ -145,7 +145,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x1B | 2 | byte[2] | DmgDirTypes | Uncharged/charged mode for calculating damage direction
 0x1D | 2 | byte[2] |  | 
 0x1F | 2 | byte[2] | Afflictions | Uncharged/charged affliction bits
-0x21 | 1 | byte |  | Probably padding?
+0x21 | 1 | --- | --- | Padding
 0x22 | 2 | ushort | MinCharge | Minimum amount for partial charge shot (if enabled)
 0x24 | 2 | ushort | MaxCharge | Full charge amount
 0x26 | 2 | ushort | AmmoCost | Ammo value consumed for uncharged shots
@@ -160,22 +160,22 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x38 | 2 | ushort | Lifespan | Lifespan in frames for uncharged shot
 0x3A | 2 | ushort | MinChargeLifespan | Lifespan in frames for minimum charge shot
 0x3C | 2 | ushort | MaxChargeLifespan | Lifespan in frames for full charge shot
-0x3E | 4 | ushort[2] |  | 
-0x42 | 2 | ushort |  | 
-0x44 | 4 | ushort[2] |  | 
-0x48 | 4 | uint |  | 
-0x4C | 4 | uint |  | 
-0x50 | 4 | uint |  | 
+0x3E | 4 | ushort[2] | SpeedDecayTimes | Uncharged/charged age at which speed decay begins
+0x42 | 2 | --- | --- | Padding
+0x44 | 4 | ushort[2] | SpeedInterp | Uncharged/charged speed interpolation mode
+0x48 | 4 | uint |  | Damage direction-related; uncharged
+0x4C | 4 | uint |  | Damage direction-related; minimum charge
+0x50 | 4 | uint |  | Damage direction-related; maximum charge
 0x54 | 4 | uint |  | 
-0x58 | 4 | uint |  | 
-0x5C | 4 | uint |  | 
-0x60 | 4 | uint |  | 
+0x58 | 4 | uint | Radius | Cylinder radius for hit detection when uncharged
+0x5C | 4 | uint | MinChargeRadius | Cylinder radius for hit detection at minimum charge
+0x60 | 4 | uint | MaxChargeRadius | Cylinder radius for hit detection at maximum charge
 0x64 | 4 | uint | Speed | Speed of uncharged shot
 0x68 | 4 | uint | MinChargeSpeed | Speed of minimum charge shot
 0x6C | 4 | uint | MaxChargeSpeed | Speed of full charge shot
-0x70 | 4 | uint |  | 
-0x74 | 4 | uint |  | 
-0x78 | 4 | uint |  | 
+0x70 | 4 | uint | FinalSpeed | Speed value to decay toward when uncharged
+0x74 | 4 | uint | MinChargeFinalSpeed | Speed value to decay toward at minimum charge
+0x78 | 4 | uint | MaxChargeFinalSpeed | Speed value to decay toward at maximum charge
 0x7C | 4 | uint | Gravity | Gravity applied to uncharged shot
 0x80 | 4 | uint | MinChargeGravity | Gravity applied to minimum charge shot
 0x84 | 4 | uint | MaxChargeGravity | Gravity applied to full charge shot
@@ -193,12 +193,12 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0xB4 | 4 | uint | Spread | Max spread angle of uncharged shot
 0xB8 | 4 | uint | MinChargeSpread | Max spread angle of min charge shot
 0xBC | 4 | uint | MaxChargeSpread | Max spread angle of full charge shot
-0xC0 | 4 | uint |  | 
-0xC4 | 4 | uint |  | 
-0xC8 | 4 | uint |  | 
-0xCC | 4 | uint |  | 
-0xD0 | 4 | uint |  | 
-0xD4 | 4 | uint |  | 
+0xC0 | 4 | uint | RicochetLossH | Horizontal speed reduction factor when uncharged shot ricochets
+0xC4 | 4 | uint | MinChargeRicochetLossH | Horizontal speed reduction factor when min charge shot ricochets
+0xC8 | 4 | uint | MaxChargeRicochetLossH | Horizontal speed reduction factor when max charge shot ricochets
+0xCC | 4 | uint | RicochetLossV | Vertical speed reduction factor when uncharged shot ricochets
+0xD0 | 4 | uint | MinChargeRicochetLossV | Vertical speed reduction factor when min charge shot ricochets
+0xD4 | 4 | uint | MaxChargeRicochetLossV | Vertical speed reduction factor when max charge shot ricochets
 0xD8 | 8 | uint[2] | RicochetWeapons | Pointers to uncharged/charged ricochet child weapon info
 0xE0 | 2 | ushort | ProjectileCount | Projectile count for uncharged shot
 0xE2 | 2 | ushort | MinChargeProjectileCount | Projectile count for min charge shot
