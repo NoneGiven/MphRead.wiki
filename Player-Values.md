@@ -278,7 +278,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 4 | 0x10 |  | 
 5 | 0x20 | Halfturret turret | Set while turret is active
 6 | 0x40 | Cloaking | Set while the cloaking pickup is active
-7 | 0x80 |  | Gravity-related?
+7 | 0x80 | Gravity override | Skip updating gravity value for this frame
 8 | 0x100 |  | Prevented from switching forms, toggled by message type 35
 9 | 0x200 |  | Set or cleared by message type 46
 10 | 0x400 |  | Set while in alt form?
