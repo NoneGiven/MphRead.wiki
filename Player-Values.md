@@ -245,7 +245,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 10 | 0x400 | Draw alt form | 
 11 | 0x800 | Morphing | Only set for one frame?
 12 | 0x1000 | Unmorphing | 
-13 | 0x2000 | | Set while strafing in biped?
+13 | 0x2000 | Biped strafing | 
 14 | 0x4000 |  | 
 15 | 0x8000 |  | 
 16 | 0x10000 | | Set while shooting?
