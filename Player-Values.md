@@ -330,7 +330,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 19 | Rising up from the ground?
 20 | Strafing left
 21 | Strafing right
-22 | Turning right?
+22 | Turning
 23 | Charging beam
 24 | Firing charged beam
 25 | Firing uncharged beam
