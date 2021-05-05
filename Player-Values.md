@@ -312,10 +312,10 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 1 | Idle flourish
 2 | Walking forward
 3 | Unmorphing
-4 | Tilting forward?
-5 | Tilting backward?
-6 | Tilting right?
-7 | Tilting left?
+4 | Damage recoil forward
+5 | Damage recoil backward
+6 | Damage recoil right
+7 | Damage recoil left
 8 | Idle
 9 | Landing
 10 | Landing left
