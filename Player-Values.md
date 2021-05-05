@@ -317,10 +317,10 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 6 | Tilting right?
 7 | Tilting left?
 8 | Idle
-9 | Landing 1?
-10 | Landing 2?
-11 | Landing 3?
-12 | Jumping in place
+9 | Landing
+10 | Landing left
+11 | Landing right
+12 | Jumping
 13 | Jumping backward
 14 | Jumping forward
 15 | Jumping left
