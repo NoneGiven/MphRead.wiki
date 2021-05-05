@@ -304,6 +304,28 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 30 | 0x40000000 |  | 
 31 | 0x80000000 |  | 
 
+## Biped Animations
+
+| ID | Description |
+:- | :-
+0 | 
+1 | 
+2 | 
+3 | 
+4 | 
+5 | 
+6 | 
+7 | 
+8 | 
+9 | 
+10 | 
+11 | 
+12 | Neutral jump
+13 | Backward jump
+14 | Forward jump
+15 | Leftward jump
+16 | Rightward jump
+
 ## Gun Animations
 
 | ID | Description |
