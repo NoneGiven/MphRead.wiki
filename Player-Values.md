@@ -308,28 +308,34 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 
 | ID | Description |
 :- | :-
-0 | 
-1 | 
-2 | 
-3 | 
-4 | 
-5 | 
-6 | 
-7 | 
-8 | 
-9 | 
-10 | 
-11 | 
+0 | Morphing
+1 | Idle flourish
+2 | Walking forward
+3 | Unmorphing
+4 | Tilting forward?
+5 | Tilting backward?
+6 | Tilting right?
+7 | Tilting left?
+8 | Idle
+9 | Landing 1?
+10 | Landing 2?
+11 | Landing 3?
 12 | Jumping in place
 13 | Jumping backward
 14 | Jumping forward
-15 | Jumping leftward
-16 | Jumping rightward
-17 | 
-18 | 
-19 | 
+15 | Jumping left
+16 | Jumping right
+17 | Buggy shooting animation?
+18 | Walking backward
+19 | Rising up from the ground?
 20 | Strafing left
 21 | Strafing right
+22 | Turning right?
+23 | Charging beam
+24 | Firing charged beam
+25 | Firing uncharged beam
+
+Animations 0-3 come from each hunter's individual animation file, while the rest come from the shared animation file. For animation sharing and similar purposes, Trace and Noxus are considered to have the "Noxus" shape, while all other hunters are considered to have the "Samus" shape.
 
 ## Gun Animations
 
