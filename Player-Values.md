@@ -327,7 +327,7 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 16 | Jumping right
 17 | Buggy shooting animation?
 18 | Walking backward
-19 | Rising up from the ground?
+19 | Spawning
 20 | Strafing left
 21 | Strafing right
 22 | Turning
