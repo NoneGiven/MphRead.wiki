@@ -320,11 +320,16 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 9 | 
 10 | 
 11 | 
-12 | Neutral jump
-13 | Backward jump
-14 | Forward jump
-15 | Leftward jump
-16 | Rightward jump
+12 | Jumping in place
+13 | Jumping backward
+14 | Jumping forward
+15 | Jumping leftward
+16 | Jumping rightward
+17 | 
+18 | 
+19 | 
+20 | Strafing left
+21 | Strafing right
 
 ## Gun Animations
 
