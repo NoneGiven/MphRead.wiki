@@ -48,11 +48,11 @@ Item spawns hold information for spawning item instances. Most are invisible, bu
 
 ### Enemy Spawn
 
-Always invisible: **No**
+Always invisible: **Yes**
 
 <a href="https://user-images.githubusercontent.com/2163967/109569938-4038cc00-7ab7-11eb-8d04-290a749007a8.png"><img src="https://user-images.githubusercontent.com/2163967/109569938-4038cc00-7ab7-11eb-8d04-290a749007a8.png" height="300" alt="enemy-1"></a>
 
-Enemy spawns hold information for spawning enemy instances. Enemy spawns that are not invisible usually use the [EnemySpawner](https://user-images.githubusercontent.com/2163967/93549011-741f9b00-f936-11ea-991f-c4fe65884dd7.png) model, but a few use the [PlantCarnivarous_Pod](https://user-images.githubusercontent.com/2163967/94982877-2bf2a200-050c-11eb-9341-ad7e29490624.png) model.
+Enemy spawns hold information for spawning enemy instances. Enemy spawns are always invisible, but they can also spawn a special enemy type during initialization that serves as the visible spawner model. These use the [EnemySpawner](https://user-images.githubusercontent.com/2163967/93549011-741f9b00-f936-11ea-991f-c4fe65884dd7.png) model by default, and use the [PlantCarnivarous_Pod](https://user-images.githubusercontent.com/2163967/94982877-2bf2a200-050c-11eb-9341-ad7e29490624.png) model when spawning Barbed War Wasps.
 
 ### Trigger
 
