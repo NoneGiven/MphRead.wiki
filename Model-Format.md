@@ -65,7 +65,7 @@ The `Flags` field is always 0 in model files.
 
 Weight:
 
-The list found at `NodeWeightOffset`, which contains `NodeWeightCount` elements, holds the node IDs which correspond to matrix stack indices. For example, if the first value (index 0) is 3, that means the transform of the bone at index 3 should be loaded when a dlist calls `MTX_RESTORE` with an index of 0.
+The list found at `NodeWeightOffset`, whose element count is equal to `NodeWeightCount`, holds the node IDs which correspond to matrix stack indices. For example, if the first value (index 0) is 3, that means the transform of the bone at index 3 should be loaded when a dlist calls `MTX_RESTORE` with an index of 0.
 
 Texture matrices:
 
