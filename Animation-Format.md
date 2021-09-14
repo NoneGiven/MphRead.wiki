@@ -4,7 +4,7 @@
 
 There are four types of animation: node, material, texcoord, and texture. Each of these types has a corresponding animation group type which holds the LUT values and other information, and which references one or more animation definitions which specify what portion of the LUTs to use and which model element to apply them to.
 
-LUT lengths are not specified in the file. Either compare various offset fields to infer the end point (to get all used values), or compare the start index and length values from each animation definition to see what the maximum index is (to get all values regardless of whether they're used).
+LUT lengths are not specified in the file. Either compare the start index and length values from each animation definition to see what the maximum index is (to get all used values), or compare various offset fields to infer the end point (to get all values regardless of whether they're used).
 
 ### Node Animation
 
