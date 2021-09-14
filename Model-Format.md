@@ -132,7 +132,7 @@ TODO: Document exactly what transforms apply to get the correct min/max coordina
 0x81 | 1 | --- | --- | Padding
 0x82 | 2 | --- | --- | Padding
 
-Any non-zero Lighting value indicates lighting is enabled. The values of 3 and 5 are possibly leftover flags for setting lights 0-4 individually. In the final game, only lights 0 and 1 are used, and if materials have lighting enabled, they are always affected by both.
+Any non-zero Lighting value indicates lighting is enabled. The values of 3 and 5 are possibly leftover flags for setting lights 0-3 individually. In the final game, only lights 0 and 1 are used, and if materials have lighting enabled, they are always affected by both.
 
 `AnimationFlags`:
 
