@@ -76,7 +76,7 @@ Always invisible: **Yes**
 
 <a href="https://user-images.githubusercontent.com/2163967/109569990-53e43280-7ab7-11eb-9d8d-518bf08c9243.png"><img src="https://user-images.githubusercontent.com/2163967/109569990-53e43280-7ab7-11eb-9d8d-518bf08c9243.png" height="300" alt="morph-1"></a>
 
-Morph camera entities are invisible entities with an associated volume. The camera game becomes fixed at this point and swivels to face the player while they are within the volume and in alt form.
+Morph camera entities are invisible entities with an associated volume. The game camera becomes fixed at this point and swivels to face the player while they are within the volume and in alt form.
 
 ### Flag Base
 
