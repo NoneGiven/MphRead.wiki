@@ -166,7 +166,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x48 | 4 | uint |  | Damage direction-related; uncharged
 0x4C | 4 | uint |  | Damage direction-related; minimum charge
 0x50 | 4 | uint |  | Damage direction-related; maximum charge
-0x54 | 4 | uint |  | 
+0x54 | 4 | uint |  | Zoom level-related
 0x58 | 4 | uint | Radius | Cylinder radius for hit detection when uncharged
 0x5C | 4 | uint | MinChargeRadius | Cylinder radius for hit detection at minimum charge
 0x60 | 4 | uint | MaxChargeRadius | Cylinder radius for hit detection at maximum charge
@@ -182,7 +182,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x88 | 4 | uint | UnchargedHoming | Homing strength of uncharged shot
 0x8C | 4 | uint | MinChargeHoming | Homing strength of minimum charge shot
 0x90 | 4 | uint | MaxChargeHoming | Homing strength of full charge shot
-0x94 | 4 | uint |  | 
+0x94 | 4 | uint |  | Homing-related angle range
 0x98 | 4 | uint | HomingRange | Maximum homing range
 0x9C | 4 | uint | Scale | Scale of uncharged shot
 0xA0 | 4 | uint | MinChargeScale | Scale of minimum charge shot
