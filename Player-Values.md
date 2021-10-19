@@ -182,8 +182,8 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x88 | 4 | uint | UnchargedHoming | Homing strength of uncharged shot
 0x8C | 4 | uint | MinChargeHoming | Homing strength of minimum charge shot
 0x90 | 4 | uint | MaxChargeHoming | Homing strength of full charge shot
-0x94 | 4 | uint |  | Homing-related angle range
-0x98 | 4 | uint | HomingRange | Maximum homing range
+0x94 | 4 | uint | HomingRange | Maximum range when selecting homing target
+0x98 | 4 | uint | HomingTolerance | Angle tolerance when selecting homing target
 0x9C | 4 | uint | Scale | Scale of uncharged shot
 0xA0 | 4 | uint | MinChargeScale | Scale of minimum charge shot
 0xA4 | 4 | uint | MaxChargeScale | Scale of full charge shot
