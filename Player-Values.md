@@ -143,7 +143,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x17 | 2 | byte[2] | ColEffects | Uncharged/charged collision effect IDs
 0x19 | 2 | byte[2] | MuzzleEffects | Uncharged/charged muzzle flash effect IDs
 0x1B | 2 | byte[2] | DmgDirTypes | Uncharged/charged mode for calculating damage direction
-0x1D | 2 | byte[2] |  | 
+0x1D | 2 | byte[2] | DamageInterp | Uncharged/charged damage interpolation mode by traveled/max distance
 0x1F | 2 | byte[2] | Afflictions | Uncharged/charged affliction bits
 0x21 | 1 | --- | --- | Padding
 0x22 | 2 | ushort | MinCharge | Minimum amount for partial charge shot (if enabled)
