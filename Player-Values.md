@@ -211,6 +211,35 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 
 The Imperialist does half damage when not scoped.
 
+### Weapon Flags
+
+Bits 0 through 7 are treated as an unsigned 8-bit priority value, used to choose a weapon when forced to switch (upon running out of ammo, for example).
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+8 | 0x100 | Partial charge enabled | 
+9 | 0x200 | Charge enabled | 
+10 | 0x400 | Repeat fire | When holding the fire button while below the minimum charge for a charge shot
+11 | 0x800 | Zoom enabled | 
+12 | 0x1000 | Ricochet enabled (uncharged) | 
+13 | 0x2000 | Ricochet enabled (charged) | 
+14 | 0x4000 | Auto release | Automatically fires when at max charge level with an opponent close to the gun barrel
+15 | 0x8000 | Self damage (uncharged) | 
+16 | 0x10000 | Self damage (charged) | 
+17 | 0x20000 | Force effect (uncharged) | Spawn beam collision effect when expiring or colliding with other beams
+18 | 0x40000 | Force effect (charged) | 
+19 | 0x80000 | Instant (uncharged) | Collision check occurs instantly when beam is spawned
+20 | 0x100000 | Instant (charged) | 
+21 | 0x200000 | Continuous | Beam is continually fired on each frame
+22 | 0x400000 | Destructible (uncharged) | 
+23 | 0x800000 | Destructible (charged) | 
+24-25 |  | Destructible radius (uncharged) | Detection radius for a beam to be destroyed
+26-27 |  | Destructible radius (charged) | 
+28 | 0x10000000 | Life drain (uncharged) | 
+29 | 0x20000000 | Life drain (charged) | 
+30 | 0x40000000 | Surface collision | Whether the beam interacts with terrain/entity collision
+31 | 0x80000000 | -- | Unused
+
 ## Hunters
 
 | ID | Weapon |
