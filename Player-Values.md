@@ -213,7 +213,9 @@ The Imperialist does half damage when not scoped.
 
 ### Weapon Flags
 
-Bits 0 through 7 are treated as an unsigned 8-bit priority value, used to choose a weapon when forced to switch (upon running out of ammo, for example).
+Bits 0 through 7 are an unsigned 8-bit priority value, used to choose a weapon when forced to switch (upon running out of ammo, for example).
+
+Bits 24 and 25 are an unsigned 2-bit index into a list of radius values to use when checking for uncharged player beams colliding with destructible enemy beams. Bits 26 and 27 are used for this purpose instead when the player beam is charged.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
