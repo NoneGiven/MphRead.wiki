@@ -163,42 +163,42 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x3E | 4 | ushort[2] | SpeedDecayTimes | Uncharged/charged age at which speed decay begins
 0x42 | 2 | --- | --- | Padding
 0x44 | 4 | ushort[2] | SpeedInterp | Uncharged/charged speed interpolation mode
-0x48 | 4 | uint | DamageDirMagnitude | Magnitude of damage direction vector
-0x4C | 4 | uint | MinChargeDmgDirMag | Damage direction magnitude of minimum charge shot
-0x50 | 4 | uint | MaxChargeDmgDirMag | Damage direction magnitude of full charge shot
-0x54 | 4 | uint | ZoomFov | Half FOV value when this weapon is zoomed in
-0x58 | 4 | uint | Radius | Cylinder radius for hit detection when uncharged
-0x5C | 4 | uint | MinChargeRadius | Cylinder radius for hit detection at minimum charge
-0x60 | 4 | uint | MaxChargeRadius | Cylinder radius for hit detection at maximum charge
-0x64 | 4 | uint | Speed | Speed of uncharged shot
-0x68 | 4 | uint | MinChargeSpeed | Speed of minimum charge shot
-0x6C | 4 | uint | MaxChargeSpeed | Speed of full charge shot
-0x70 | 4 | uint | FinalSpeed | Speed value to decay toward when uncharged
-0x74 | 4 | uint | MinChargeFinalSpeed | Speed value to decay toward at minimum charge
-0x78 | 4 | uint | MaxChargeFinalSpeed | Speed value to decay toward at maximum charge
-0x7C | 4 | uint | Gravity | Gravity applied to uncharged shot
-0x80 | 4 | uint | MinChargeGravity | Gravity applied to minimum charge shot
-0x84 | 4 | uint | MaxChargeGravity | Gravity applied to full charge shot
-0x88 | 4 | uint | UnchargedHoming | Homing strength of uncharged shot
-0x8C | 4 | uint | MinChargeHoming | Homing strength of minimum charge shot
-0x90 | 4 | uint | MaxChargeHoming | Homing strength of full charge shot
-0x94 | 4 | uint | HomingRange | Maximum range when selecting homing target
-0x98 | 4 | uint | HomingTolerance | Angle tolerance when selecting homing target
-0x9C | 4 | uint | Scale | Scale of uncharged shot
-0xA0 | 4 | uint | MinChargeScale | Scale of minimum charge shot
-0xA4 | 4 | uint | MaxChargeScale | Scale of full charge shot
-0xA8 | 4 | uint | Distance | Max travel distance of uncharged shot
-0xAC | 4 | uint | MinChargeDistance | Max travel distance of minimum charge shot
-0xB0 | 4 | uint | MaxChargeDistance | Max travel distance of full charge shot
+0x48 | 4 | fx32 | DamageDirMagnitude | Magnitude of damage direction vector
+0x4C | 4 | fx32 | MinChargeDmgDirMag | Damage direction magnitude of minimum charge shot
+0x50 | 4 | fx32 | MaxChargeDmgDirMag | Damage direction magnitude of full charge shot
+0x54 | 4 | fx32 | ZoomFov | Half FOV value when this weapon is zoomed in
+0x58 | 4 | fx32 | Radius | Cylinder radius for hit detection when uncharged
+0x5C | 4 | fx32 | MinChargeRadius | Cylinder radius for hit detection at minimum charge
+0x60 | 4 | fx32 | MaxChargeRadius | Cylinder radius for hit detection at maximum charge
+0x64 | 4 | fx32 | Speed | Speed of uncharged shot
+0x68 | 4 | fx32 | MinChargeSpeed | Speed of minimum charge shot
+0x6C | 4 | fx32 | MaxChargeSpeed | Speed of full charge shot
+0x70 | 4 | fx32 | FinalSpeed | Speed value to decay toward when uncharged
+0x74 | 4 | fx32 | MinChargeFinalSpeed | Speed value to decay toward at minimum charge
+0x78 | 4 | fx32 | MaxChargeFinalSpeed | Speed value to decay toward at maximum charge
+0x7C | 4 | fx32 | Gravity | Gravity applied to uncharged shot
+0x80 | 4 | fx32 | MinChargeGravity | Gravity applied to minimum charge shot
+0x84 | 4 | fx32 | MaxChargeGravity | Gravity applied to full charge shot
+0x88 | 4 | fx32 | UnchargedHoming | Homing strength of uncharged shot
+0x8C | 4 | fx32 | MinChargeHoming | Homing strength of minimum charge shot
+0x90 | 4 | fx32 | MaxChargeHoming | Homing strength of full charge shot
+0x94 | 4 | fx32 | HomingRange | Maximum range when selecting homing target
+0x98 | 4 | fx32 | HomingTolerance | Angle tolerance when selecting homing target
+0x9C | 4 | fx32 | Scale | Scale of uncharged shot
+0xA0 | 4 | fx32 | MinChargeScale | Scale of minimum charge shot
+0xA4 | 4 | fx32 | MaxChargeScale | Scale of full charge shot
+0xA8 | 4 | fx32 | Distance | Max travel distance of uncharged shot
+0xAC | 4 | fx32 | MinChargeDistance | Max travel distance of minimum charge shot
+0xB0 | 4 | fx32 | MaxChargeDistance | Max travel distance of full charge shot
 0xB4 | 4 | uint | Spread | Max spread angle of uncharged shot
 0xB8 | 4 | uint | MinChargeSpread | Max spread angle of min charge shot
 0xBC | 4 | uint | MaxChargeSpread | Max spread angle of full charge shot
-0xC0 | 4 | uint | RicochetLossH | Horizontal speed reduction factor when uncharged shot ricochets
-0xC4 | 4 | uint | MinChargeRicochetLossH | Horizontal speed reduction factor when min charge shot ricochets
-0xC8 | 4 | uint | MaxChargeRicochetLossH | Horizontal speed reduction factor when max charge shot ricochets
-0xCC | 4 | uint | RicochetLossV | Vertical speed reduction factor when uncharged shot ricochets
-0xD0 | 4 | uint | MinChargeRicochetLossV | Vertical speed reduction factor when min charge shot ricochets
-0xD4 | 4 | uint | MaxChargeRicochetLossV | Vertical speed reduction factor when max charge shot ricochets
+0xC0 | 4 | fx32 | RicochetLossH | Horizontal speed reduction factor when uncharged shot ricochets
+0xC4 | 4 | fx32 | MinChargeRicochetLossH | Horizontal speed reduction factor when min charge shot ricochets
+0xC8 | 4 | fx32 | MaxChargeRicochetLossH | Horizontal speed reduction factor when max charge shot ricochets
+0xCC | 4 | fx32 | RicochetLossV | Vertical speed reduction factor when uncharged shot ricochets
+0xD0 | 4 | fx32 | MinChargeRicochetLossV | Vertical speed reduction factor when min charge shot ricochets
+0xD4 | 4 | fx32 | MaxChargeRicochetLossV | Vertical speed reduction factor when max charge shot ricochets
 0xD8 | 8 | uint[2] | RicochetWeapons | Pointers to uncharged/charged ricochet child weapon info
 0xE0 | 2 | ushort | ProjectileCount | Projectile count for uncharged shot
 0xE2 | 2 | ushort | MinChargeProjectileCount | Projectile count for min charge shot
