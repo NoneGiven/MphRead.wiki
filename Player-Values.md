@@ -230,8 +230,8 @@ Bits 24 and 25 are an unsigned 2-bit index into a list of radius values to use w
 16 | 0x10000 | Self damage (charged) | 
 17 | 0x20000 | Force effect (uncharged) | Spawn beam collision effect when expiring or colliding with other beams
 18 | 0x40000 | Force effect (charged) | 
-19 | 0x80000 | Instant (uncharged) | Collision check occurs instantly when beam is spawned
-20 | 0x100000 | Instant (charged) | 
+19 | 0x80000 | AoE (uncharged) | Collision check occurs instantly in area of effect when beam is spawned
+20 | 0x100000 | AoE (charged) | 
 21 | 0x200000 | Continuous | Beam is continually fired on each frame
 22 | 0x400000 | Destructible (uncharged) | 
 23 | 0x800000 | Destructible (charged) | 
