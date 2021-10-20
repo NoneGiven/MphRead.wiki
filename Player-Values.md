@@ -226,7 +226,7 @@ Bits 24 and 25 are an unsigned 2-bit index into a list of radius values to use w
 12 | 0x1000 | Ricochet enabled (uncharged) | 
 13 | 0x2000 | Ricochet enabled (charged) | 
 14 | 0x4000 | Auto release | Automatically fires when at max charge level with an opponent close to the gun barrel
-15 | 0x8000 | Self damage (uncharged) | 
+15 | 0x8000 | Self damage (uncharged) | Projectile can damage the owner (unrelated to splash damage)
 16 | 0x10000 | Self damage (charged) | 
 17 | 0x20000 | Force effect (uncharged) | Spawn beam collision effect when expiring or colliding with other beams
 18 | 0x40000 | Force effect (charged) | 
