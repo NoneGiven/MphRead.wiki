@@ -235,8 +235,6 @@ Bits 24 and 25 are an unsigned 2-bit index into a list of radius values to use w
 21 | 0x200000 | Continuous | Beam is continually fired on each frame
 22 | 0x400000 | Destructible (uncharged) | 
 23 | 0x800000 | Destructible (charged) | 
-24-25 |  | Destructible radius (uncharged) | Detection radius for a beam to be destroyed
-26-27 |  | Destructible radius (charged) | 
 28 | 0x10000000 | Life drain (uncharged) | 
 29 | 0x20000000 | Life drain (charged) | 
 30 | 0x40000000 | Surface collision | Whether the beam interacts with terrain/entity collision
