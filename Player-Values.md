@@ -166,7 +166,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x48 | 4 | uint | DamageDirMagnitude | Magnitude of damage direction vector
 0x4C | 4 | uint | MinChargeDmgDirMag | Damage direction magnitude of minimum charge shot
 0x50 | 4 | uint | MaxChargeDmgDirMag | Damage direction magnitude of full charge shot
-0x54 | 4 | uint |  | Zoom level-related
+0x54 | 4 | uint | ZoomFov | Half FOV value when this weapon is zoomed in
 0x58 | 4 | uint | Radius | Cylinder radius for hit detection when uncharged
 0x5C | 4 | uint | MinChargeRadius | Cylinder radius for hit detection at minimum charge
 0x60 | 4 | uint | MaxChargeRadius | Cylinder radius for hit detection at maximum charge
