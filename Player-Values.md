@@ -238,7 +238,7 @@ Bits 24 and 25 are an unsigned 2-bit index into a list of radius values to use w
 28 | 0x10000000 | Life drain (uncharged) | 
 29 | 0x20000000 | Life drain (charged) | 
 30 | 0x40000000 | Surface collision | Whether the beam interacts with terrain/entity collision
-31 | 0x80000000 | -- | Unused
+31 | 0x80000000 | --- | Unused
 
 ## Hunters
 
