@@ -163,7 +163,7 @@ There are two weapon info tables, one for single-player and one for multiplayer,
 0x3E | 4 | ushort[2] | SpeedDecayTimes | Uncharged/charged age at which speed decay begins
 0x42 | 2 | --- | --- | Padding
 0x44 | 4 | ushort[2] | SpeedInterp | Uncharged/charged speed interpolation mode
-0x48 | 4 | fx32 | DamageDirMagnitude | Magnitude of damage direction vector
+0x48 | 4 | fx32 | DamageDirMagnitude | Magnitude of uncharged damage direction vector
 0x4C | 4 | fx32 | MinChargeDmgDirMag | Damage direction magnitude of minimum charge shot
 0x50 | 4 | fx32 | MaxChargeDmgDirMag | Damage direction magnitude of full charge shot
 0x54 | 4 | fx32 | ZoomFov | Half FOV value when this weapon is zoomed in
