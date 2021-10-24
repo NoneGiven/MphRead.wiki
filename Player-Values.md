@@ -261,38 +261,38 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Grounded | Set while the player is resting on a floor
-1 | 0x2 |  | Same as bit 0?
-2 | 0x4 |  | 
-3 | 0x8 |  | 
-4 | 0x10 | Lateral collision | Includes entities
-5 | 0x20 | Acid | Set while standing on acid terrain
-6 | 0x40 | Lava | Set while standing on lava terrain
-7 | 0x80 | Entity collision | Vertical or lateral
-8 | 0x100 | Used jump | 
-9 | 0x200 | Alt form | 
-10 | 0x400 | Draw alt form | 
-11 | 0x800 | Morphing | Only set for one frame?
-12 | 0x1000 | Unmorphing | 
-13 | 0x2000 | Biped strafing | 
-14 | 0x4000 |  | 
-15 | 0x8000 |  | 
-16 | 0x10000 | | Set while shooting?
-17 | 0x20000 |  | 
-18 | 0x40000 |  | 
-19 | 0x80000 | | Set while gun model is open?
-20 | 0x100000 |  | 
-21 | 0x200000 |  | 
-22 | 0x400000 | | Set while moving in biped?
-23 | 0x800000 | | Set while moving in biped?
-24 | 0x1000000 | Block aim input | Set for 6 frames after touching a button
-25 | 0x2000000 | Weapon menu open | 
+0 | 0x1 | Standing | Set while the player is on a flat surface
+1 | 0x2 | Standing prev | Set if bit 0 was set on the previous frame
+2 | 0x4 | Can't unmorph | Set when overhead collision prevents unmorphing
+3 | 0x8 | Can't unmorph prev | Set if bit 4 was set on the previous frame
+4 | 0x10 | Lateral collision | Set while moving horizontally into collision (terrain or entity)
+5 | 0x20 | Acid | Set while on acid terrain
+6 | 0x40 | Lava | Set while on lava terrain
+7 | 0x80 | Entity collision | Set while moving into or standing on entity collision
+8 | 0x100 | Used jump | Set when the midair jump has been used
+9 | 0x200 | Alt form | Set while in alt form
+10 | 0x400 | Alt form prev | Set if bit 10 was set on the previous frame
+11 | 0x800 | Morphing | Set while changing from biped to alt form
+12 | 0x1000 | Unmorphing | Set while changing from alt to biped form
+13 | 0x2000 | Strafing | Set while strafing in biped and some alt forms
+14 | 0x4000 | Free look | Set while free look is enabled (TODO: is this implemented?)
+15 | 0x8000 | Free look prev | Set if bit 14 was set on the previous frame
+16 | 0x10000 | Shot uncharged | Set if an uncharged shot was fired this frame
+17 | 0x20000 | Shot Missile | Set if a Missile was fired this frame
+18 | 0x40000 | Shot charged | Set if a charged shot was fired this frame
+19 | 0x80000 | Gun open | Set while the gun has an "open" (Missile) animation
+20 | 0x100000 | Grounded | Set while on the ground, even with terrain too steep to stand on
+21 | 0x200000 | Grounded prev | Set if bit 20 was set on the previous frame
+22 | 0x400000 | Walking | Set while moving in biped form on the ground
+23 | 0x800000 | Biped movement | Set while moving in biped form (ground or air)
+24 | 0x1000000 | Block aim input | Set for 9 frames after tapping a touch screen button
+25 | 0x2000000 | Weapon menu open | Set while the weapon switch menu is open
 26 | 0x4000000 | Boosting | Set while Boost Ball is active
-27 | 0x8000000 |  | Almost always set?
-28 | 0x10000000 |  | 
+27 | 0x8000000 | Can touch boost | Set while inputs are accepted for touch boost
+28 | 0x10000000 | Jump pad | Set while experiencing jump pad acceleration
 29 | 0x20000000 |  | Set for camera sequences and camera positions
-30 | 0x40000000 |  | 
-31 | 0x80000000 | Draw gun smoke | 
+30 | 0x40000000 |  | Never set?
+31 | 0x80000000 | Gun smoke | Set while gun smoke appears
 
 Bits 9, 11, and 12 are often checked together for camera-related code. 
 
