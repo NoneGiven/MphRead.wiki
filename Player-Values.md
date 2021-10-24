@@ -263,8 +263,8 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 :- | :- | :- | :-
 0 | 0x1 | Standing | Set while the player is on a flat surface
 1 | 0x2 | Standing prev | Set if bit 0 was set on the previous frame
-2 | 0x4 | Can't unmorph | Set when overhead collision prevents unmorphing
-3 | 0x8 | Can't unmorph prev | Set if bit 4 was set on the previous frame
+2 | 0x4 | No unmorph | Set while overhead collision prevents unmorphing
+3 | 0x8 | No unmorph prev | Set if bit 4 was set on the previous frame
 4 | 0x10 | Lateral collision | Set while moving horizontally into collision (terrain or entity)
 5 | 0x20 | Acid | Set while on acid terrain
 6 | 0x40 | Lava | Set while on lava terrain
