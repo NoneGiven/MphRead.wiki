@@ -5,6 +5,8 @@
 
 No sound name metadata is available in FH, but most of the sounds can be found with corresponding names in MPH.
 
+`*` indicates empty/missing sound effects.
+
 ### SFXDATA
 
 Gameplay SFX data is contained in `data/sound/SFXDATA.BIN`.
