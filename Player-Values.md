@@ -300,24 +300,24 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 | Weapon fully charged | Set at full charge, cleared when beginning new charge
+0 | 0x1 | Weapon charged | Set when creating full charge effect, cleared when beginning new charge
 1 | 0x2 | Hide player model | Set while respawning, game over, etc.
-2 | 0x4 | Weapon firing | 
-3 | 0x8 | Alt form attack hitbox | Applies to Dialanche, Triskelion, Vhoscythe, and Halfturret
-4 | 0x10 |  | 
-5 | 0x20 | Halfturret turret | Set while turret is active
+2 | 0x4 | Weapon firing | Set while in biped and inputting shoot
+3 | 0x8 | Alt form attack | Applies to Dialanche, Triskelion, Vhoscythe, and Halfturret
+4 | 0x10 | Biped stuck | (Unused) Prevents moving in biped or switching forms
+5 | 0x20 | Halfturret| Set while turret is active
 6 | 0x40 | Cloaking | Set while the cloaking pickup is active
 7 | 0x80 | Gravity override | Skip updating gravity value for this frame
-8 | 0x100 |  | Prevented from switching forms, toggled by message type 35
-9 | 0x200 |  | Set or cleared by message type 46
-10 | 0x400 |  | Set while in alt form?
+8 | 0x100 | Biped still | Prevents moving in biped
+9 | 0x200 | No form switch | Prevents switching forms
+10 | 0x400 |  | Set while in alt form, maintained into biped while moving upward?
 11 | 0x800 | LOD 1 | Set when player is drawn in lower level of detail
-12 | 0x1000 |  | Cleared if player is drawn first-person, set if in third-person
-13 | 0x2000 |  | Revealed on radar for idling?
-14 | 0x4000 |  | 
-15 | 0x8000 |  | Never set?
-16 | 0x10000 |  | Set when spawning, cleared when firing a shot?
-17 | 0x20000 |  | Set when firing Omega Cannon on WFC
+12 | 0x1000 | Draw type | Cleared if player is drawn first-person, set if in third-person
+13 | 0x2000 | Coward | Set while revealed on radar for idling
+14 | 0x4000 | Coward prev | Set if bit 13 was set on the previous frame
+15 | 0x8000 | Spire climb | Set while moving into a wall such that it can be climbed
+16 | 0x10000 | No shots fired | Cleared when first firing a weapon
+17 | 0x20000 |  | Set when firing Omega Cannon on WFC?
 
 ## Biped Animations
 
