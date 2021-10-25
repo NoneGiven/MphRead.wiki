@@ -210,7 +210,7 @@ If functions are assigned to actions 25 (set particle read-only field 1), 26 (se
 
 #### Lifespan
 
-Like elements, particle are assigned the current global elapsed time as their creation time value. If a function is assigned to action 17 (set new particle lifespan), it is called to set the lifespan, and the particle's expiration time is based on that value. Otherwise, the lifespan is set to the element's lifespan value, and the particle's expiration time is based on that.
+Like elements, particles are assigned the current global elapsed time as their creation time value. If a function is assigned to action 17 (set new particle lifespan), it is called to set the lifespan, and the particle's expiration time is based on that value. Otherwise, the lifespan is set to the element's lifespan value, and the particle's expiration time is based on that.
 
 Note: In the case where a function is called here, the element's lifespan value is temporarily treated as `1.0` during the function call instead of its actual value.
 
