@@ -2,11 +2,11 @@
 * [DGNFILES](#DGNFILES)
 * [SFXSCRIPTFILES](#SFXSCRIPTFILES)
 
+`*` indicates empty/missing sound effects.
+
 ### SNDTBLS
 
 Individual SFX metadata is contained in `data/sound/SNDTBLS.DAT`.
-
-`*` indicates empty/missing sound effects.
 
 | ID | Name
 :- | :-
