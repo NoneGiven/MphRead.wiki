@@ -315,7 +315,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 14 | 0x4000 | Coward prev | Set if bit 13 was set on the previous frame
 15 | 0x8000 | Spire climb | Set while moving into a wall such that it can be climbed
 16 | 0x10000 | No shots fired | Cleared when first firing a weapon
-17 | 0x20000 | WFC Omega Cannon unequip | Set when Omega Cannon needs to be unequipped on WFC
+17 | 0x20000 | WFC Omega Cannon | Set when Omega Cannon needs to be unequipped on WFC
 
 ## Biped Animations
 
