@@ -315,23 +315,9 @@ Bits 9, 11, and 12 are often checked together for camera-related code.
 12 | 0x1000 |  | Cleared if player is drawn first-person, set if in third-person
 13 | 0x2000 |  | Revealed on radar for idling?
 14 | 0x4000 |  | 
-15 | 0x8000 |  | 
+15 | 0x8000 |  | Never set?
 16 | 0x10000 |  | Set when spawning, cleared when firing a shot?
 17 | 0x20000 |  | Set when firing Omega Cannon on WFC
-18 | 0x40000 |  | 
-19 | 0x80000 |  | 
-20 | 0x100000 |  | 
-21 | 0x200000 |  | 
-22 | 0x400000 |  | 
-23 | 0x800000 |  | 
-24 | 0x1000000 |  | 
-25 | 0x2000000 |  | 
-26 | 0x4000000 |  | 
-27 | 0x8000000 |  | 
-28 | 0x10000000 |  | 
-29 | 0x20000000 |  | 
-30 | 0x40000000 |  | 
-31 | 0x80000000 |  | 
 
 ## Biped Animations
 
