@@ -1,6 +1,12 @@
+* [SNDTBLS](#SNDTBLS)
+* [DGNFILES](#DGNFILES)
+* [SFXSCRIPTFILES](#SFXSCRIPTFILES)
+
 ### SNDTBLS
 
 Individual SFX metadata is contained in `data/sound/SNDTBLS.DAT`.
+
+`*` indicates empty/missing sound effects.
 
 | ID | Name
 :- | :-
@@ -557,8 +563,6 @@ Individual SFX metadata is contained in `data/sound/SNDTBLS.DAT`.
 15 | `SHIPONGROUNDSFX`
 16 | `SHIPINSPACESFX`
 17 | `CAMERASFX`
-
-`*` indicates empty/missing sound effects.
 
 ### DGNFILES
 
