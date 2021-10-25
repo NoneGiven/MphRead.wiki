@@ -57,7 +57,9 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x694 | 0x020DB6C8 | 31 | struct | Light info
 0x6C0 | 0x020DB6F4 | 4 | uint | Last jump pad pointer
 0x708 | 0x020DB73C | 300 | struct | Alt form fields union
-0x84D | 0x020DB881 | 1 | byte | Last kill
+0x84C | 0x020DB880 | 1 | byte | Trigger flags
+0x84D | 0x020DB881 | 1 | byte | Slot index
+0x84E | 0x020DB882 | 1 | byte | Whether player is a bot
 0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
 
 * Equip info struct (size = 0x14) starts at 0x850 (0x020DB884)
@@ -316,6 +318,19 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 15 | 0x8000 | Spire climb | Set while moving into a wall such that it can be climbed
 16 | 0x10000 | No shots fired | Cleared when first firing a weapon
 17 | 0x20000 | WFC Omega Cannon | Set when Omega Cannon needs to be unequipped on WFC
+
+`trigger_flags`:
+
+| Bit | Mask | Flag | Description |
+:- | :- | :- | :-
+0 | 0x1 |  | 
+1 | 0x2 |  | 
+2 | 0x4 |  | 
+3 | 0x8 |  | 
+4 | 0x10 |  | 
+5 | 0x20 |  | 
+6 | 0x40 |  | 
+7 | 0x80 |  | 
 
 ## Biped Animations
 
