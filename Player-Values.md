@@ -57,7 +57,7 @@ Memory locations are for the EUR title (AMHP) and apply to player 1 (or single-p
 0x694 | 0x020DB6C8 | 31 | struct | Light info
 0x6C0 | 0x020DB6F4 | 4 | uint | Last jump pad pointer
 0x708 | 0x020DB73C | 300 | struct | Alt form fields union
-0x84C | 0x020DB880 | 1 | byte | Trigger flags
+0x84C | 0x020DB880 | 1 | byte | Load flags
 0x84D | 0x020DB881 | 1 | byte | Slot index
 0x84E | 0x020DB882 | 1 | byte | Whether player is a bot
 0x860 | 0x020DB894 | 2 | ushort | Weapon charge level
@@ -319,18 +319,18 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 16 | 0x10000 | No shots fired | Cleared when first firing a weapon
 17 | 0x20000 | WFC Omega Cannon | Set when Omega Cannon needs to be unequipped on WFC
 
-`trigger_flags`:
+`load_flags`:
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 |  | Set for players but not bots
-1 | 0x2 |  | Set for players but not bots
-2 | 0x4 | Deactivated | Set when combination of bits 0/1 causes deactivation (functionless?)
-3 | 0x8 |  | Set for players and MP bots, but not 1P bots ("connected?")
-4 | 0x10 |  | Not set?
-5 | 0x20 | Active | Set while the player is present in the game
-6 | 0x40 | Slot active | Set while the player slot is set up
-7 | 0x80 | Spawned | Set when first spawning into a room
+0 | 0x1 | Connected | Set while the player is present and accepting inputs
+1 | 0x2 | Has connected | Set if bit 0 has ever been set
+2 | 0x4 | Disconnected | Set when bit 1 is set but bit 0 is cleared
+3 | 0x8 | Initial load | Set if the player/slot is active when the game is loaded
+4 | 0x10 |  | Something to do with connection status, copying state and/or inputs
+5 | 0x20 | Active | Set for player entities that are being updated
+6 | 0x40 | Slot active | Set when the player slot is loaded
+7 | 0x80 | Spawned | Set when first spawning
 
 ## Biped Animations
 
