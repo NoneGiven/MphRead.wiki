@@ -60,7 +60,7 @@ Always invisible: **Yes**
 
 <a href="https://user-images.githubusercontent.com/2163967/109569956-475fda00-7ab7-11eb-9830-6b0620c9d295.png"><img src="https://user-images.githubusercontent.com/2163967/109569956-475fda00-7ab7-11eb-9830-6b0620c9d295.png" height="300" alt="trigger-1"></a>
 
-Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are four different [[subtypes|Entity-Messaging#trigger-volume-types]], one of which has an associated volume that serves as the trigger area.
+Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are five different [[subtypes|Entity-Messaging#trigger-volume-types]], one of which has an associated volume that serves as the trigger area.
 
 ### [[Area Volume|Entity: AreaVolume]]
 
@@ -76,7 +76,7 @@ Always invisible: **Yes**
 
 <a href="https://user-images.githubusercontent.com/2163967/109569990-53e43280-7ab7-11eb-9d8d-518bf08c9243.png"><img src="https://user-images.githubusercontent.com/2163967/109569990-53e43280-7ab7-11eb-9d8d-518bf08c9243.png" height="300" alt="morph-1"></a>
 
-Morph camera entities are invisible entities with an associated volume. The game camera becomes fixed at this point and swivels to face the player while they are within the volume and in alt form.
+Morph camera entities are invisible entities with an associated volume. The game camera becomes fixed at the entity's position and swivels to face the player while they are within the volume and in alt form.
 
 ### Flag Base
 
@@ -84,9 +84,9 @@ Always invisible: **No**
 
 <a href="https://user-images.githubusercontent.com/2163967/109570011-5d6d9a80-7ab7-11eb-982f-daabeb5820b8.png"><img src="https://user-images.githubusercontent.com/2163967/109570011-5d6d9a80-7ab7-11eb-982f-daabeb5820b8.png" height="300" alt="flag-1"></a>
 
-A flag base entity is the dropoff point for scoring in Capture and Bounty modes. In Capture mode, an invisible flag base entity is located at the same position as each team's Octolith flag entity.
+A flag base entity is the dropoff point for scoring in Capture and Bounty modes. It has an associated volume used to determine when a player has dropped off an Octolith flag.
 
-In Capture mode, the visible [flagbase_ctf](https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png) model is not part of the flag base entity, but is drawn by the Octolith flag entity. This differs from Bounty mode, where there is a single visible flag base entity using the [flagbase_cap](https://user-images.githubusercontent.com/2163967/94982716-ee414980-050a-11eb-913b-b10ca6507490.png) model, while the Octolith flag entity draws the [flagbase_bounty](https://user-images.githubusercontent.com/2163967/94982715-ee414980-050a-11eb-9d17-bdc4d7b3ee41.png) model at the pickup point.
+This entity is only visible in Bounty mode. In that mode, it uses the [flagbase_cap](https://user-images.githubusercontent.com/2163967/94982716-ee414980-050a-11eb-913b-b10ca6507490.png) model, while the [flagbase_bounty](https://user-images.githubusercontent.com/2163967/94982715-ee414980-050a-11eb-9d17-bdc4d7b3ee41.png) model at the pickup point is drawn elsewhere by an Octolith flag entity. In Capture mode, each team has a flag base entity and an Octolith flag entity at the same position, and in that mode, the latter is responsible for drawing the [flagbase_ctf](https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png) model.
 
 ### Teleporter
 
@@ -94,7 +94,7 @@ Always invisible: **No**
 
 <a href="https://user-images.githubusercontent.com/2163967/109570062-75451e80-7ab7-11eb-9d2a-3a0c71f6d0b6.png"><img src="https://user-images.githubusercontent.com/2163967/109570062-75451e80-7ab7-11eb-9d2a-3a0c71f6d0b6.png" height="300" alt="teleporter-1"></a>
 
-Teleporters are usually visible, and use one of the [TeleporterMP](https://user-images.githubusercontent.com/2163967/93549031-771a8b80-f936-11ea-8c56-f7bc6091d479.png), [TeleporterSmall](https://user-images.githubusercontent.com/2163967/87833315-9c671c80-c855-11ea-9aa1-b5f490ceec13.png), or [Teleporter](https://user-images.githubusercontent.com/2163967/87833312-9c671c80-c855-11ea-9d04-7672a5a65ec7.png) models. In practice, invisible small teleporters only are used in single-player.
+Teleporters are usually visible, and use one of the [TeleporterMP](https://user-images.githubusercontent.com/2163967/93549031-771a8b80-f936-11ea-8c56-f7bc6091d479.png), [TeleporterSmall](https://user-images.githubusercontent.com/2163967/87833315-9c671c80-c855-11ea-9aa1-b5f490ceec13.png), or [Teleporter](https://user-images.githubusercontent.com/2163967/87833312-9c671c80-c855-11ea-9d04-7672a5a65ec7.png) models. In practice, the only invisible teleporters are some small teleporters in single-player. Because single-player teleporters require a destination teleporter in the target room, one-way teleports are accomplished with a disabled, invisible teleporter as the destination.
 
 <a href="https://user-images.githubusercontent.com/2163967/109570081-82faa400-7ab7-11eb-9b92-ee4659f605e5.png"><img src="https://user-images.githubusercontent.com/2163967/109570081-82faa400-7ab7-11eb-9b92-ee4659f605e5.png" height="300" alt="destination-1"></a>
 
