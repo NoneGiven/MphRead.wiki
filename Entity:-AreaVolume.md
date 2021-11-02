@@ -98,6 +98,9 @@ Entity type: 8
 ## Examples
 
 ### Entry Type 0 - None
+
+Orange is used here to distinguish the volume. MphRead displays these volumes in black.
+
 <img src="https://user-images.githubusercontent.com/2163967/90986112-82a0af80-e54e-11ea-96de-57332989d153.png" height="400" alt="00-01"> <img src="https://user-images.githubusercontent.com/2163967/90986113-83394600-e54e-11ea-9168-e63becd803b1.png" height="400" alt="00-02">
 
 ### Entry Type 5 - SetActive
