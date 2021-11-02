@@ -139,7 +139,7 @@ Orange is used here to distinguish the volume. MphRead displays these volumes in
 <img src="https://user-images.githubusercontent.com/2163967/90986142-93512580-e54e-11ea-8995-f5f48046aa0c.png" height="400" alt="35-01"> <img src="https://user-images.githubusercontent.com/2163967/90986143-93e9bc00-e54e-11ea-8827-0ed78a9c9d30.png" height="400" alt="35-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986145-94825280-e54e-11ea-805e-72230ff43f38.png" height="400" alt="35-03">
 
-### Entry Type 44
+### Entry Type 44 - Platform Wakeup
 
 <img src="https://user-images.githubusercontent.com/2163967/90986146-94825280-e54e-11ea-9051-697219cb3bde.png" height="400" alt="44-01"> <img src="https://user-images.githubusercontent.com/2163967/90986147-951ae900-e54e-11ea-8156-dd6ba0d9d5ed.png" height="400" alt="44-02">
 
