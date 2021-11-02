@@ -143,7 +143,7 @@ Orange is used here to distinguish the volume. MphRead displays these volumes in
 
 <img src="https://user-images.githubusercontent.com/2163967/90986146-94825280-e54e-11ea-9051-697219cb3bde.png" height="400" alt="44-01"> <img src="https://user-images.githubusercontent.com/2163967/90986147-951ae900-e54e-11ea-8156-dd6ba0d9d5ed.png" height="400" alt="44-02">
 
-### Entry Type 46 - Drip Moat Reset
+### Entry Type 46 - Drip Moat Platform Reset
 
 <img src="https://user-images.githubusercontent.com/2163967/90986151-9a783380-e54e-11ea-9587-5536a8cba3cf.png" height="400" alt="46-01">
 
