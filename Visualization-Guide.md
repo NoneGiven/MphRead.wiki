@@ -124,8 +124,8 @@ Note: `Alt+H` can be used to limit volume display to the selected entity, if any
 
 ### Light Volumes
 
-* Index 0 (Light 1)
-* Index 1 (Light 2)
+* Index 1 (Light 1)
+* Index 2 (Light 2)
 
 <a href="https://user-images.githubusercontent.com/2163967/109574732-7d548c80-7abe-11eb-8719-8ca929cf28f5.png"><img src="https://user-images.githubusercontent.com/2163967/109574732-7d548c80-7abe-11eb-8719-8ca929cf28f5.png" height="300" alt="light-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109574735-7e85b980-7abe-11eb-9438-8ba01d3928b9.png"><img src="https://user-images.githubusercontent.com/2163967/109574735-7e85b980-7abe-11eb-9438-8ba01d3928b9.png" height="300" alt="light-vol-2"></a>
 
@@ -133,8 +133,8 @@ Light source entities have an associated volume that will override one or both o
 
 ### Trigger Volumes
 
-* Index 2 (Parent event)
-* Index 3 (Child event)
+* Index 3 (Parent event)
+* Index 4 (Child event)
 
 <a href="https://user-images.githubusercontent.com/2163967/109574763-8b0a1200-7abe-11eb-99ca-834b9a93bb1f.png"><img src="https://user-images.githubusercontent.com/2163967/109574763-8b0a1200-7abe-11eb-99ca-834b9a93bb1f.png" height="300" alt="trigger-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109574765-8ba2a880-7abe-11eb-938d-ed43ea172582.png"><img src="https://user-images.githubusercontent.com/2163967/109574765-8ba2a880-7abe-11eb-938d-ed43ea172582.png" height="300" alt="trigger-vol-2"></a>
 
@@ -142,8 +142,8 @@ If a trigger entity has the volume subtype, MphRead can display it colored accor
 
 ### Area Volumes
 
-* Index 4 (Inside event)
-* Index 5 (Exit event)
+* Index 5 (Inside event)
+* Index 6 (Exit event)
 
 <a href="https://user-images.githubusercontent.com/2163967/90986125-87656380-e54e-11ea-9f34-d87398dab312.png"><img src="https://user-images.githubusercontent.com/2163967/90986125-87656380-e54e-11ea-9f34-d87398dab312.png" height="300" alt="area-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/90986128-8a605400-e54e-11ea-8a28-6d76a140194c.png"><img src="https://user-images.githubusercontent.com/2163967/90986128-8a605400-e54e-11ea-8a28-6d76a140194c.png" height="300" alt="area-vol-2"></a>
 
@@ -151,7 +151,7 @@ MphRead will display area volumes colored according to the messages they send. I
 
 ### Morph Camera Volumes
 
-* Index 6
+* Index 7
 
 <a href="https://user-images.githubusercontent.com/2163967/109574956-d4f2f800-7abe-11eb-9d05-267f258a8322.png"><img src="https://user-images.githubusercontent.com/2163967/109574956-d4f2f800-7abe-11eb-9d05-267f258a8322.png" height="300" alt="morph-vol-1"></a>
 
@@ -159,15 +159,19 @@ The associated volume of a morph camera entity will be colored yellow. The morph
 
 ### Jump Pad Volumes
 
-* Index 7
+* Index 8
 
 <a href="https://user-images.githubusercontent.com/2163967/109575055-0e2b6800-7abf-11eb-9cf5-b93cb03f1558.png"><img src="https://user-images.githubusercontent.com/2163967/109575055-0e2b6800-7abf-11eb-9cf5-b93cb03f1558.png" height="300" alt="jump-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575057-0ec3fe80-7abf-11eb-902e-e6002eee6bd3.png"><img src="https://user-images.githubusercontent.com/2163967/109575057-0ec3fe80-7abf-11eb-902e-e6002eee6bd3.png" height="300" alt="jump-vol-2"></a>
 
 Jump pads have an associated volume which is used to test for collision with the player and activate the jump pad acceleration. MphRead displays this volume in green.
 
+### Teleporter Volumes
+
+* Index 9
+
 ### Object Effect Volumes
 
-* Index 8
+* Index 10
 
 <a href="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png"><img src="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png" height="300" alt="effect-vol-1"></a>
 
@@ -175,7 +179,7 @@ Some objects use a volume to determine whether to spawn their effect based on wh
 
 ### Flag Base Volumes
 
-* Index 9
+* Index 11
 
 <a href="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png"><img src="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png" height="300" alt="flag-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png"><img src="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png" height="300" alt="flag-vol-2"></a>
 
@@ -183,7 +187,7 @@ The flag base entity uses a volume and checks for player collision for its dropo
 
 ### Defense Node Volumes
 
-* Index 10
+* Index 12
 
 <a href="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png"><img src="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png" height="300" alt="defense-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png"><img src="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png" height="300" alt="defense-vol-2"></a>
 
@@ -191,15 +195,24 @@ The nodes in the Defender and Nodes game modes use a volume to determine whether
 
 ### Room Kill Plane
 
-* Index 11
+* Index 13
 
 <a href="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png"><img src="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png" height="300" alt="kill-plane-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png"><img src="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png" height="300" alt="kill-plane-2"></a>
 
 Each room has a height value defined in metadata, below which players will be automatically killed. This is displayed in purple. Note that separately, area volumes can send a message to kill a player on contact.
 
+### Coordinate Limits
+
+* Index 14 (Player)
+* Index 15 (Camera)
+
+<a href="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png"><img src="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png" height="300" alt="coord-limit-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png"><img src="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png" height="300" alt="coord-limit-2"></a>
+
+Rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If the player/camera coordinates attempt to exceed these limits, they are instantly clamped back to them.
+
 ### Room Portals
 
-* Index 12
+* Index 16
 
 <a href="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png"><img src="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png" height="300" alt="portal-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png"><img src="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png" height="300" alt="portal-2"></a>
 
