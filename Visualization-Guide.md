@@ -212,7 +212,7 @@ Each room has a height value defined in metadata, below which players will be au
 
 <a href="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png"><img src="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png" height="300" alt="coord-limit-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png"><img src="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png" height="300" alt="coord-limit-2"></a>
 
-Rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If the player/camera coordinates attempt to exceed these limits, they are instantly clamped back to them. The player bounding box is visualized in red, and the camera bounding box in pink.
+Multiplayer rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If the player/camera coordinates attempt to exceed these limits, they are instantly clamped back to them. The player bounding box is visualized in red, and the camera bounding box in pink.
 
 ### Room Portals
 
