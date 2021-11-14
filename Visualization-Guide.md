@@ -171,7 +171,7 @@ Jump pads have an associated volume which is used to test for collision with the
 
 <a href="https://user-images.githubusercontent.com/2163967/141692822-b1055cc6-372f-4a00-998d-00b9f47d1e97.png"><img src="https://user-images.githubusercontent.com/2163967/141692822-b1055cc6-372f-4a00-998d-00b9f47d1e97.png" height="300" alt="tele-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141692824-8d499d25-508d-4141-bf21-4fbfdbbace48.png"><img src="https://user-images.githubusercontent.com/2163967/141692824-8d499d25-508d-4141-bf21-4fbfdbbace48.png" height="300" alt="tele-vol-2"></a>
 
-Teleporters will warp the player when they enter a certain spherical area. After being teleporter, the player must move away a slightly greater distance before they can activate the teleporter again. The latter sphere is not currently visualized, nor is the teleporter's animation activation radius.
+Teleporters will warp the player when they enter a certain spherical area. After being teleporter, the player must move away a slightly greater distance before they can activate the teleporter again. The former is visualized in red. The latter sphere is not currently visualized, nor is the teleporter's animation activation radius.
 
 ### Object Effect Volumes
 
@@ -212,7 +212,7 @@ Each room has a height value defined in metadata, below which players will be au
 
 <a href="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png"><img src="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png" height="300" alt="coord-limit-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png"><img src="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png" height="300" alt="coord-limit-2"></a>
 
-Rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If the player/camera coordinates attempt to exceed these limits, they are instantly clamped back to them.
+Rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If the player/camera coordinates attempt to exceed these limits, they are instantly clamped back to them. The player bounding box is visualized in red, and the camera bounding box in pink.
 
 ### Room Portals
 
