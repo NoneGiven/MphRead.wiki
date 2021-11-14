@@ -86,7 +86,7 @@ Always invisible: **No**
 
 A flag base entity is the dropoff point for scoring in Capture and Bounty modes. It has an associated volume used to determine when a player has dropped off an Octolith flag.
 
-This entity is only visible in Bounty mode. In that mode, it uses the [flagbase_cap](https://user-images.githubusercontent.com/2163967/94982716-ee414980-050a-11eb-913b-b10ca6507490.png) model, while the [flagbase_bounty](https://user-images.githubusercontent.com/2163967/94982715-ee414980-050a-11eb-9d17-bdc4d7b3ee41.png) model at the pickup point is drawn elsewhere by an Octolith flag entity. In Capture mode, each team has a flag base entity and an Octolith flag entity at the same position, and in that mode, the latter is responsible for drawing the [flagbase_ctf](https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png) model.
+This entity is technically only visible in Bounty mode. In that mode, it uses the [flagbase_cap](https://user-images.githubusercontent.com/2163967/94982716-ee414980-050a-11eb-913b-b10ca6507490.png) model, while the [flagbase_bounty](https://user-images.githubusercontent.com/2163967/94982715-ee414980-050a-11eb-9d17-bdc4d7b3ee41.png) model at the pickup point is drawn elsewhere by an Octolith flag entity. In Capture mode, each team has a flag base entity and an Octolith flag entity at the same position, and in that mode, the latter is responsible for drawing the [flagbase_ctf](https://user-images.githubusercontent.com/2163967/87858033-346a1200-c8f9-11ea-8c18-b115442a0d37.png) model.
 
 ### Teleporter
 
