@@ -171,7 +171,7 @@ Jump pads have an associated volume which is used to test for collision with the
 
 <a href="https://user-images.githubusercontent.com/2163967/141692822-b1055cc6-372f-4a00-998d-00b9f47d1e97.png"><img src="https://user-images.githubusercontent.com/2163967/141692822-b1055cc6-372f-4a00-998d-00b9f47d1e97.png" height="300" alt="tele-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141692824-8d499d25-508d-4141-bf21-4fbfdbbace48.png"><img src="https://user-images.githubusercontent.com/2163967/141692824-8d499d25-508d-4141-bf21-4fbfdbbace48.png" height="300" alt="tele-vol-2"></a>
 
-Teleporters will warp the player when they enter a certain spherical area. After being teleporter, the player must move away a slightly greater distance before they can activate the teleporter again. The former is visualized in red. The latter sphere is not currently visualized, nor is the teleporter's animation activation radius.
+Teleporters will warp the player when they enter a certain spherical area. After being teleported, the player must move away a slightly greater distance before they can activate the teleporter again. The former area is visualized in red. The latter is not currently visualized, nor is the teleporter's animation activation radius.
 
 ### Object Effect Volumes
 
