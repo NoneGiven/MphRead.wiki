@@ -310,7 +310,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 7 | 0x80 | Gravity override | Skip updating gravity value for this frame
 8 | 0x100 | Biped still | Prevents moving in biped
 9 | 0x200 | No form switch | Prevents switching forms
-10 | 0x400 | Alt form gravity | Can be applied after switch to biped until Y speed is zero or less
+10 | 0x400 | Alt form gravity | Also applied after switch to biped until Y speed is zero or less
 11 | 0x800 | LOD 1 | Set when player is drawn in lower level of detail
 12 | 0x1000 | Draw type | Cleared if player is drawn first-person, set if in third-person
 13 | 0x2000 | Coward | Set while revealed on radar for idling
