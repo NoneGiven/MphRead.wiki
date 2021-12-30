@@ -8,23 +8,23 @@ Entity type: 8
 :- | :- | :- | :- | :-
 0x00 | 40 | EntityDataHeader | Header | 
 0x28 | 64 | CollisionVolume | Volume | Effective area
-0x68 | 2 |  |  | 
+0x68 | 2 | --- | Unused68 | 
 0x6A | 1 | byte | Active | Boolean
-0x6B | 1 |  |  | Boolean
+0x6B | 1 | byte | AlwaysActive | Boolean
 0x6C | 1 | byte | AllowOverlap | Boolean; whether to trigger if player is in more than one
 0x6D | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
-0x6E | 2 |  |  | 0 or 1
+0x6E | 2 | --- | Unused6E | Boolean?
 0x70 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
 0x74 | 4 | uint | EntryMessageParam1 | Message-specific data
 0x78 | 4 | uint | EntryMessageParam2 | Message-specific data
-0x7C | 2 | ushort | ParentId | Entity ID or 65535
+0x7C | 2 | short | ParentId | Entity ID or -1
 0x7E | 2 | --- | --- | Padding
 0x80 | 4 | uint | ExitMessageType | Message type ID to send when player is outside
 0x84 | 4 | uint | ExitMessageParam1 | Message-specific data
 0x88 | 4 | uint | ExitMessageParam2 | Message-specific data
-0x8C | 2 | ushort | ChildId | Same as `ParentId`
-0x8E | 2 |  |  | 
-0x90 | 4 |  |  | 0 or 1
+0x8C | 2 | short | ChildId | Entity ID or -1
+0x8E | 2 | ushort | Cooldown | 
+0x90 | 4 | byte | Priority | Boolean
 0x94 | 4 | uint | Flags | 
 
 ### Runtime class
@@ -35,13 +35,13 @@ Entity type: 8
 :- | :- | :- | :- | :-
 0x00 | 24 | CEntity | Entity | Runtime entity base class
 0x18 | 12 | vec3 | Position | 
-0x24 | 12 | vec3 | Right | Unit right vector
+0x24 | 12 | vec3 | Facing | Unit facing avector
 0x30 | 12 | vec3 | Up | Unit up vector
 0x3C | 1 | byte | Active | Boolean
 0x3D | 1 | byte | AllowOverlap | Boolean; whether to trigger if player is in more than one
 0x3E | 1 | byte | MessageDelay | Number of frames to queue outgoing message (0 or 1)
-0x3F | 4 | byte[4] | TriggeredBy | Which players have triggered this, indexed by player slot
-0x43 | 4 | byte[4] | ??? | Indexed by player slot
+0x3F | 4 | byte[4] | TriggeredSlots | Which players have triggered this, indexed by player slot
+0x43 | 4 | byte[4] | PrioritySlots | Indexed by player slot
 0x47 | 1 | --- | --- | Padding
 0x48 | 4 | uint | EntryMessageType | Message type ID to send when player is inside
 0x4C | 4 | uint | EntryMessageParam1 | Message-specific data
@@ -50,9 +50,9 @@ Entity type: 8
 0x58 | 4 | uint | ExitMessageParam1 | Message-specific data
 0x5C | 4 | uint | ExitMessageParam2 | Message-specific data
 0x60 | 4 | uint | Flags | Same as file struct
-0x64 | 2 |  |  | 
-0x66 | 2 |  |  | 
-0x68 | 8 | ushort[4] | ??? | Indexed by player slot
+0x64 | 2 | ushort | Priority | 
+0x66 | 2 | ushort | Cooldown | 
+0x68 | 8 | ushort[4] | CooldownSlots | Indexed by player slot
 0x70 | 4 | uint | Parent | Pointer to parent entity (Initially set to `ParentId`)
 0x74 | 4 | uint | Child | Pointer to child entity (Initially set to `ChildId`)
 0x78 | 4 | uint | NodeRef | Pointer to node ref
@@ -62,38 +62,11 @@ Entity type: 8
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0 | 0x1 |  | 
-1 | 0x2 |  | 
-2 | 0x4 |  | 
-3 | 0x8 |  | 
-4 | 0x10 |  | 
-5 | 0x20 |  | 
-6 | 0x40 |  | 
-7 | 0x80 |  | 
-8 | 0x100 |  | 
-9 | 0x200 | Biped | Affects biped form
-10 | 0x400 | Alt | Affects alt form
-11 | 0x800 |  | 
-12 | 0x1000 |  | 
-13 | 0x2000 |  | 
-14 | 0x4000 |  | 
-15 | 0x8000 |  | 
-16 | 0x10000 |  | 
-17 | 0x20000 |  | 
-18 | 0x40000 |  | 
-19 | 0x80000 |  | 
-20 | 0x100000 |  | 
-21 | 0x200000 |  | 
-22 | 0x400000 |  | 
-23 | 0x800000 |  | 
-24 | 0x1000000 |  | 
-25 | 0x2000000 |  | 
-26 | 0x4000000 |  | 
-27 | 0x8000000 |  | 
-28 | 0x10000000 |  | 
-29 | 0x20000000 |  | 
-30 | 0x40000000 |  | 
-31 | 0x80000000 |  | 
+0-7 |  |  | Triggered by the corresponding beam if `1 << beam_id` is set
+8 | 0x100 | Charged | If set, beams only trigger if charged
+9 | 0x200 | Biped | Triggered by player in biped form
+10 | 0x400 | Alt | Triggered by player in alt form
+12 | 0x1000 | Bots | If cleared, players only trigger if not bots 
 
 ## Examples
 
