@@ -62,7 +62,7 @@ Entity type: 8
 
 | Bit | Mask | Flag | Description |
 :- | :- | :- | :-
-0-7 |  |  | Triggered by the corresponding beam if `1 << beam_id` is set
+0-7 |  | Beams | Triggered by the corresponding beam if `1 << beam_id` is set
 8 | 0x100 | Charged | If set, beams only trigger if charged
 9 | 0x200 | Biped | Triggered by player in biped form
 10 | 0x400 | Alt | Triggered by player in alt form
