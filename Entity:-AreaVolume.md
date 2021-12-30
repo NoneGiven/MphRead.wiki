@@ -1,4 +1,12 @@
+An area volume is an invisible entity which sends [[messages|Entity Messaging]] when other entities enter or exit its associated [[collision volume|Types#CollisionVolume]]. Area volumes are similar to [[triggers|Entity: Trigger]], with the main differences being that area volumes always use a collision volume rather than having different means of triggering, and that the entry message is sent repeatedly while an entity is inside it, rather than only on the first frame it enters. The exit message is sent once on the frame an entity leaves the volume.
+
+Because of these characteristics, area volumes are usually used for persistent areas of effect, such as part of a room that damages the player, a low-gravity zone, or an area where the player can't switch forms. They are less often used to trigger room events in single-player mode. Another unique feature of area volumes is the priority and overlap system, which is used in Head Shot to create a volume of normal gravity inside the structure, encompassed in a larger volume of low gravity which only takes effect if the player is not also inside the inner volume.
+
+The [trigger flags](#flags) field determines what can trigger this entity, but in practice, area volumes are never set to be triggered by beams. Normally, the entry message is sent to the parent entity, and the exit message is set the child entity. However, the following message types are always sent instead to the player who triggered the volume (or player who owns the beam which did so): damage, death, gravity, block form switch, and reset Drip Moat platform.
+
 Entity type: 8
+
+See also: Visualization Guide ([[Part 1|Visualization Guide#area-volume]], [[Part 2|Visualization Guide#area-volumes]])
 
 ### File struct
 
@@ -68,7 +76,9 @@ Entity type: 8
 10 | 0x400 | Alt | Triggered by player in alt form
 12 | 0x1000 | Bots | If cleared, players only trigger if not bots 
 
-Note: The Omega Cannon (beam ID 8) will trigger volumes with the Charged flag is set, platform beams (beam ID 9) will trigger volumes with the Biped flag set, and enemy beams (beam ID 10) will trigger volumes with the Alt flag set (subject also to the Charged flag). These behaviors are not observable in practice.
+Only players and player beams are checked for collision with the volume. Weavel's Halfturret does not count as a player.
+
+Note: The Omega Cannon (beam ID 8) will trigger volumes with the Charged flag is set, platform beams (beam ID 9) will trigger volumes with the Biped flag set, and enemy beams (beam ID 10) will trigger volumes with the Alt flag set (subject also to the Charged flag). These behaviors are not observable in practice with either area volumes or triggers.
 
 ## Examples
 
