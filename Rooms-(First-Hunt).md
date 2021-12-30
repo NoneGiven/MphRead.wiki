@@ -1,6 +1,6 @@
 To view or export a room, use the value of the Name column.
 
-Rows with the same Archive value load the same model, animation, and collision files, but may have different node and entity files.
+Rows with the same Archive value load the same model, animation, and collision files, but may have different entity and nodedata files.
 
 | Index | Archive | Name | Area | Description
 :- | :- | :- | :- | :-
