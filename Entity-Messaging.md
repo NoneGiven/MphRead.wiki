@@ -15,7 +15,7 @@ Messages (or events) are passed between entities. Messages can either be dispatc
 0x1C | 4 | uint | CreatedFrame | Frame created on
 0x20 | 4 | uint | Processed | Boolean value for processed state
 
-The `Processed` field is automatically set to 0 when a message is a queued, and set to 1 when it is dispatched from the queue. If the message is dispatched immediately, the field is not used. Message creation involves passing a smaller struct containing only the `Sender`, `Target`, `Param1`, and `Param2` fields.
+The `Processed` field is automatically set to 0 when a message is a queued, and set to 1 when it is dispatched from the queue. If the message is dispatched immediately, the field is not used. Message creation involves passing the message type and a smaller struct containing only the `Sender`, `Target`, `Param1`, and `Param2` fields.
 
 ## Trigger volume types
 
