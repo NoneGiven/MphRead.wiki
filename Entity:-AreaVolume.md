@@ -68,6 +68,8 @@ Entity type: 8
 10 | 0x400 | Alt | Triggered by player in alt form
 12 | 0x1000 | Bots | If cleared, players only trigger if not bots 
 
+Note: The Omega Cannon (beam ID 8) will trigger a volume with the Charged flag is set. This is not observable in practice.
+
 ## Examples
 
 ### Entry Type 0 - None
