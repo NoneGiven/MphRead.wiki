@@ -327,4 +327,4 @@ Functions also often use parameters as offsets (converted to pointers at runtime
 
 There are two types of functions: vector functions which take a pointer to a `vec3` as input and modify it, and integer functions which return a fixed-point integer value. For vector functions, func ID 4 is considered a constant return function because the values it sets on the vector come directly from its parameter list, with no calls to other functions or calculations using the element/particle fields. Likewise, func ID 42 is the constant return integer function.
 
-If a function accesses a field of the currently processed particle, then in practice it is only called for particles and not elements.
+If a function accesses a field of the currently processed particle, then in practice it is only called for particles and not elements. If such a function was called for an element, it would access stale values from the previously processed or drawn particle.
