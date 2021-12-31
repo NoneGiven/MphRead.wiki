@@ -39,7 +39,7 @@ See also: Visualization Guide ([[Part 1|Visualization Guide#trigger]], [[Part 2|
 
 ### Runtime class
 
-- Size: 078 (120)
+- Size: 0x78 (120)
 
 | Offset | Size | Type | Name | Description |
 :-- | :-- | :-- | :-- | :--
