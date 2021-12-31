@@ -10,7 +10,7 @@ See also: Visualization Guide ([[Part 1|Visualization Guide#area-volume]], [[Par
 
 ### File struct
 
-- Size: 0x98 (152)
+- Size: 0x94 (148)
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
