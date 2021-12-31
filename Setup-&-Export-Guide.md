@@ -51,8 +51,8 @@ Note: An export path must be configured in `paths.txt` in order to use the expor
 ### Setup
 
 1. Download and install [Blender](https://www.blender.org/).
-2. Locate the `Modules\mph_common.py` file in the MphRead directory and copy it to a directory for Blender scripts.
-3. In Blender, open Edit > Preferences and ensure the Data > Scripts path points to the folder with the Python script.
+2. Locate the `Modules\mph_common.py` folder in the MphRead directory and copy it to a directory for Blender scripts.
+3. In Blender, open Edit > Preferences and ensure the Data > Scripts path points to the folder with the `modules` folder containing the Python script.
 
 Note: New versions of MphRead will come with new versions of `mph_common.py`. When upgrading to a new version, replace the file in the Blender scripts directory as well.
 
