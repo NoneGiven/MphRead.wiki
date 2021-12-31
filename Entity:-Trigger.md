@@ -1,4 +1,8 @@
-A trigger is an invisible [[entity|Entities]] which sends [[messages|Entity Messaging]] to other entities.
+A trigger is an invisible [[entity|Entities]] which sends [[messages|Entity Messaging]] to other entities. Different [subtypes](#Trigger-subtypes) have different rules for activation. Triggers are most commonly used with the volume subtype in order to initiate a room event when the player (or sometimes player beams) enters a certain area; this usage is similar to [[area volumes|Entity: AreaVolume]]. Unlike area volumes, trigger volumes usually activate only once when entered, and do not activate again until the player exits and re-enters (if they are not one-use). [[Trigger flags|Entity: AreaVolume#flags]] determine how the volume checks for collision with other entities.
+
+When triggered, triggers will send one message to their parent entity if any, and another to their child entity if any. Relay subtype triggers are often chained together, e.g. with a volume subtype initiating the message, and then a child relay passing the message first to their parent entity (some room entity listening for the message) and then to their child (another relay, which itself has a relevant parent entity, and potentially another trigger as its child).
+
+
 
 Entity type: 7
 
@@ -62,3 +66,11 @@ See also: Visualization Guide ([[Part 1|Visualization Guide#trigger]], [[Part 2|
 2 | Relay | Can't be triggered; passes received messages to parent/child
 3 | Automatic | Triggers automatically (after delay, if any)
 4 | State | Triggers based on global state bits
+
+#### Examples
+
+* **Volume**: A volume hat checks for collision with the player, and sends one message to lock doors and another to activate a camera sequence.
+* **Threshold**: A trigger which receives messages each type an enemy in the room is destroyed, and unlocks a door after 5 are destroyed.
+* **Relay**: A series of relays which receive the message to deactivate force fields, each passing the message to one of several force field entities.
+* **Automatic**: A trigger which starts video playback for the boss intro movie after the boss's room loads.
+* **State**: A trigger which activates a teleporter in the room only if the area's boss has been defeated.
