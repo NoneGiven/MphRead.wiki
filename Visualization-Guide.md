@@ -60,7 +60,7 @@ Always invisible: **Yes**
 
 <a href="https://user-images.githubusercontent.com/2163967/109569956-475fda00-7ab7-11eb-9830-6b0620c9d295.png"><img src="https://user-images.githubusercontent.com/2163967/109569956-475fda00-7ab7-11eb-9830-6b0620c9d295.png" height="300" alt="trigger-1"></a>
 
-Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are five different [[subtypes|Entity-Messaging#trigger-volume-types]], one of which has an associated volume that serves as the trigger area.
+Triggers are invisible entities which send [[messages|Entity Messaging]] to other entities. There are five different [[subtypes|Entity: Trigger#Trigger subtypes]], one of which has an associated volume that serves as the trigger area.
 
 ### [[Area Volume|Entity: AreaVolume]]
 
