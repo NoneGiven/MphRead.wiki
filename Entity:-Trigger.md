@@ -1,4 +1,4 @@
-TODO
+A trigger is an invisible [[entity|Entities]] which sends [[messages|Entity Messaging]] to other entities.
 
 Entity type: 7
 
