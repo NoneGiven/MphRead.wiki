@@ -17,16 +17,6 @@ Messages (or events) are passed between entities. Messages can either be dispatc
 
 The `Processed` field is automatically set to 0 when a message is a queued, and set to 1 when it is dispatched from the queue. If the message is dispatched immediately, the field is not used. Message creation involves passing the type (and optionally, frame count) parameters along with a smaller struct containing only the `Sender`, `Target`, `Param1`, and `Param2` fields.
 
-## Trigger volume types
-
-| ID | Description |
-:- | :-
-0 | Triggered by player or beam collision
-1 | Triggered by a threshold of message type 9s
-2 | Can't be triggered; passes received messages to parent/child
-3 | Triggers automatically (after delay, if any)
-4 | Triggers based on global state bits (message 42/43)
-
 ## Message types
 
 | ID | Type | Notes |
