@@ -48,7 +48,7 @@ Entity 20 appears to be missing/unused. Entity type 27 is used internally to ind
 8 | Bomb | Not found in entity files
 9 | Trigger | 
 10 | Area Volume | 
-11 | Platform | 
+11 | Platform | Internally referred to as "mover"
 12 | Jump Pad | 
 13 | Point Module | 
 14 | Morph Camera | 
