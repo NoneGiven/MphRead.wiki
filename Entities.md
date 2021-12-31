@@ -35,6 +35,8 @@ Entity 20 appears to be missing/unused. Entity type 27 is used internally to ind
 
 ## FH Entities
 
+| ID | Entity | Notes |
+:--|:--|:--
 0 | Unknown 0 | Unused
 1 | Player Spawn | 
 2 | Unknown 2 | Unused
