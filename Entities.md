@@ -56,4 +56,4 @@ Entity 20 appears to be missing/unused. Entity type 27 is used internally to ind
 16 | Player | Not found in entity files
 17 | Beam Projectile | Not found in entity files
 
-The unused entities 0 and 2 appear to be partially implemented and may have contained debug-only code.
+The unused entities 0 and 2 appear to be partially implemented and may have contained debug-only code. Entity type 18 is used internally to indicate the head item of an entity list.
