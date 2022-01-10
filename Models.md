@@ -290,7 +290,7 @@ Nox_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pa
 NoxAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 NoxGun | 0 `img_01`, 1 `img_02`, 2 `img_03`, 3 `img_04`, 4 `img_Team01`, 5 `img_Team02`
 octolith_ctf | 0 `orange_img`, 1 `green_img`, 2 `bounty_img`
-PsychoBit | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
+PsychoBit | 0 `img_00`, 1 `img_04`, 2 `img_01`, 3 `img_02`, 4 `img_03`
 Samus_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 Samus_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
 SamusAlt_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_team01`, 5 `pal_team02`
