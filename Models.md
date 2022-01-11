@@ -99,10 +99,10 @@ goreaLaser |
 goreaLaserColl | 
 goreaMeteor | 
 goreaMindTrick | 
-Guardbot01_Dead | 
-Guardbot02_Dead | 
-GuardBot1 | Voldrum
-GuardBot2_lod0 | 
+Guardbot01_Dead | Dead Voldrum (guns)
+Guardbot02_Dead | Dead Voldrun (no guns)
+GuardBot1 | Voldrum (guns)
+GuardBot2_lod0 | Voldrum (no guns)
 Guardian_Dead | 
 Guardian_lod0 | 
 Guardian_lod1 | 
@@ -276,7 +276,7 @@ BarbedWarWasp | 0 `img_00`, 1 `img_02`, 2 `img_03`
 flagbase_ctf | 0 `orange_img`, 1 `green_img`
 ForceField | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
 ForceFieldLock | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_05`, 5 `pal_06`, 6 `pal_07`, 7 `pal_08`
-GuardBot1 | 0 `img_00`, 1 `img_01`, 2 `img_02`, 3 `img_03`, 4 `img_04`
+GuardBot1 | 0 `img_00`, 1 `img_04`, 2 `img_01`, 3 `img_02`, 4 `img_03`
 Guardian_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Guardian_lod1 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
 Kanden_lod0 | 0 `pal_01`, 1 `pal_02`, 2 `pal_03`, 3 `pal_04`, 4 `pal_Team01`, 5 `pal_Team02`
