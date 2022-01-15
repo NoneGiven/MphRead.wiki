@@ -292,7 +292,7 @@ An ID of 8 in enemy spawners indicates a random hunter or Guardian encounter.
 26 | 0x4000000 | Boosting | Set while Boost Ball is active
 27 | 0x8000000 | Can touch boost | Set while inputs are accepted for touch boost
 28 | 0x10000000 | Jump pad | Set while experiencing jump pad acceleration
-29 | 0x20000000 |  | Set for camera sequences and camera positions
+29 | 0x20000000 | Alt movement direction override | Set by camera sequences/camera positions
 30 | 0x40000000 |  | Never set?
 31 | 0x80000000 | Gun smoke | Set while gun smoke appears
 
