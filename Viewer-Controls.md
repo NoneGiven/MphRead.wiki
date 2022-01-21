@@ -8,7 +8,7 @@ See also: [[Visualization Guide]]
 
 ### Camera
 
-There are two camera modes: **pivot** and **roam**. Pivot is the default when viewing individual models, and roam is the default when viewing a room.
+There are three camera modes: **pivot**, **roam**, and **player**. Pivot is the default when viewing individual models, roam is the default when viewing a room, and player is the default when a player entity is loaded into the room.
 
 Pivot camera controls:
 
@@ -33,6 +33,33 @@ Click & drag | Free look
 Hold `Shift` | Fast movement
 `R` | Reset camera
 `P` | Switch camera mode
+
+### Player Camera
+
+When in player camera mode, the controls available correspond to in-game controls. In the future, there will be more control options available as well as a button remapping feature.
+
+| Control | Description |
+:- | :-
+`W`, `A`, `S`, `D` | Move forward, left, back, right
+Space | Jump or Morph Ball boost
+Left click | Shoot
+Right click | Zoom (Imperialist)
+C | Switch forms
+Q | Bomb or alt form attack
+
+Some debug controls are currently available. Using the weapon switch commands will also restore the corresponding ammo.
+
+| Control | Description |
+:- | :-
+1 | Switch to Power Beam
+2 | Switch to Missiles
+3 | Switch to Volt Driver
+4 | Switch to Battlehammer
+5 | Switch to Imperialist
+6 | Switch to Judicator
+7 | Switch to Magmaul
+8 | Switch to Shock Coil
+9 | Switch to Omega Cannon
 
 ### Features
 
