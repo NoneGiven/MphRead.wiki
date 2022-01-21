@@ -173,9 +173,17 @@ Jump pads have an associated volume which is used to test for collision with the
 
 Teleporters will warp the player when they enter a certain spherical area. After being teleported, the player must move away a slightly greater distance before they can activate the teleporter again. The former area is visualized in red. The latter is not currently visualized, nor is the teleporter's animation activation radius.
 
-### Object Effect Volumes
+### Enemy Hit Zones
 
 * Index 10
+
+<a href="https://user-images.githubusercontent.com/2163967/150605346-f1b6693f-77ab-45ed-8018-ac87d6b0d2f5.png"><img src="https://user-images.githubusercontent.com/2163967/150605346-f1b6693f-77ab-45ed-8018-ac87d6b0d2f5.png" height="300" alt="hit-zone-1"></a> <a href="https://user-images.githubusercontent.com/2163967/150605348-6f0a2673-4aa0-435b-a586-d88ecf2c784c.png"><img src="https://user-images.githubusercontent.com/2163967/150605348-6f0a2673-4aa0-435b-a586-d88ecf2c784c.png" height="300" alt="hit-zone-2"></a>
+
+Most enemies have volumes that are checked for collision with beams in order to inflict damage, and often for collision with the player as well. These volumes are displayed in red. A handful of enemies spawn a special child enemy type to act as either a weak spot or a secondary collision volume.
+
+### Object Effect Volumes
+
+* Index 11
 
 <a href="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png"><img src="https://user-images.githubusercontent.com/2163967/109575108-2b603680-7abf-11eb-8b34-5116a9b57ade.png" height="300" alt="effect-vol-1"></a>
 
@@ -183,7 +191,7 @@ Some objects use a volume to determine whether to spawn their effect based on wh
 
 ### Flag Base Volumes
 
-* Index 11
+* Index 12
 
 <a href="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png"><img src="https://user-images.githubusercontent.com/2163967/109575214-58144e00-7abf-11eb-858e-7729c99c6461.png" height="300" alt="flag-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png"><img src="https://user-images.githubusercontent.com/2163967/109575215-58ace480-7abf-11eb-9429-b41f6b861d83.png" height="300" alt="flag-vol-2"></a>
 
@@ -191,7 +199,7 @@ The flag base entity uses a volume and checks for player collision for its dropo
 
 ### Defense Node Volumes
 
-* Index 12
+* Index 13
 
 <a href="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png"><img src="https://user-images.githubusercontent.com/2163967/109575390-b17c7d00-7abf-11eb-9940-8767548471e7.png" height="300" alt="defense-vol-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png"><img src="https://user-images.githubusercontent.com/2163967/109575395-b2adaa00-7abf-11eb-94ec-ce1721bb33ab.png" height="300" alt="defense-vol-2"></a>
 
@@ -199,7 +207,7 @@ The nodes in the Defender and Nodes game modes use a volume to determine whether
 
 ### Room Kill Plane
 
-* Index 13
+* Index 14
 
 <a href="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png"><img src="https://user-images.githubusercontent.com/2163967/109575584-189a3180-7ac0-11eb-9694-4f4e8f80706b.png" height="300" alt="kill-plane-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png"><img src="https://user-images.githubusercontent.com/2163967/109575585-189a3180-7ac0-11eb-932b-b507d763910f.png" height="300" alt="kill-plane-2"></a>
 
@@ -207,16 +215,24 @@ Each room has a height value defined in metadata, below which players will be au
 
 ### Coordinate Limits
 
-* Index 14 (Player)
-* Index 15 (Camera)
+* Index 15 (Player)
+* Index 16 (Camera)
 
 <a href="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png"><img src="https://user-images.githubusercontent.com/2163967/141671962-b304dabc-2576-4e0c-8dc0-892ce2b4fdc6.png" height="300" alt="coord-limit-1"></a> <a href="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png"><img src="https://user-images.githubusercontent.com/2163967/141671959-54748e08-4f56-4fb0-ae71-42982405da53.png" height="300" alt="coord-limit-2"></a>
 
 Multiplayer rooms have defined coordinate minimums and maximums beyond which the player or free camera can't move. This creates a bounding box for habitable space in the room. If a player falls below the minimum Y coordinate, they are automatically killed. If the player or camera attempts to move past any of the other limits, they are instantly clamped back to them. The player bounding box is visualized in red, and the camera bounding box in pink.
 
+### Room Node Bounds
+
+* Index 17
+
+<a href="https://user-images.githubusercontent.com/2163967/150604732-3136e8ed-83d4-4126-8d6f-78c1d1597d8f.png"><img src="https://user-images.githubusercontent.com/2163967/150604732-3136e8ed-83d4-4126-8d6f-78c1d1597d8f.png" height="300" alt="node-bounds-1"></a>
+
+Room model nodes are culled (left out of the drawing process) based on the position of the camera and whether it is looking at a certain axis-aligned bounding box around each node. These volumes are displayed in red for the node which is currently selected. See the section below for information about node selection.
+
 ### Room Portals
 
-* Index 16
+* Index 18
 
 <a href="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png"><img src="https://user-images.githubusercontent.com/2163967/109575734-6747cb80-7ac0-11eb-925b-ab101c51db79.png" height="300" alt="portal-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png"><img src="https://user-images.githubusercontent.com/2163967/109575737-6878f880-7ac0-11eb-8433-238824782547.png" height="300" alt="portal-2"></a>
 
