@@ -96,12 +96,14 @@ Volume display will cycle through the following options (starting with "None" by
 * Morph cameras
 * Jump pads
 * Teleporters
+* Enemy hit zones
 * Objects
 * Flag bases
 * Defense nodes
 * Room kill plane
 * Player coordinate limits
 * Camera coordinate limits
+* Room node bounds
 * Portals
 
 ### Selection
