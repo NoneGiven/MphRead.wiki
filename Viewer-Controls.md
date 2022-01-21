@@ -36,7 +36,7 @@ Hold `Shift` | Fast movement
 
 ### Player Camera
 
-When in player camera mode, the controls available correspond to in-game controls. In the future, there will be more control options available as well as a button remapping feature.
+When in player camera mode, the controls correspond to in-game controls. In the future, there will be more control options available as well as a button remapping feature.
 
 | Control | Description |
 :- | :-
