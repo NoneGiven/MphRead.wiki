@@ -41,25 +41,25 @@ When in player camera mode, the controls available correspond to in-game control
 | Control | Description |
 :- | :-
 `W`, `A`, `S`, `D` | Move forward, left, back, right
-Space | Jump or Morph Ball boost
+`Space` | Jump or Morph Ball boost
 Left click | Shoot
 Right click | Zoom (Imperialist)
-C | Switch forms
-Q | Bomb or alt form attack
+`C` | Switch forms
+`Q` | Bomb or alt form attack
 
 Some debug controls are currently available. Using the weapon switch commands will also restore the corresponding ammo.
 
 | Control | Description |
 :- | :-
-1 | Switch to Power Beam
-2 | Switch to Missiles
-3 | Switch to Volt Driver
-4 | Switch to Battlehammer
-5 | Switch to Imperialist
-6 | Switch to Judicator
-7 | Switch to Magmaul
-8 | Switch to Shock Coil
-9 | Switch to Omega Cannon
+`1` | Switch to Power Beam
+`2` | Switch to Missiles
+`3` | Switch to Volt Driver
+`4` | Switch to Battlehammer
+`5` | Switch to Imperialist
+`6` | Switch to Judicator
+`7` | Switch to Magmaul
+`8` | Switch to Shock Coil
+`9` | Switch to Omega Cannon
 
 ### Features
 
