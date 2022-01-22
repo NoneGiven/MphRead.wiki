@@ -11,19 +11,9 @@ When using MphRead to extract ROM files as described above, a `paths.txt` file w
 
 ## Viewer
 
-Running MphRead by double-clicking (not passing any arguments) will present a prompt for entering an MPH room to view. To use more options and features than room viewing, run MphRead from a command prompt and provide arguments. Examples are provided below. See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
+Running MphRead by double-clicking (not passing any arguments) will present prompts for entering information about the scene. You can choose the room, game mode, and players, and/or specify a list of individual models you want to view. See the [room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) for valid room names and indices, and the [model gallery](https://github.com/NoneGiven/MphRead/wiki/Images:-MPH-Models) or [model list](https://github.com/NoneGiven/MphRead/wiki/Models) for valid model names. You can also quickly toggle through all possible values for an option by using the left/right arrow keys when the option is selected.
 
-```
-MphRead -model PickUp_EnergyExp
-```
-
-└ Loads the PickUp_EnergyExp model. See the [model gallery](https://github.com/NoneGiven/MphRead/wiki/Images:-MPH-Models) or [model list](https://github.com/NoneGiven/MphRead/wiki/Models) for valid model names.
-
-```
-MphRead -room UNIT1_LAND
-```
-
-└ Loads the UNIT1_LAND room. See the [room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) for valid room names and indices.
+See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
 ## Exporter
 
