@@ -1,3 +1,17 @@
+### Usage
+
+```
+MphRead usage:
+
+    -room <room_name -or- room_id>
+    -model <model_name> [recolor_index]
+
+At most one room may be specified, while any number of models may be specified.
+To load First Hunt models, include -fh in the argument list.
+Available room options: -mode, -players, -boss, -node, -entity
+```
+
+
 ### Viewing Models
 
 ```
