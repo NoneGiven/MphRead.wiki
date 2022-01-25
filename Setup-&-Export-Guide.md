@@ -28,7 +28,7 @@ MphRead -export "Gorea Prison"
 
 The exported files are as follows:
 
-* One texture folder per recolor
+* One texture folder per recolor with one PNG file per texture
 * One COLLADA (.dae) file per recolor
 * One Python Blender script
 
