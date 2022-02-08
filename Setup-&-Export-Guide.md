@@ -5,9 +5,11 @@
 3. If you want to view First Hunt files, obtain a First Hunt ROM and drag it onto `MphRead` as well.
 4. Run the `MphRead` binary (i.e. by double-clicking) and observe the prompt.
 
+Note: Version 0.19.0.0 of MphRead performs file extraction differently than previous versions. If you have existing files extracted with an older version of MphRead, it will not be able to read them. It is recommended that you simply delete the extracted files and perform setup with the ROM again.
+
 ## Path Setup
 
-When using MphRead to extract ROM files as described above, a `paths.txt` file will be created in the folder. You can create this file yourself or edit if you already have extracted files you want MphRead to use. The first line of the file should be a path to your MPH files, the second line a path to your FH files (if any), and the third line the path where you want any exported files to be placed.
+When using MphRead to extract ROM files as described above, a `paths.txt` file will be created in the folder. You can create this file yourself or edit if you already have extracted files you want MphRead to use. See [[Path Setup]] for more information.
 
 ## Viewer
 
