@@ -566,7 +566,7 @@ Individual SFX metadata is contained in `data/sound/SNDTBLS.DAT`.
 
 ### DGNFILES
 
-Some other kind of sound data is contained in `data/sound/DGNFILES.DAT`.
+Sound data for Dynamic Ground Noises is contained in `data/sound/DGNFILES.DAT`. DGN data defines how repeated sounds like walking, rolling, etc. are played with variation and how they update based on the type of terrain being moved over.
 
 | ID | Name
 :- | :-
