@@ -46,11 +46,10 @@ Left click | Shoot
 Right click | Zoom (Imperialist)
 `C` | Switch forms
 `Q` | Bomb or alt form attack
-
-Some debug controls are currently available. Using the weapon switch commands will also restore the corresponding ammo.
-
-| Control | Description |
-:- | :-
+Tab | Show scoreboard
+Scroll down | Next affinity weapon
+Scroll up | Previous affinity weapon
+Middle click (hold) | Open weapon menu
 `1` | Switch to Power Beam
 `2` | Switch to Missiles
 `3` | Switch to Volt Driver
@@ -60,6 +59,8 @@ Some debug controls are currently available. Using the weapon switch commands wi
 `7` | Switch to Magmaul
 `8` | Switch to Shock Coil
 `9` | Switch to Omega Cannon
+
+When the weapon menu is open, you can select a weapon by placing the mouse cursor over it, then releasing the weapon menu button. Additionally, the "switch to weapon" keybinds are currently in a debug mode where using them to switch weapons will automatically make them available and restore the corresponding ammo.
 
 ### Features
 
