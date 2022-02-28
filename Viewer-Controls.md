@@ -10,6 +10,8 @@ See also: [[Visualization Guide]]
 
 There are three camera modes: **pivot**, **roam**, and **player**. Pivot is the default when viewing individual models, roam is the default when viewing a room, and player is the default when a player entity is loaded into the room.
 
+When the camera is in pivot or roam mode, by default, the player cannot be controlled with inputs. Use `Shift`+`P` to switch between the "all," "player only," and "camera only" input modes. "Player only" is effectively a locked camera.
+
 Pivot camera controls:
 
 | Control | Description |
@@ -100,7 +102,7 @@ The model load prompt allows you to enter text in the console window. For loadin
 `Alt+N` | Toggle hidden nodes
 `I` | Toggle invisible entities
 `Y` | Toggle nodedata (AI pathing) display
-`E` | Toggle Scan Visor entities
+`Shift`+`E` | Toggle Scan Visor entities
 `Alt`+`P` | Advance active point modules
 `Alt`+`K` | Toggle collision display
 
