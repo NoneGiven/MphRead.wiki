@@ -17,6 +17,10 @@ Running MphRead by double-clicking (not passing any arguments) will present prom
 
 See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
+## Audio
+
+The Windows version of MphRead is bundled with [OpenAL Soft](https://github.com/kcat/openal-soft) to enable playing sound effects and music tracks. To enable audio on Linux or macOS, you may need to install OpenAL if your system doesn't already have it. You can build OpenAL Soft from source, or find an existing distribution for your platform. Makes sure the OpenAL binary is accessible under the name `openal32.dll` for Windows, `libopenal.so.1` for Linux, or `/System/Library/Frameworks/OpenAL.framework/OpenAL` for macOS.
+
 ## Exporter
 
 Models can be exported with the `-export` argument. There is no recolor index, and either a model name or room name may be passed. Examples:
