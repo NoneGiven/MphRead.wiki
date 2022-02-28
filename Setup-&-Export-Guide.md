@@ -19,7 +19,7 @@ See also the [command line arguments guide](https://github.com/NoneGiven/MphRead
 
 ## Audio
 
-The Windows version of MphRead is bundled with [OpenAL Soft](https://github.com/kcat/openal-soft) to enable playing sound effects and music tracks. To enable audio on Linux or macOS, you may need to install OpenAL if your system doesn't already have it. You can build OpenAL Soft from source, or find an existing distribution for your platform. Makes sure the OpenAL binary is accessible under the name `openal32.dll` for Windows, `libopenal.so.1` for Linux, or `/System/Library/Frameworks/OpenAL.framework/OpenAL` for macOS.
+The Windows version of MphRead is bundled with [OpenAL Soft](https://github.com/kcat/openal-soft) to enable playing sound effects and music tracks. To enable audio on Linux or macOS, you may need to install OpenAL if your system doesn't already have it. You can build OpenAL Soft from source, or find an existing distribution for your platform. Make sure the OpenAL binary is accessible under the name `openal32.dll` for Windows, `libopenal.so.1` for Linux, or `/System/Library/Frameworks/OpenAL.framework/OpenAL` for macOS.
 
 ## Exporter
 
