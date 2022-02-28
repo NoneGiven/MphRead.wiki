@@ -48,6 +48,8 @@ Left click | Shoot
 Right click | Zoom (Imperialist)
 `C` | Switch forms
 `Q` | Bomb or alt form attack
+`E` | Switch visors
+`Q` (hold) | Use Scan Visor
 Tab | Show scoreboard
 Scroll down | Next affinity weapon
 Scroll up | Previous affinity weapon
