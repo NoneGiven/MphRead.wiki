@@ -24,7 +24,7 @@ See also: Visualization Guide ([[Part 1|Visualization Guide#trigger]], [[Part 2|
 0x6E | 2 | ushort | RepeatDelay | 
 0x70 | 2 | ushort | TriggerDelay | 
 0x72 | 2 | ushort | GlobalStateBits | 
-0x74 | 4 | uint | TriggerFlags | See <a href="https://github.com/NoneGiven/MphRead/wiki/Entity:-AreaVolume#flags">here<a/> for info
+0x74 | 4 | uint | TriggerFlags | See <a href="https://github.com/NoneGiven/MphRead/wiki/Entity:-AreaVolume#flags">here</a> for info
 0x78 | 4 | uint | Threshold | 
 0x7C | 2 | short | ParentId | Entity ID or -1
 0x7E | 2 | --- | --- | Padding
