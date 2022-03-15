@@ -70,7 +70,7 @@ See also: Visualization Guide ([[Part 1|Visualization Guide#trigger]], [[Part 2|
 #### Examples
 
 * **Volume**: A volume that checks for collision with the player, and sends one message to lock doors and another to activate a camera sequence.
-* **Threshold**: A trigger which receives messages each type an enemy in the room is destroyed, and unlocks a door after 5 are destroyed.
+* **Threshold**: A trigger which receives messages each time an enemy in the room is destroyed, and unlocks a door after 5 are destroyed.
 * **Relay**: A series of relays which receive the message to deactivate force fields, each passing the message to one of several force field entities.
 * **Automatic**: A trigger which starts video playback for the boss intro movie after the boss's room loads.
 * **State**: A trigger which activates a teleporter in the room only if the area's boss has been defeated.
