@@ -1,8 +1,6 @@
-A trigger is an invisible [[entity|Entities]] which sends [[messages|Entity Messaging]] to other entities. Different [subtypes](#Trigger-subtypes) have different rules for activation. Triggers are most commonly used with the volume subtype in order to initiate a room event when the player (or sometimes player beams) enters a certain area; this usage is similar to [[area volumes|Entity: AreaVolume]]. Unlike area volumes, trigger volumes usually activate only once when entered, and do not activate again until the player exits and re-enters (if they are not one-use). [[Trigger flags|Entity: AreaVolume#flags]] determine how the volume checks for collision with other entities.
+A trigger is an invisible [[entity|Entities]] which sends [[messages|Entity Messaging]] to other entities. Different [subtypes](#Trigger-subtypes) have different rules for activation. Triggers are often used with the volume subtype in order to initiate a room event when the player (or sometimes player beams) enters a certain area; this usage is similar to [[area volumes|Entity: AreaVolume]]. Unlike area volumes, trigger volumes usually activate only once when entered, and do not activate again until the player exits and re-enters (if they are not one-use). [[Trigger flags|Entity: AreaVolume#flags]] determine how the volume checks for collision with other entities.
 
 When triggered, triggers will send one message to their parent entity if any, and another to their child entity if any. Relay subtype triggers are often chained together, e.g. with a volume subtype initiating the message, and then a child relay passing the message first to their parent entity (some room entity listening for the message) and then to their child (another relay, which itself has a relevant parent entity, and potentially another trigger as its child).
-
-
 
 Entity type: 7
 
