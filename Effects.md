@@ -325,6 +325,16 @@ When a function assigned to an action is called, it can do one or more of the fo
 
 Functions also often use parameters as offsets (converted to pointers at runtime) into the function metadata blocks to call other functions. For example, func ID 17 calls the functions pointed to by its parameters 0 and 1 to get two vectors, adds the vectors together, and returns the result.
 
-There are two types of functions: vector functions which take a pointer to a `vec3` as input and modify it, and integer functions which return a fixed-point integer value. For vector functions, func ID 4 is considered a constant return function because the values it sets on the vector come directly from its parameter list, with no calls to other functions or calculations using the element/particle fields. Likewise, func ID 42 is the constant return integer function.
+Normally, the parameters for the "child" function invocation work the same way as the outer function: the metadata block contains an offset (pointer at runtime) to a function, and that field is immediately followed by the offset to that function's parameters; the "parent" function's parameter is the offset to the former location, so it can simply add 4 to the offset/pointer and pass that value to the function it invokes. However, function 13 works differently when it calls its "child" function: it ignores the parameter offset found after the "child" function offset, and instead uses its own second parameter as an offset into the function metadata blocks to locate the parameter list.
+
+There are two types of functions: vector functions which take a pointer to a `vec3` as input and modify it, and integer functions which return a fixed-point integer value. For vector functions, function 04 is considered a constant return function because the values it sets on the vector come directly from its parameter list, with no calls to other functions or calculations using the element/particle fields. Likewise, function 42 is the constant return integer function.
 
 If a function accesses a field of the currently processed particle, then in practice it is only called for particles and not elements. If such a function was called for an element, it would access stale values from the previously processed or drawn particle.
+
+### Func ID mapping
+
+Functions 00 through 20 are vector functions, while functions 21 through 49 are integer functions. Most func IDs map to a specific function, but there are some gaps and overlap:
+
+* IDs 0 and 12 map to empty functions
+* IDs 1 and 2 map to the same function
+* IDs 21 and 28 map to the same function
