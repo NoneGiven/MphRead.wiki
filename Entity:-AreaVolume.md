@@ -2,7 +2,7 @@ An area volume is an invisible [[entity|Entities]] which sends [[messages|Entity
 
 Because of these characteristics, area volumes are usually used for persistent areas of effect, such as part of a room that damages the player, a low-gravity zone, or an area where the player can't switch forms. They are less often used to trigger room events in single-player mode. Another unique feature of area volumes is the priority and overlap system, which is used in Head Shot to create a volume of normal gravity inside the structure, encompassed in a larger volume of low gravity which only takes effect if the player is not also inside the inner volume.
 
-The [trigger flags](#flags) field determines what can trigger this entity, but in practice, area volumes are never set to be triggered by beams. Normally, the entry message is sent to the parent entity, and the exit message is set the child entity. However, the following message types are always sent instead to the player who triggered the volume (or player who owns the beam which did so): damage, death, gravity, block form switch, and reset Drip Moat platform.
+The [trigger flags](#flags) field determines what can trigger this entity; in practice, area volumes are never set to be triggered by beams. Normally, the entry message is sent to the parent entity, and the exit message is set the child entity. However, the following message types are always sent instead to the player who triggered the volume (or player who owns the beam which did so): damage, death, gravity, prevent form switch, and Drip Moat platform lock.
 
 Entity type: 8
 
