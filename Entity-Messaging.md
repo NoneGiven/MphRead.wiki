@@ -23,49 +23,50 @@ The `Processed` field is automatically set to 0 when a message is a queued, and 
 :- | :- | :-
 0 | [None](#None) | No event | 
 5 | [SetActive](#SetActive) | Activates or deactivates the target
-6 | [Destroyed](#Destroyed) | Active/cooldown-related for spawners, unlinks beam, etc.
-7 | Damage | 
+6 | [Destroyed](#Destroyed) | Inform a parent or other entity that the sender was destroyed
+7 | Damage | Inflict repeating damage to the player
 9 | Trigger | Sent to trigger volumes of subtype 1, decrements their counter to activation
-12 |  | Sound/music-related?
-15 | Gravity | 
-16 |  | Unlock door/force field?
-17 |  | Lock door/force field?
+12 | UpdateMusic | 
+15 | Gravity | Update player's gravity value each frame
+16 | Unlock | Unlock a door or force field
+17 | Lock | Lock a door or force field
 18 | [Activate](#Activate) | Activates the target
-19 |  | Sets battle timers to zero?
+19 | Complete | Force a multiplayer match to end
 20 | Impact | Sent when a beam or bomb hits something or detonates
-21 | Death | 
-22 |  | 
-23 | Ship hatch | Save point
-24 |  | 
-25 |  | Unk8, only in test level
+21 | Death | Kill the player
+22 | Unused22 | Referenced by code in area volumes, but never sent or checked
+23 | ShipHatch | Display the ship entry prompt
+24 | Unused24 | Sent by some alt form movement code, but never checked
+25 | Unused25 | Sent by an area volume in the test level, but never checked
 26 | [ShowPrompt](#ShowPrompt) | Show game message with "ok" or "yes/no" prompt
 27 | [ShowWarning](#ShowWarning) | Show game message overlay with orange palette
 28 | [ShowOverlay](#ShowOverlay) | Show game message overlay with normal palette
-29 |  | Spawn item here? (moves spawner/item)
-30 |  | Initializes bot AI (e.g. goes from standing there in cutscene to attacking)
-31 |  | Sent to objects(?)/platforms when player collides, param 2 = standing on
-32 |  | Sent to platforms when beam collides, param 1 = collision result struct
-33 |  | Unlock all ("non-ID") doors?
-34 |  | Lock all ("non-ID") doors?
-35 |  | Toggle flag to prevent player from switching forms
+29 | MoveItemSpawner | Used by enemy hunters to move item/artifact spawner to where they died
+30 | SetCamSeqAi | Initializes bot AI (e.g. goes from standing there in cutscene to attacking)
+31 | PlayerCollideWith | Sent to entities when player collides with them
+32 | BeamCollideWith | Sent to entities when beam collides with them
+33 | UnlockConnectors | Locks the doors created on the other side of connectors
+34 | LockConnectors | Unlocks the doors created on the other side of connectors
+35 | PreventFormSwitch | Do not allow switching forms while player is inside
 36 |  | Updates Gorea's phase 2 spawn location?
-41 |  | 
-42 |  | "Global" handling
-43 |  | "Global" handling
-44 |  | Sent to ship/platforms to start animation/movement?
-45 |  | Sent to ship/platforms to stop animation/movement?
-46 |  | Sent to player, Unk8 only in Drip Moat, also sent by platforms
+42 | SetTriggerState | Set global entity state used for ship teleporters
+43 | ClearTriggerState | Functional, but unused
+44 | PlatformWakeup | Sent to platform to start its motion
+45 | PlatformSleep | Sent to platform to stop its motion
+46 | DripMoatPlatform | Update whether the player is locked into the Drip Moat platform
+48 |  | 48-51 are messages sent by Slench synpases to Slench turrets
+49 |  | 
 50 |  | 
-52 |  | 
-53 |  | Update/reset for the Drip Moat platform?
-54 |  | SFX-related?
-55 |  | 
-56 | Unlock Oubliette | Triggers the cutscene which unlocks Oubliette
-57 | Checkpoint | Sets self as location for player to respawn in 1P
-58 | Escape trigger | Unk8, only in boss teleporter rooms
-59 |  | 
-60 |  | Unk7, only in Gorea_Land
-61 | Escape cancel | Only used in Fuel Stack
+51 |  | 
+52 | SetBeamReflection | Functional, but unused
+53 | SetPlatformIndex | Change the current index of the platform's motion routine
+54 | PlaySfxScript | Play the SFX script specified by the ID
+56 | UnlockOubliette | Check story state and potentially unlock Oubliette
+57 | Checkpoint | Sets the sender as the location for a player to respawn in 1P
+58 | EscapeUpdate1 | Start an escape (or Fuel Stack) sequence with a specified duration, or pause or cancel it
+59 | SetSeekPlayerY | Update the platform's player height-seeking behavior
+60 | LoadOubliette | 
+61 | EscapeUpdate2 | Same as EscapeUpdate1, but the duration parameter is in frames instead of seconds
 
 ## None
 
