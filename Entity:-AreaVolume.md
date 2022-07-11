@@ -119,7 +119,7 @@ Orange is used here to distinguish the volume. MphRead displays these volumes in
 
 <img src="https://user-images.githubusercontent.com/2163967/90986141-921ff880-e54e-11ea-89c6-8eac26bfdda8.png" height="400" alt="25-01">
 
-### Entry Type 35 - No Form Switch
+### Entry Type 35 - Prevent Form Switch
 
 <img src="https://user-images.githubusercontent.com/2163967/90986142-93512580-e54e-11ea-8995-f5f48046aa0c.png" height="400" alt="35-01"> <img src="https://user-images.githubusercontent.com/2163967/90986143-93e9bc00-e54e-11ea-8827-0ed78a9c9d30.png" height="400" alt="35-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986145-94825280-e54e-11ea-805e-72230ff43f38.png" height="400" alt="35-03">
@@ -128,11 +128,11 @@ Orange is used here to distinguish the volume. MphRead displays these volumes in
 
 <img src="https://user-images.githubusercontent.com/2163967/90986146-94825280-e54e-11ea-9051-697219cb3bde.png" height="400" alt="44-01"> <img src="https://user-images.githubusercontent.com/2163967/90986147-951ae900-e54e-11ea-8156-dd6ba0d9d5ed.png" height="400" alt="44-02">
 
-### Entry Type 46 - Drip Moat Platform Reset
+### Entry Type 46 - Drip Moat Platform Lock
 
 <img src="https://user-images.githubusercontent.com/2163967/90986151-9a783380-e54e-11ea-9587-5536a8cba3cf.png" height="400" alt="46-01">
 
-### Entry Type 56 - Oubliette Unlock
+### Entry Type 56 - Unlock Oubliette
 
 <img src="https://user-images.githubusercontent.com/2163967/90986152-9a783380-e54e-11ea-9b1c-67ed4428ca80.png" height="400" alt="56-01">
 
@@ -141,6 +141,6 @@ Orange is used here to distinguish the volume. MphRead displays these volumes in
 <img src="https://user-images.githubusercontent.com/2163967/90986153-9b10ca00-e54e-11ea-9594-4524a0e3d1d0.png" height="400" alt="57-01"> <img src="https://user-images.githubusercontent.com/2163967/90986154-9ba96080-e54e-11ea-81a4-0b9e55bb52ac.png" height="400" alt="57-02">
 <img src="https://user-images.githubusercontent.com/2163967/90986159-9ea45100-e54e-11ea-936e-254a97e26ca4.png" height="400" alt="57-03">
 
-### Entry Type 58 - Start Escape Sequence
+### Entry Type 58 - Update Escape Sequence
 
 <img src="https://user-images.githubusercontent.com/2163967/90986160-9ea45100-e54e-11ea-8ae0-d5cf60dc3cba.png" height="400" alt="58-01">
