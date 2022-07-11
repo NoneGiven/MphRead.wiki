@@ -320,9 +320,14 @@ When a mesh is selected, press `M` to advance the selection hierarchy to the fir
 
 ### Room Node Transforms
 
-<a href="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png"><img src="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png" height="300" alt="room-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png"><img src="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png" height="300" alt="room-2"></a><br><a href="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png"><img src="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png" height="300" alt="room-3"></a> <a href="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png"><img src="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png" height="300" alt="room-4"></a>
-
 Room nodes can have transform values in the model file, but these values are not applied in game. Consequently, a few room nodes appear out of place, presumably due to their transform not being baked into the display list by mistake. `N` can be used to toggle room node transforms to see where the nodes were likely intended to appear.
+
+<a href="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png"><img src="https://user-images.githubusercontent.com/2163967/109591160-0aa5da00-7adb-11eb-8111-bc480758c95f.png" height="300" alt="room-1"></a> <a href="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png"><img src="https://user-images.githubusercontent.com/2163967/109590806-9ec37180-7ada-11eb-9cab-448900d7d3bc.png" height="300" alt="room-2"></a>
+<br>
+This location is missing the geometry for some icicles. They appear underneath the map.
+<br><br><a href="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png"><img src="https://user-images.githubusercontent.com/2163967/109591159-0aa5da00-7adb-11eb-8ced-3f4d3f9d28c5.png" height="300" alt="room-3"></a> <a href="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png"><img src="https://user-images.githubusercontent.com/2163967/109591161-0b3e7080-7adb-11eb-95ee-617f701dbe86.png" height="300" alt="room-4"></a>
+<br>
+Collision for the icicles is always present. With room node transforms toggled on, the geometry appears where the collision is.
 
 ### Showing All Room Nodes
 
