@@ -60,7 +60,7 @@ The unused entities 0 and 2 appear to be partially implemented and may have cont
 
 ## MPH Entity File Format
 
-The entity file contains a header, followed by entity entries, followed by entity data. The last entity entry is always a dummy record with a data offset field of 0, indicating the end of the entry list.
+The MPH entity file contains a header, followed by entity entries, followed by entity data. The last entity entry is always a dummy record with a data offset field of 0, indicating the end of the entry list.
 
 ### File Header
 
@@ -82,10 +82,31 @@ The entity file contains a header, followed by entity entries, followed by entit
 0x12 | 2 | ushort | Length | Size of this entity's data including the data header (always the same for a given entity type)
 0x14 | 4 | uint | DataOffset | Offset to this entity's data, starting with the data header
 
-### Reading Entities
+## FH Entity File Format
 
-To parse the entity file, the list of entity entries should first be iterated. For a given room layer index in the range, the layer mask will indicate whether this entity should be loaded. Room layers control different setups for the same room; for example, loading different entities before and defeating an area boss, or loading different entities in different multiplayer modes. Given the layer index, the corresponding bit in the mask is set if the entity should be loaded, and cleared otherwise. For example, a layer mask of 13 (`1101`) would load the entity in room layers 0, 2, and 3, but not in room layer 1.
+The First Hunt entity file contains a version, followed by entity entries, followed by entity data. The last entity entry is always a dummy record with a data offset field of 0, indicating the end of the entry list.
+
+### File Header
+
+- Size: 0x4 (4)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 4 | uint | Version | Always 1
+
+### Entity Entry
+
+- Size: 0x14 (20)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 16 | char[] | NodeName | Name of the partial room node this entity belongs to
+0x14 | 4 | uint | DataOffset | Offset to this entity's data, starting with the data header
+
+## Reading Entities
+
+To parse the entity file, the list of entity entries should first be iterated. In MPH, for a given room layer index in the range, the layer mask will indicate whether this entity should be loaded. Room layers control different setups for the same room; for example, loading different entities before and defeating an area boss, or loading different entities in different multiplayer modes. Given the layer index, the corresponding bit in the mask is set if the entity should be loaded, and cleared otherwise. For example, a layer mask of 13 (`1101`) would load the entity in room layers 0, 2, and 3, but not in room layer 1. First Hunt does not have room layers.
 
 If the entity should be loaded, its data offset can be followed to find its data. The layouts of each entity's data structure can be found in their individual wiki pages.
 
-For the given room layer, the corresponding length from the array in the file header can be used to validate the correct number of entities were loaded for that layer. This can also allow an early out when loading entities, as once the count has been reached, there is no need to check the masks on any remaining entity entries.
+In MPH, the length values from the array in the file header can be used to validate the correct number of entities were loaded for the given room layer. This can also allow an early out when loading entities, as once the count has been reached, there is no need to check the masks on any remaining entity entries.
