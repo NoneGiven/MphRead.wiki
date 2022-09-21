@@ -2,7 +2,7 @@ MphRead can be used to edit [[entity files|Entities]], but there is currently no
 
 ## Setup
 
-Open the file `Utility/RepackEntity.cs` and find the `TestEntityEdit` method. In the first line, replace `"Level SP Regulator"` with the name of the room whose entities you want to edit. Then remove the lines highlighted below. This space is where you will write your code to manipulate the entity file. After your code is finished, the update entity file will be written to the `_pack` directory in your specified export location.
+Open the file `Utility/RepackEntity.cs` and find the `TestEntityEdit` method. In the first line, replace `"Level SP Regulator"` with the name of the room whose entities you want to edit. Then remove the lines highlighted below. This space is where you will write your code to manipulate the entity file. After your code is finished, the updated entity file will be written to the `_pack` directory in your specified export location.
 
 <img src="https://user-images.githubusercontent.com/2163967/191591679-45499ab2-a67e-49e6-8986-31ba8646cb06.png" height="350">
 
