@@ -92,8 +92,8 @@ The model load prompt allows you to enter text in the console window. For loadin
 | Control | Description |
 :- | :-
 `T` | Toggle textures
-`C` | Toggle vertex colors
-`Q` | Toggle wireframe
+`Ctrl`+`C` | Toggle vertex colors
+`Ctrl`+`Q` | Toggle wireframe
 `Alt+Q` | Toggle collision edges
 `B` | Toggle face culling
 `F` | Toggle texture filtering
