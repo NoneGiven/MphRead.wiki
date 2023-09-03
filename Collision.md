@@ -117,3 +117,5 @@ Some code appears to check for terrain with type 11, but this type is never used
 0xDF | 1 | --- | --- | Unused
 
 The first four plane structs are related the portal's edges, while the final plane struct describes the plane the portal lies in. For example, `Plane1` describes a plane perpendicular to `Plane` in which the edge between `Point2` and `Point1` lies, `Plane2` describes a plane perpendicular to `Plane` in which the edge between `Point3` and `Point2` lies, and so on.
+
+Like with `CollisionData`, bit 2 of the layer mask is a flag indicating the portal should always be used regardless of the room's layer mask.
