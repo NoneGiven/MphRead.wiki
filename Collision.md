@@ -46,7 +46,7 @@ The collision file also includes `CollisionPortal` structs, which are planes tha
 0x0C | 2 | ushort | PointIndexCount | Number of points in this face
 0x0E | 2 | ushort | PointStartIndex | List index of this face's points
 
-Bits 0 and 1 of the layer mask are a separate value (cleared before the field is actually used for layer filtering) indicating the majority axis of this collision data's plane's normal: 0 for X, 1 for Y, and 3 for Z. Bit 2 is a flag indicating the collision should always be used regardless of the room's layer mask. All other bits are part of the actual layer mask (and when layer filtering occurs, they are always compared against values from the room/mode that have their lower 3 bits cleared).
+Bits 0 and 1 of the layer mask are a separate value indicating the majority axis of this collision data's plane's normal: 0 for X, 1 for Y, and 3 for Z. Bit 2 is a flag indicating the collision should always be used regardless of the room's layer mask. All other bits are part of the actual layer mask (and when layer filtering occurs, they are always compared against values from the room/mode that have their lower 3 bits cleared).
 
 `CollisionFlags`:
 
