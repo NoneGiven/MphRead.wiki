@@ -85,3 +85,5 @@ tex_index = -1
   * `node_index` controls the animation of bones.
   * `tex_index` controls the animation of texture and palette choice (only used by First Hunt models).
 * Currently, there is no way to import multiple animations of one type at once. To import a different animation, open Blender and execute the script with different animation index values.
+
+Note: Prior to version 0.23.0.0 of MphRead, import scripts generated using older versions would not work with new versions of `mph_common.py`. Starting with version 0.23.0.0, there is instead a minimum supported version, so prior generated import script will continue to work with new versions of `mph_common.py` unless a breaking change is made and the minimum version is updated.
