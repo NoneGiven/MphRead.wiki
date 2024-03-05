@@ -74,7 +74,7 @@ Various viewer features can be accessed with key combinations.
 
 | Control | Description |
 :- | :-
-`5` | Save screenshot
+`Shift`+`5` | Save screenshot
 `Ctrl`+`Shift`+`R` | Begin/end frame dump
 `Enter` | Toggle frame advance
 `.` | Advance one frame
