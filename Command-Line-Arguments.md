@@ -37,7 +37,7 @@ See the [MPH room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) and [Fi
 
 `-mode` / `-g`: The game mode. If not specified, it will default to single-player mode for 1P rooms, and Battle mode for MP rooms.
 
-`-players` / `-p`: The number of players. If not specified, it will default to 1 for 1P rooms, and 2 for MP rooms.
+`-players` / `-p`: The number of players. If not specified, it will default to 1 for 1P rooms, and 2 for MP rooms. This does not cause players to spawn, just changes the active layers or version of the room.
 
 `-boss` / `-b`: The game state flags representing defeated bosses. If not specified, it will default to none.
 
