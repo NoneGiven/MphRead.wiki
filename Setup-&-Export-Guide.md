@@ -40,7 +40,7 @@ The exported files are as follows:
 
 Each COLLADA file can be used along with its corresponding textures, but not all exported information is contained in the COLLADA export. The COLLADA file contains mesh, texture, and vertex color information. Material parameters, bone positions, and animation data are all contained in the Python script. It is strongly recommended that the Python script be used to import the models into Blender, from which they can be manipulated and exported as desired.
 
-The special values `layer2d` and `object2d` may be used instead of a model or room name to export 2D HUD layers and other objects, respectively. All exports will be placed in a folder named `_2D`. It is not possible to select specific items to export when using this feature.
+The special values `layer2d` and `object2d` may be used instead of a model or room name to export 2D HUD layers and other objects, respectively. All exports will be placed in a subfolder named `_2D`. It is not possible to select specific items to export when using this feature.
 
 Note: An export path must be configured in `paths.txt` in order to use the exporter.
 
