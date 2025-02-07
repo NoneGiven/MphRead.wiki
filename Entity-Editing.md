@@ -1,4 +1,4 @@
-MphRead can be used to edit [[entity files|Entities]], but there is currently no graphical user interface for this feature, so in order to use it you must run the program from source and specify your edits by writing C# code.
+MphRead can be used to edit [[entity files|Entities]], but there is currently no graphical user interface for this feature, and in order to use it you must run the program from source and specify your edits by writing C# code.
 
 ## Setup
 
