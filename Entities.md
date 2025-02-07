@@ -101,7 +101,7 @@ The First Hunt entity file contains a version, followed by entity entries, follo
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x00 | 16 | char[] | NodeName | Name of the partial room node this entity belongs to
-0x14 | 4 | uint | DataOffset | Offset to this entity's data, starting with the data header
+0x10 | 4 | uint | DataOffset | Offset to this entity's data, starting with the data header
 
 ## Reading Entities
 
