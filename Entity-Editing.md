@@ -33,10 +33,10 @@ Once you've found an entity as shown above, you can remove it from the room enti
 To add a new entity, a new `EntityEditor` object of the corresponding type must be added to the `entities` list. When you construct a new object, it will be important to set properties such as ID, node name, position, and layer mask. If you're unsure of what node name or layer mask to use, it may be a good idea to use the same values as an existing entity which is near your new entity.
 
 ```cs
-short nextId = entities.Max(x => x.Id);
+short maxId = entities.Max(x => x.Id);
 var newItemSpawn = new ItemSpawnEntityEditor()
 {
-    Id = ++nextId,
+    Id = ++maxId,
     NodeName = "rmMain",
     LayerMask = 0xFFFF,
     Position = new Vector3(5, 0, 13),
