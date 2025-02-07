@@ -36,7 +36,7 @@ To add a new entity, a new `EntityEditor` object of the corresponding type must 
 short maxId = entities.Max(x => x.Id);
 var newItemSpawn = new ItemSpawnEntityEditor()
 {
-    Id = (short)(maxId + 1),
+    Id = ++maxId,
     NodeName = "rmMain",
     LayerMask = 0xFFFF,
     Position = new Vector3(5, 0, 13),
