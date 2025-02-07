@@ -31,7 +31,7 @@ Entities are game objects which follow a common class pattern to update and draw
 25 | Player | Not found in entity files
 26 | Beam Projectile | Not found in entity files
 
-Entity 20 appears to be missing/unused. Entity type 27 is used internally to indicate the head item of an entity list.
+Entity type 20 appears to be missing/unused. Entity type 27 is used internally to indicate the head item of an entity list.
 
 ## FH Entities
 
