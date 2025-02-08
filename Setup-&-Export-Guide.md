@@ -42,7 +42,9 @@ Each COLLADA file can be used along with its corresponding textures, but not all
 
 The special values `layer2d` and `object2d` may be used instead of a model or room name to export 2D HUD layers and other objects, respectively. All exports will be placed in a subfolder named `_2D`. It is not possible to select specific items to export when using this feature.
 
-The special values `sfx`, `wfs`, and `strm` may be used to export SFX samples, the lower-quality SFX samples used in DS Download Play (internally called "WFS"), and the streaming audio. Streaming audio consists of voice lines (like "_hunter massacre_") and the MPH title screen music. Exporting other music tracks is not yet supported.
+For MPH, the special values `sfx`, `wfs`, and `strm` may be used to export SFX samples, the lower-quality SFX samples used in DS Download Play (internally called "WFS"), and the streaming audio. Streaming audio consists of voice lines (like "_hunter massacre_") and the title screen music only. Exporting other music tracks is not yet supported.
+
+For FH, the special value `fhsfx` may be used to export all sounds, including both SFX and music tracks.
 
 Note: An export path must be configured in `paths.txt` in order to use the exporter.
 
