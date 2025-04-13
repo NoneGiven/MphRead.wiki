@@ -1,6 +1,6 @@
 ## Adventure Mode Save Slot
 
-By default, no save slot is selected. To use a save slot and record your single-player progress, enter the `Adventure Mode Settings` menu and choose a slot from 1 to 255. There are currently no options for copying or deleting saves, but you may do so manually by managing the `saveXXX.json` files in the `SaveData` folder.
+By default, no save slot is selected. To use a save slot and record your single-player progress, enter the `Adventure Mode Settings` menu and choose a slot from 1 to 255. There are currently no options for copying or deleting saves, but you may do so manually by managing the `saveXXX.json` files in the `Savedata` folder.
 
 There are separate settings for when MphRead will save your data to the slot, depending on whether you exit by closing the window, or by entering the ship hatch in-game. You can choose whether to save `always`, save after a yes/no `prompt` in the console window, or save `never`. It's recommended that the setting for save after exit should be `never`, or `prompt` for special use, because the game does not normally save data except by returning to the ship, so it's possible for unwanted changes to be persisted and for story progress to be blocked. The setting for saving from the ship should be `prompt` or `always`.
 
