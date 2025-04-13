@@ -11,9 +11,11 @@ Note: Version 0.19.0.0 of MphRead performs file extraction differently than prev
 
 When using MphRead to extract ROM files as described above, a `paths.txt` file will be created in the folder. You can create this file yourself or edit if you already have extracted files you want MphRead to use. See [[Path Setup]] for more information.
 
-## Viewer
+## Gameplay
 
 Running MphRead by double-clicking (not passing any arguments) will present prompts for entering information about the scene. You can choose the room, game mode, and players, and/or specify a list of individual models you want to view. See the [room list](https://github.com/NoneGiven/MphRead/wiki/Rooms) for valid room names and indices, and the [model gallery](https://github.com/NoneGiven/MphRead/wiki/Images:-MPH-Models) or [model list](https://github.com/NoneGiven/MphRead/wiki/Models) for valid model names. You can also quickly toggle through all possible values for an option by using the left/right arrow keys when the option is selected.
+
+Once you launch the viewer, your selected settings will be saved and remembered later. They are stored in the `settings.json` file be created inside the `Savedata` folder, where adventure mode game saves are also stored. For more information on [playing in adventure mode](https://github.com/NoneGiven/MphRead/wiki/Setup:-Gameplay-Options), see the linked page.
 
 See also the [command line arguments guide](https://github.com/NoneGiven/MphRead/wiki/Command-Line-Arguments) and the [guide to viewer controls](https://github.com/NoneGiven/MphRead/wiki/Viewer-Controls).
 
