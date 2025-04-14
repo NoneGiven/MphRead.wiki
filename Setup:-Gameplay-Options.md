@@ -4,6 +4,8 @@ By default, no save slot is selected. To use a save slot and record your single-
 
 There are separate settings for when MphRead will save your data to the slot, depending on whether you exit by closing the window, or by entering the ship hatch in-game. You can choose whether to save `always`, save after a yes/no `prompt` in the console window, or save `never`. It's recommended that the setting for save after exit should be `never`, or `prompt` for special use, because the game does not normally save data except by returning to the ship, so it's possible for unwanted changes to be persisted and for story progress to be blocked. The setting for saving from the ship should be `prompt` or `always`.
 
+After choosing a slot, begin story mode by loading UNIT2_LAND (Celestial Gateway). To move to other planets once unlocked, return to the menu by entering the ship, and choose UNIT1_LAND (Alinos Gateway), UNIT3_LAND (VDO Gateway), or UNIT4_LAND (Arcterra Gateway).
+
 ## Adventure Mode Settings
 
 When no save slot is selected, a list of story mode options is displayed instead. These settings are only used without a save slot, and allow you to specify various game state options that would normally be tracked in the save file.
