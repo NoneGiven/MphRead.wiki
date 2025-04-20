@@ -56,6 +56,7 @@ Scroll up | Previous affinity weapon
 Middle click (hold) | Open weapon menu
 `1` | Switch to Power Beam
 `2` | Switch to Missiles
+  | _(when Free Weapon Select is enabled:)_
 `3` | Switch to Volt Driver
 `4` | Switch to Battlehammer
 `5` | Switch to Imperialist
@@ -64,7 +65,7 @@ Middle click (hold) | Open weapon menu
 `8` | Switch to Shock Coil
 `9` | Switch to Omega Cannon
 
-When the weapon menu is open, you can select a weapon by placing the mouse cursor over it, then releasing the weapon menu button. Additionally, the "switch to weapon" keybinds are currently in a debug mode where using them to switch weapons will automatically make them available and restore the corresponding ammo.
+When the weapon menu is open, you can select a weapon by placing the mouse cursor over it, then releasing the weapon menu button. The Free Weapon Select "switch to weapon" keybinds are a [cheat](https://github.com/NoneGiven/MphRead/wiki/Setup:-Gameplay-Options#features-cheats-and-bugfixes) option where using them to switch weapons will automatically make them available and restore the corresponding ammo.
 
 ### Features
 
