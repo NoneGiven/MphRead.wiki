@@ -56,6 +56,8 @@ Scroll up | Previous affinity weapon
 Middle click (hold) | Open weapon menu
 `1` | Switch to Power Beam
 `2` | Switch to Missiles
+  | _(when Free Weapon Select is disabled:)_
+`3` | Switch to the Affinity Weapon slot
   | _(when Free Weapon Select is enabled:)_
 `3` | Switch to Volt Driver
 `4` | Switch to Battlehammer
