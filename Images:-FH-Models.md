@@ -17,7 +17,7 @@ door2_holo | <img src="https://user-images.githubusercontent.com/2163967/8783589
 effWaspDeath | <img src="https://user-images.githubusercontent.com/2163967/93549040-784bb880-f936-11ea-8439-11f286f2c421.png" height="400" alt="effWaspDeath">
 furlEffect | <img src="https://user-images.githubusercontent.com/2163967/93549041-784bb880-f936-11ea-9cef-98de10f82eff.png" height="400" alt="furlEffect">
 fuzzball | <img src="https://user-images.githubusercontent.com/2163967/87835900-7abd6380-c85c-11ea-9c08-a1a01e0ce677.png" height="400" alt="fuzzball">
-genericmover | <img src="https://user-images.githubusercontent.com/2163967/87835902-7b55fa00-c85c-11ea-998b-757a844f93b8.png" height="400" alt="genericmover">
+genericMover | <img src="https://user-images.githubusercontent.com/2163967/87835902-7b55fa00-c85c-11ea-998b-757a844f93b8.png" height="400" alt="genericMover">
 gun_idle | <img src="https://user-images.githubusercontent.com/2163967/87835903-7b55fa00-c85c-11ea-8b25-90b78e1eb1d8.png" height="400" alt="gun_idle">
 gunEffElectroCharge | <img src="https://user-images.githubusercontent.com/2163967/93549042-784bb880-f936-11ea-873b-0c7e26fb96f2.png" height="400" alt="gunEffElectroCharge">
 gunEffMissileCharge | <img src="https://user-images.githubusercontent.com/2163967/93549043-784bb880-f936-11ea-92d3-2e794b56ae26.png" height="400" alt="gunEffMissileCharge">
