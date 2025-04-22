@@ -17,7 +17,7 @@ door2_holo |
 effWaspDeath | 
 furlEffect | 
 fuzzball | 
-genericmover | 
+genericMover | 
 gun_idle | 
 gunEffElectroCharge | 
 gunEffMissileCharge | 
