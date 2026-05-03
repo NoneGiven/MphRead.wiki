@@ -34,6 +34,10 @@ The `Features` menu contains several options for altering gameplay from how it n
 
 **Target Info Sway**:<br>Allows disabling the effect where the top screen target info graphics shift while turning the camera.
 
+**Delayed Idle Sway**:<br>The time until the idle first-person view begins swaying is increased by a factor of 4.
+
+**No Idle Sway**:<br>The first-person view will not begin swaying no matter how long it is idle.
+
 **Maximum Room Detail**:<br>For hardware performance reasons, MPH will hide some room geometry in multiplayer mode when more than two players are in a match. When enabled, this setting preserves all room geometry even with more than two players.
 
 **Maximum Player Detail**:<br>For hardware performance reasons, MPH will switch to a lower-quality player model when you are a certain distance away from another hunter. When enabled, this setting makes the higher-quality model always be used.
@@ -41,6 +45,10 @@ The `Features` menu contains several options for altering gameplay from how it n
 **Logarithmic Spatial Audio**:<br>Enables a different method for determining spatial audio volume by distance.
 
 **Consistent Alarm Interval**:<br>Makes the multiplayer match timer alarm play at consistent half-second intervals.
+
+**Full Boost Charge**:<br>The button-activated Boost Ball will always have full charge without the button needing to be held down, giving it the same strength as the touch-activated boost in-game.
+
+**Update Adventure Mode For Other Hunters**:<br>When enabled, new entities will be added to some rooms in Adventure Mode to make them more possible to complete with hunters other than Samus, as well as a few other tweaks. See [[here|Adventure Mode Alterations for Other Hunters]] for the list of changes. Additionally, if the player's current hunter is encountered as an enemy hunter, the enemy will be changed to a different recolor if needed.
 
 ### Cheats
 
@@ -54,11 +62,17 @@ The `Features` menu contains several options for altering gameplay from how it n
 
 **Retry From Current Room**:<br>When continuing from game over in Adventure Mode, you will start in the room where you died, even if the last activated checkpoint was in a different room.
 
+**Skip Planet Intros**:<br>The player will spawn immediately in the starting area of the five planetary locations on a fresh Adventure Mode save (or no save), without the intro camera sequence (ship landing) playing.
+
 **Start With All Upgrades**:<br>Health, missile ammo, and UA will start at their maximum values in Adventure Mode.
 
 **Start With All Octoliths**:<br>All eight Octoliths will be collected at the start in Adventure Mode.
 
 **Walk Through Walls**:<br>Allows passing through most walls and wall-like collision while in biped form. May cause movement issues.
+
+**Always Fight Gorea 2**:<br>After defeating Gorea 1 in Adventure Mode, the Gorea 2 fight will always begin, even if the sequence of affinity weapon switches hasn't been completed.
+
+**Quadruple Damage**:<br>Increases the damage of beam projectiles by a factor of 4. Currently applies to all beams, not just the player's.
 
 ### Bugfixes
 
