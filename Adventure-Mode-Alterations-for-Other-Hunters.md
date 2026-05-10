@@ -15,7 +15,7 @@ Noxus, Trace | Added a jump pad so the tunnel is accessible without an alt form 
 Hunters | Change
 :- | :-
 Nouxs, Spire, Trace | Added a jump pad so the elevator platform is accessible without an alt form jump.
-Noxus, Trace, Weavel | Added a jump pad so the missile expansion can be released with limited alt form movement.
+Noxus, Trace, Weavel | Added a jump pad so the missile expansion can be reached with limited alt form movement.
 
 ## Sic Transit
 
