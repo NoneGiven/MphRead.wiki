@@ -46,6 +46,8 @@ The special values `layer2d` and `object2d` may be used instead of a model or ro
 
 For MPH, the special values `sfx`, `wfs`, and `strm` may be used to export SFX samples, the lower-quality SFX samples used in DS Download Play (internally called "WFS"), and the streaming audio. Streaming audio consists of voice lines (like "_hunter massacre_") and the title screen music only. Exporting other music tracks is not yet supported.
 
+For MPH, the special value `movie` may be used to export the ActImagine VX movie files (FMVs/cutscene videos). Each frame of the video will be exported as a separate PNG. Audio export is currently not supported. All movies are exported by default, but you can also provide a movie name or full file path after the `movie` keyword (such as `-export movie 01_top.vx` or `-export movie C:\Users\user\some_movie.vx`). The export feature should still work for VX files from other Nintendo DS games besides MPH.
+
 For FH, the special value `fhsfx` may be used to export all sounds, including both SFX and music tracks.
 
 Note: An export path must be configured in `paths.txt` in order to use the exporter.
