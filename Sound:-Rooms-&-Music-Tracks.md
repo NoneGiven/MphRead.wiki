@@ -4,7 +4,7 @@ Address `0x020FB32C` holds a pointer to a count an array of 69 structs containin
 
 TODO: Document how music tracks work and what the additional parameters are besides the sequence ID.
 
-| ID | Music ID | Name | Description | Track Bits
+| ID | Music ID | Sequence | Description | Track Bits
 -: | :- | :- | :- | :-
 0 | N/A | --- | --- | ---
 1 | 05 | `SEQ_YELLOW` | Celestial Archives | `1111111111111111`
@@ -80,11 +80,7 @@ TODO: Document how music tracks work and what the additional parameters are besi
 
 Address `0x020FB328` holds a pointer to a count and an array of 71 structs describing room music. The music values are indices into the global music struct array, which can provide different values concerning the music "layers" given the same room ID. This data is loaded from `data/sound/ASSIGNMUSIC.DAT`.
 
-In 1P mode, the first track is used initially, and the second track is used once the area's boss has been defeated. TODO: What determines the tracks used in multiplayer mode?
-
-* Bounty/Capture modes switch to track 2 when the flag is picked up by an opponent, and switch back to track 1 when it is dropped.
-* Track 3 seems to be an "accent" voice that gets turned on or off at some points during the match; usually this has just track bit 7 (except for 35).
-* Not yet sure whether switching tracks works as an "overlay" or replaces all the track bits
+In 1P mode, the first track is used initially, and the second track is used once the area's boss has been defeated. In multiplayer mode, the first track is used normally, the second track is used while an an Octolith is being carried in Capture or Bounty modes, and the third track is used while capturing a node in Nodes mode.
 
 | ID | Name | Description | Track 1 | Track 2 | Track 3 |
 :- | :- | :- | :- | :- | :-
