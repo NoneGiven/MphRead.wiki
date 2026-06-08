@@ -10,17 +10,17 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 03 | `SEQ_PARASITE` | Magma/Ice Spawn battle
 04 | `SEQ_SHIP` | Ship in space
 05 | `SEQ_YELLOW` | Celestial Archives
-06 | `SEQ_RESULTS` | Mission results
+06 | `SEQ_RESULTS` | Mission/match results
 07 | `SEQ_TIMEOUT` | Match over sound
-08 | `SEQ_WIN` | Empty?
+08 | `SEQ_WIN` | (empty)
 09 | `SEQ_GARLIC` | Cretaphid boss battle
-10 | `SEQ_MP2_X` | Multiplayer Celestial Archives (alternate)
-11 | `SEQ_PARASITE_X` | Magma/Ice Spawn battle (alternate)
+10 | `SEQ_MP2_X` | Multiplayer Celestial Archives (alternate, unused)
+11 | `SEQ_PARASITE_X` | Magma/Ice Spawn battle (alternate, unused)
 12 | `SEQ_RED` | Alinos
 13 | `SEQ_BLUE` | Arcterra
 14 | `SEQ_AMBIENT_1` | Stronghold Void
 15 | `SEQ_TELEPORT` | After boss
-16 | `SEQ_DRONE` | Studio titles music
+16 | `SEQ_DRONE` | Intro music
 17 | `SEQ_MENU1` | Unused menu theme
 18 | `SEQ_GREY` | Celestial Archives intro
 19 | `SEQ_SAFFRON` | Slench boss battle
@@ -41,11 +41,11 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 34 | `SEQ_SHIP_LAND4` | Arcterra cockpit
 35 | `SEQ_GET_WEAPON` | Weapon get jingle
 36 | `SEQ_GET_OCTOLITH` | Octolith get jingle
-37 | `SEQ_NEW_GAME` | Intro theme
-38 | `SEQ_BEAT_HUNTER1` | Empty?
+37 | `SEQ_NEW_GAME` | Story intro theme
+38 | `SEQ_BEAT_HUNTER1` | (empty)
 39 | `SEQ_INTRO_GUARDIAN` | Unused Guardian intro
 40 | `SEQ_GUARDIAN` | Guardian battle
-41 | `SEQ_BEAT_CYLBOSS1` | Brief ambience
+41 | `SEQ_BEAT_CYLBOSS1` | Brief ambience (unused)
 42 | `SEQ_GREEN` | VDO
 43 | `SEQ_CHUTNEY` | Main menu
 44 | `SEQ_DILL` | Multiplayer VDO
@@ -57,10 +57,10 @@ SSEQ and STRM metadata and data is contained in `data/sound/sound_data.sdat`.
 50 | `SEQ_SINGLE_CART_INGAME` | Multiplayer (download play)
 51 | `SEQ_SINGLE_CART_TIMEOUT` | Match over sound (download play)
 52 | `SEQ_OREGANO` | Escape theme
-53 | `SEQ_ENEMY_2` | Enemy battle 2
+53 | `SEQ_ENEMY_2` | Enemy battle 2 (same as 1 with a delay)
 54 | `SEQ_WHITE` | Arcterra intro
 55 | `SEQ_ENERGY_TIMER` | Fuel Stack sequence
-56 | `SEQ_BLACK` | Oubliette ambience
+56 | `SEQ_BLACK` | VDO ambience
 57 | `SEQ_INDIGO` | Space ambience
 58 | `SEQ_CREDITS` | Credits theme
 59 | `SEQ_FLY_IN_GOREA` | Oubliette landing
