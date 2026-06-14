@@ -1,10 +1,10 @@
-MPH uses pre-rendered movie files in a format called VX, which was developed by ActImagine (now Nintendo European Research & Development or NERD), while FH uses an earlier version of the format called FV. VX files are used by other Nintendo DS games, but FV is exclusive to First Hunt.
+MPH uses pre-rendered movie files in a format called VX, which was developed by ActImagine (now Nintendo European Research & Development or NERD), while FH uses an earlier version of the format called FV. VX files are used by other Nintendo DS games, but FV is exclusive to First Hunt. Outside the scope of this project, an even earlier version of FV or FastVideo was used for the Game Boy Advance Video series. The DS video formats could also use an audio codec called FastAudio, not used by MPH or FH.
 
 The movie files are decoded in real time. A separate file is used for the top screen and (optionally) bottom screen, and in cases where both screens are used, stereo audio is implemented by using the top screen's audio for the left channel and bottom screen's for the right channel. VX video is encoded as a variant of H.64, while both VX and FV use encoded 16-bit PCM for audio. More specific information on the codecs may be added to this page in the future.
 
 ## VX
 
-### Header
+### File Header
 
 - Size: 0x30 (48)
 
@@ -14,7 +14,7 @@ The movie files are decoded in real time. A separate file is used for the top sc
 0x04 | 4 | uint | FrameCount | Number of video frames.
 0x08 | 4 | uint | FrameWidth | Width of a video frame in pixels. Always a multiple of 16. Always 256 in MPH.
 0x0C | 4 | uint | FrameHeight | Height of a video frame in pixels. Always a multiple of 16. Always 192 in MPH.
-0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983040 (15.0 fps) in MPH.
+0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983040 (exactly 15 fps) in MPH.
 0x14 | 4 | uint | Quantizer | Video quantizer value between 12 and 161.
 0x18 | 4 | uint | SampleRate | Audio sample rate is Hz. Always 22050 (22.05 KHz) in MPH.
 0x1C | 4 | uint | StreamCount | Audio stream count. Always 1 in MPH.
@@ -29,10 +29,10 @@ The movie files are decoded in real time. A separate file is used for the top sc
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 3072 | short[] | LpcCodebooks | A 3D array of size 3 x 64 x 8 = 1536 containing LPC codebook values.
-0xC00 | 16 | short[] | ScaleModifiers | An array of size 8 containing scale modifier values.
-0xC10 | 32 | int[] | LpcBase | An array of size 8 containing LPC base values.
-0xC30 | 4 | int | ScaleInitial | The initial scale value.
+0x00 | 3072 | short[] | LpcCodebooks | 3D array of size 3 x 64 x 8 = 1536 containing LPC codebook values.
+0xC00 | 16 | short[] | ScaleModifiers | Array of size 8 containing scale modifier values.
+0xC10 | 32 | int[] | LpcBase | Array of size 8 containing LPC base values.
+0xC30 | 4 | int | ScaleInitial | Initial scale value.
 
 ### Seek Table Entry
 
@@ -40,10 +40,10 @@ The movie files are decoded in real time. A separate file is used for the top sc
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 4 | int | FrameIndex | The 0-based index of the frame this seek table entry points to.
+0x0 | 4 | int | FrameIndex | Index number of the frame this seek table entry points to.
 0x4 | 4 | int | FrameOffset | Offset in the file to the start of that frame's data (points to the frame's data size value).
 
-In MPH, seeking is not used, and the lone seek table entry always has a frame index of 0 and offset of 48 (the first frame after the header).
+In MPH, seeking is not used, and the lone seek table entry always has a frame index of 0 and offset of 48 (the first frame after the file header).
 
 ### Frame Data
 
@@ -51,13 +51,63 @@ In MPH, seeking is not used, and the lone seek table entry always has a frame in
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 4 | ushort | DataSize | The size in bytes of the remaining frame data, inclusive of the following two bytes for the audio frame count.
-0x2 | 4 | ushort | AudioFrameCount | Number of audio frames that are part of this video frame. Always 11 or 12 in MPH.
+0x0 | 2 | ushort | DataSize | Size in bytes of the frame data, inclusive of the following two bytes for the audio frame count.
+0x2 | 2 | ushort | AudioFrameCount | Number of audio frames that are part of this video frame. Always 11 or 12 in MPH.
 0x4 |  |  | Video Data | Bit stream
 <span></span> |  |  | Audio Data | Bit stream
 
 The first frame's data begins immediately after the 48-byte file header. The video data is padded to 16-bit alignment before the audio data begins. Because there is no specified size for the video data, the only way to locate the audio data is to parse the video data.
 
 Each audio frame decodes to 128 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate.
+
+More details about the codecs may be added to this section in the future.
+
+## FV
+
+### File Header
+
+- Size: 0x24 (36)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 4 | char[] | Magic | `FVDS`
+0x04 | 4 | uint | FrameCount | Number of video frames.
+0x08 | 4 | uint | FrameWidth | Width of a video frame in pixels. Always 256 in FH.
+0x0C | 4 | uint | FrameHeight | Height of a video frame in pixels. Always 192 in FH.
+0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983035 (just under 15 fps) in FH.
+0x14 | 4 | uint | SampleRate | Audio sample rate is Hz. Always 32768 (32.768 KHz) in FH.
+0x18 | 4 | uint | TotalDataSize | Total size in bytes of all frame data. Equal to the size of whole file minus the 36-byte file header and 16-byte empty final frame header.
+0x1C | 4 | uint | MaxDataSize | Maximum size in bytes of the video and audio dat of any one frame, not including the frame header.
+0x20 | 4 | int | Unknown | Not used in the decoding process. Always 4608 in FH.
+
+### Frame Header
+
+- Size: 0x10 (16)
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x00 | 4 | uint | DataSize | Size of in bytes of the frame data, not including the frame header, but including the upcoming video and audio size values.
+0x04 | 4 | int | SeekBackOffset | Negative offset from the start of this frame's header to the header of a previous frame that can be seeked back to. If the current frame is the first frame in the file, this value is always 0.
+0x08 | 4 | int | SeekAheadOffset | Positive offset from the start of this frame's header to the header of a following frame that can be seeked ahead to. If the current frame is the last frame in the file, this value is always 0.
+0x0C | 4 | uint | FrameIndex | Index number of the current frame.
+
+The first frame's data begins immediately after the 36-byte file header. After the last frame, there is a final 16-byte frame header where all the bytes are 0. The decoding process checks for a data size of 0 in this dummy header to identify the end of the file.
+
+Note: In the FH movie file `opening-15fps-up-left.avi.fv`, the last three seek ahead offsets appear to be invalid. The third to last frame has a value of 0, which should only be found on the last frame, and the second to last and last frames have negative values.
+
+### Frame Data
+
+- Size: 8 + variable
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x0 | 4 | uint | VideoDataSize | Size in bytes of the video data.
+0x4 |  |  | Video Data | 
+<span></span> | 4 | uint | AudioDataSize | Size in bytes of the audio data. Always a multiple of 40. Always 320 or 360 in FH (8 or 9 audio frames).
+<span></span> |  |  | Audio Data | 
+
+The frame data begins immediately after the 16-byte frame header.
+
+Audio frame data consists of 10 4-byte unsigned integers. Each audio frame decodes to 256 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate, and can be determined by dividing the audio data size by 40.
 
 More details about the codecs may be added to this section in the future.
