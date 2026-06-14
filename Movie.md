@@ -1,6 +1,6 @@
 MPH uses pre-rendered movie files in a format called VX, which was developed by ActImagine (now Nintendo European Research & Development or NERD), while FH uses an earlier version of the format called FV. VX files are used by other Nintendo DS games, but FV is exclusive to First Hunt. Outside the scope of this project, an even earlier version of FV or FastVideo was used for the Game Boy Advance Video series. The DS video formats could also use an audio codec called FastAudio, not used by MPH or FH.
 
-The movie files are decoded in real time. A separate file is used for the top screen and (optionally) bottom screen, and in cases where both screens are used, stereo audio is implemented by using the top screen's audio for the left channel and bottom screen's for the right channel. VX video is encoded as a variant of H.64, while both VX and FV use encoded 16-bit PCM for audio. More specific information on the codecs may be added to this page in the future.
+The movie files are decoded in real time. A separate file is used for the top screen and (optionally) bottom screen, and in cases where both screens are used, stereo audio is implemented by using the top screen's audio for the left channel and bottom screen's for the right channel. VX video is encoded as a variant of H.264, while both VX and FV use encoded 16-bit PCM for audio. More specific information on the codecs may be added to this page in the future.
 
 ## VX
 
