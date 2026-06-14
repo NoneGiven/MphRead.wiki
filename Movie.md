@@ -51,7 +51,7 @@ In MPH, seeking is not used, and the lone seek table entry always has a frame in
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x0 | 2 | ushort | DataSize | Size in bytes of the frame data, inclusive of the following two bytes for the audio frame count.
+0x0 | 2 | ushort | DataSize | Size in bytes of the frame data, not including this value, inclusive of the following two bytes for the audio frame count.
 0x2 | 2 | ushort | AudioFrameCount | Number of audio frames that are part of this video frame. Always 11 or 12 in MPH.
 0x4 |  |  | Video Data | Bit stream
 <span></span> |  |  | Audio Data | Bit stream
