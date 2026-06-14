@@ -16,7 +16,7 @@ The movie files are decoded in real time. A separate file is used for the top sc
 0x0C | 4 | uint | FrameHeight | Height of a video frame in pixels. Always a multiple of 16. Always 192 in MPH.
 0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983040 (exactly 15 fps) in MPH.
 0x14 | 4 | uint | Quantizer | Video quantizer value between 12 and 161.
-0x18 | 4 | uint | SampleRate | Audio sample rate in Hz. Always 22050 (22.05 KHz) in MPH.
+0x18 | 4 | uint | SampleRate | Audio sample rate in Hz. Always 22050 (22.05 kHz) in MPH.
 0x1C | 4 | uint | StreamCount | Audio stream count. Always 1 in MPH.
 0x20 | 4 | uint | MaxDataSize | Maximum size in bytes of the video and audio data of any one frame. Always an even number.
 0x24 | 4 | uint | ExtradataOffset | Offset in the file to the audio extradata.
@@ -75,7 +75,7 @@ More details about the codecs may be added to this section in the future.
 0x08 | 4 | uint | FrameWidth | Width of a video frame in pixels. Always 256 in FH.
 0x0C | 4 | uint | FrameHeight | Height of a video frame in pixels. Always 192 in FH.
 0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983035 (just under 15 fps) in FH.
-0x14 | 4 | uint | SampleRate | Audio sample rate in Hz. Always 32768 (32.768 KHz) in FH.
+0x14 | 4 | uint | SampleRate | Audio sample rate in Hz. Always 32768 (32.768 kHz) in FH.
 0x18 | 4 | uint | TotalDataSize | Total size in bytes of all frame data. Equal to the size of whole file minus the 36-byte file header and 16-byte empty final frame header.
 0x1C | 4 | uint | MaxDataSize | Maximum size in bytes of the video and audio dat of any one frame, not including the frame header.
 0x20 | 4 | int | Unknown | Not used in the decoding process. Always 4608 in FH.
