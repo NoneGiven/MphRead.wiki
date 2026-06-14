@@ -77,7 +77,7 @@ More details about the codecs may be added to this section in the future.
 0x10 | 4 | fx | FrameRate | Video frame rate in unsigned, fixed-point format with 16 bits for integral digits and 16 bits for fractional digits. Always 983035 (just under 15 fps) in FH.
 0x14 | 4 | uint | SampleRate | Audio sample rate in Hz. Always 32768 (32.768 kHz) in FH.
 0x18 | 4 | uint | TotalDataSize | Total size in bytes of all frame data. Equal to the size of whole file minus the 36-byte file header and 16-byte empty final frame header.
-0x1C | 4 | uint | MaxDataSize | Maximum size in bytes of the video and audio dat of any one frame, not including the frame header.
+0x1C | 4 | uint | MaxDataSize | Maximum size in bytes of the video and audio data of any one frame, not including the frame header.
 0x20 | 4 | int | Unknown | Not used in the decoding process. Always 4608 in FH.
 
 ### Frame Header
