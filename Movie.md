@@ -108,6 +108,6 @@ Note: In the FH movie file `opening-15fps-up-left.avi.fv`, the last three seek a
 
 The frame data begins immediately after the 16-byte frame header.
 
-Audio frame data consists of 10 4-byte unsigned integers. Each audio frame decodes to 256 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate, and can be determined by dividing the audio data size by 40.
+Each audio frame decodes to 256 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate, and can be determined by dividing the audio data size by 40. Audio frame data consists of 10 4-byte unsigned integers.
 
 More details about the codecs may be added to this section in the future.
