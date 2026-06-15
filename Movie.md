@@ -102,11 +102,13 @@ Note: In the FH movie file `opening-15fps-up-left.avi.fv`, the last three seek a
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x0 | 4 | uint | VideoDataSize | Size in bytes of the video data.
-0x4 |  |  | Video Data | 
+0x4 |  |  | Video Data | Bit stream
 <span></span> | 4 | uint | AudioDataSize | Size in bytes of the audio data. Always a multiple of 40. Always 320 or 360 in FH (8 or 9 audio frames).
 <span></span> |  |  | Audio Data | 
 
 The frame data begins immediately after the 16-byte frame header.
+
+The video data is read as little endian 4-byte dwords, with bits read from MSB to LSB. This means that the bytes must be read in the order 3-2-1-0, 7-6-5-4, 11-10-9-8, etc. The game's approach allows each bit to be read by adding the current dword value to itself, which is effectively a left shift by 1, and then using the carry flag, which will hold the value of the bit that was just shifted out. When the current dword is out of bits, the next dword is read and the process repeats. This approach avoids unnecessary memory accesses and maximizes the operations that can be done with the registers only.
 
 Each audio frame decodes to 256 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate, and can be determined by dividing the audio data size by 40. Audio frame data consists of 10 4-byte unsigned integers.
 
