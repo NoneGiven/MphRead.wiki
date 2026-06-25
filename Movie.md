@@ -130,7 +130,7 @@ control offset + color offset + 8 |  | uint[] | Control Data | Bit stream used t
 
 The previous frame index data is optional, and expected to be omitted for the first frame (since there is no previous frame's output). When it is not present, the color offset will be 0, and the color data will begin at `0x8`.
 
-The first offset to be read is the control data, a bit stream whose values will determine the code path for the decoder to take. Depending on the decoding operations specified for this frame, bytes may be consumed from the previous frame index data, and words may be consumed from the color data. Once a value from any of these sources is read (consumed), the decoding process will not backtrack to read a previous value.
+The first offset to be read is the control data, a bit stream whose values will determine the code path for the decoder to take. Depending on the decoding operations specified for this frame, bytes may be consumed from the previous frame index data, and words may be consumed from the color data. Values from each of these three locations are read consecutively and strictly in the advancing direction.
 
 Decoding takes place in 8x8-pixel blocks. For a full frame of 256x192 pixels, this means 24 rows of 32 columns of blocks, or 768 blocks total. Blocks are decoded from left to right, top to bottom.
 
