@@ -102,14 +102,38 @@ Note: In the FH movie file `opening-15fps-up-left.avi.fv`, the last three seek a
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
 0x0 | 4 | uint | VideoDataSize | Size in bytes of the video data.
-0x4 |  |  | Video Data | Bit stream
+0x4 |  |  | Video Data | 
 <span></span> | 4 | uint | AudioDataSize | Size in bytes of the audio data. Always a multiple of 40. Always 320 or 360 in FH (8 or 9 audio frames).
 <span></span> |  |  | Audio Data | 
 
 The frame data begins immediately after the 16-byte frame header.
 
-The video data is read as little endian 4-byte dwords, with bits read from MSB to LSB. If reading individual bytes, this means the bytes would be read in the order 3-2-1-0, 7-6-5-4, 11-10-9-8, etc. The game's approach allows each bit to be read by adding the current dword value to itself, which is effectively a left shift by 1, and then using the carry flag, which will hold the value of the bit that was just shifted out. When the current dword is out of bits, the next dword is read and the process repeats. This approach is fast and uses few instructions while avoiding unnecessary memory accesses and maximizing the operations that can be done with only the registers.
+The video data is controlled by a bit stream which is read as little endian 4-byte dwords, with bits read from MSB to LSB. If reading individual bytes, this means the bytes would be read in the order 3-2-1-0, 7-6-5-4, 11-10-9-8, etc. The game's approach allows each bit to be read by adding the current dword value to itself, which is effectively a left shift by 1, and then using the carry flag, which will hold the value of the bit that was just shifted out. When the current dword is out of bits, the next dword is read and the process repeats. This approach is fast and uses few instructions while avoiding unnecessary memory accesses and maximizing the operations that can be done with only the registers.
 
 Each audio frame decodes to 256 16-bit PCM samples. The number of audio frames per video frame depends on the video frame rate and audio sample rate, and can be determined by dividing the audio data size by 40. Audio frame data consists of 10 4-byte unsigned integers.
 
 More details about the codecs may be added to this section in the future.
+
+### Video Decoding
+
+The output color buffers are of size `width x height x 2`, which each 2 bytes holding a 15-bit color value for one pixel (bits 0-4 for red, bits 5-9 for green, bits 10-14 for blue, and the MSB at bit 15 unused). This color data is intended to be copied directly to the DS's VRAM in "LCDC" mode for direct display, bypassing the 2D and 3D engines. The most recent previous frame's final color buffer must be retained, as the decoding process for the next frame may reference it.
+
+The decoding process for each frame must read from up to three offsets into the video data in tandem. At the start of the video data are two 4-byte offset values, pointing to two of those data locations, while the third data location comes immediately after the 8 bytes occupied by those two values.
+
+| Offset | Size | Type | Name | Description |
+:- | :- | :- | :- | :-
+0x0 | 4 | uint | Color Offset | Offset to data words used in determining pixel colors.
+0x4 | 4 | uint | Control Offset | Offset to bit stream used for controlling the decoding process.
+0x8 |  | byte[] | Previous Frame Index Data | Array of bytes used as indices when determining offsets into the previous frame's output buffer.
+color offset + 8 |  | short[] | Color Data | Array of words used when determining pixel color output for this frame.
+control offset + color offset + 8 |  | uint[] | Control Data | Bit stream used to control the decoding of this frame.
+
+The previous frame index data is optional, and expected to be omitted for the first frame (since there is no previous frame's output). When it is not present, the color offset will be 0, and the color data will begin at `0x8`.
+
+The first offset to be read is the control data, a bit stream whose values will determine the code path for the decoder to take. Depending on the decoding operations specified for this frame, bytes may be consumed from the previous frame index data, and words may be consumed from the color data. Once a value from any of these sources is read (consumed), the decoding process will not backtrack to read a previous value.
+
+Decoding takes place in 8x8-pixel blocks. For a full frame of 256x192 pixels, this means 24 rows of 32 columns of blocks, or 768 blocks total. Blocks are decoded from left to right, top to bottom.
+
+While a block is being decoded, all of its pixels can be expected to be written with color data, but this data is not necessarily final. Within a frame, adjacent blocks (to the right or below) may write outside their own bounds (to the left or above), affecting previous blocks. Only the rightmost column of 8 pixels, or bottom row of 8 pixels, of a previous block may be affected.
+
+Each block is usually decoded in multiple passes covering smaller sub-blocks.
