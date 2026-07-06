@@ -38,7 +38,7 @@ The `Features` menu contains several options for altering gameplay from how it n
 
 **No Idle Sway**:<br>The first-person view will not begin swaying no matter how long it is idle.
 
-**No Map Pan Reset**:<br>The map on the pause screen will not automatically recenter on the selected room when panning input stops.
+**No Map Centering**:<br>The map on the pause screen will not automatically center on the selected room when panning input stops.
 
 **Maximum Room Detail**:<br>For hardware performance reasons, MPH will hide some room geometry in multiplayer mode when more than two players are in a match. When enabled, this setting preserves all room geometry even with more than two players.
 
