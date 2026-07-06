@@ -116,7 +116,7 @@ More details about the codecs may be added to this section in the future.
 
 ### Video Decoding
 
-The output color buffers are of size `width x height x 2`, which each 2 bytes holding a 15-bit color value for one pixel (bits 0-4 for red, bits 5-9 for green, bits 10-14 for blue, and the MSB at bit 15 unused). This color data is intended to be copied directly to the DS's VRAM in "LCDC" mode for direct display, bypassing the 2D and 3D engines. The most recent previous frame's final color buffer must be retained, as the decoding process for the next frame may reference it.
+The output color buffers are of size `width x height x 2`, with each 2 bytes holding a 15-bit color value for one pixel (bits 0-4 for red, bits 5-9 for green, bits 10-14 for blue, and the MSB at bit 15 unused). This color data is intended to be copied directly to the DS's VRAM in "LCDC" mode for direct display, bypassing the 2D and 3D engines. The most recent previous frame's final color buffer must be retained, as the decoding process for the next frame may reference it.
 
 The decoding process for each frame must read from up to three offsets into the video data in tandem. At the start of the video data are two 4-byte offset values, pointing to two of those data locations, while the third data location comes immediately after the 8 bytes occupied by those two values.
 
