@@ -86,7 +86,7 @@ More details about the codecs may be added to this section in the future.
 
 | Offset | Size | Type | Name | Description |
 :- | :- | :- | :- | :-
-0x00 | 4 | uint | DataSize | Size of in bytes of the frame data, not including the frame header, but including the upcoming video and audio size values.
+0x00 | 4 | uint | DataSize | Size in bytes of the frame data, not including the frame header, but including the upcoming video and audio size values.
 0x04 | 4 | int | SeekBackOffset | Negative offset from the start of this frame's header to the header of a previous frame that can be seeked back to. If the current frame is the first frame in the file, this value is always 0.
 0x08 | 4 | int | SeekAheadOffset | Positive offset from the start of this frame's header to the header of a following frame that can be seeked ahead to. If the current frame is the last frame in the file, this value is always 0.
 0x0C | 4 | uint | FrameIndex | Index number of the current frame.
