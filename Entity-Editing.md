@@ -6,7 +6,7 @@ Open the file `Utility/RepackEntity.cs` and find the `TestEntityEdit` method. In
 
 <img src="https://user-images.githubusercontent.com/2163967/191591679-45499ab2-a67e-49e6-8986-31ba8646cb06.png" height="350">
 
-To execute your code and perform the entity edits, open `Program.cs` and insert `Utility.Repack.TestEntityEdit();` as the first line in the `Main` method.
+To execute your code and perform the entity edits, open `Program.cs` and insert `Utility.Repack.TestEntityEdit();` in the `Main` method, above the line containing the call to `ParseArguments`.
 
 ## Finding Specific Entities
 
